@@ -1,0 +1,6312 @@
+{
+  "video_id": "xAcTmDO6NTI",
+  "status": "done",
+  "cues": [
+    {
+      "start_ms": 0,
+      "end_ms": 4940,
+      "en": "[SQUEAKING] [RUSTLING] [CLICKING]",
+      "zh": "[吱吱声] [沙沙声] [咔哒声]"
+    },
+    {
+      "start_ms": 16302,
+      "end_ms": 21440,
+      "en": "ANA BELL: All right, so welcome to the first lecture of 6.100L.",
+      "zh": "ANA BELL：好的，欢迎来到 6.100L 的第一讲。"
+    },
+    {
+      "start_ms": 21440,
+      "end_ms": 23150,
+      "en": "That's our new number.",
+      "zh": "这是我们的新号码。"
+    },
+    {
+      "start_ms": 23150,
+      "end_ms": 24560,
+      "en": "My name is Ana Bell.",
+      "zh": "我叫安娜·贝尔。"
+    },
+    {
+      "start_ms": 24560,
+      "end_ms": 28890,
+      "en": "That's two separate names, first name Ana, last name Bell-- super confusing.",
+      "zh": "这是两个不同的名字，名字是安娜，姓氏是贝尔——超级混乱。"
+    },
+    {
+      "start_ms": 28890,
+      "end_ms": 33800,
+      "en": "But I've been a lecturer here in the EECS Department for probably almost 10 years now.",
+      "zh": "但我在 EECS 系担任讲师已经快 10 年了。"
+    },
+    {
+      "start_ms": 33800,
+      "end_ms": 36170,
+      "en": "And I've been doing the intro course for a while.",
+      "zh": "我已经做入门课程有一段时间了。"
+    },
+    {
+      "start_ms": 36170,
+      "end_ms": 41750,
+      "en": "I'm really happy to be teaching this full semester version of 6.100A.",
+      "zh": "我真的很高兴能够教授整个学期的 6.100A 版本。"
+    },
+    {
+      "start_ms": 41750,
+      "end_ms": 48560,
+      "en": "So today what we're going to do is go over a little bit of course administrative information,",
+      "zh": "所以今天我们要做的是回顾一些当然的管理信息，"
+    },
+    {
+      "start_ms": 48560,
+      "end_ms": 53420,
+      "en": "and then we'll dive right into some thoughts about computers, high level how they work.",
+      "zh": "然后我们将深入探讨有关计算机的一些想法，以及它们的工作原理。"
+    },
+    {
+      "start_ms": 53420,
+      "end_ms": 56700,
+      "en": "And then we'll start going into some Python basics.",
+      "zh": "然后我们将开始学习一些 Python 基础知识。"
+    },
+    {
+      "start_ms": 56700,
+      "end_ms": 59000,
+      "en": "So we're going to get coding right away.",
+      "zh": "所以我们要立即开始编码。"
+    },
+    {
+      "start_ms": 59000,
+      "end_ms": 61880,
+      "en": "So I highly encourage you, since you're in this class,",
+      "zh": "所以我强烈鼓励你，因为你在这个班级，"
+    },
+    {
+      "start_ms": 61880,
+      "end_ms": 68690,
+      "en": "to download the lecture slides beforehand, to take notes, and run code when I do.",
+      "zh": "提前下载讲座幻灯片，做笔记，并在做的时候运行代码。"
+    },
+    {
+      "start_ms": 68690,
+      "end_ms": 70730,
+      "en": "Some of the lectures are interactive.",
+      "zh": "有些讲座是互动的。"
+    },
+    {
+      "start_ms": 70730,
+      "end_ms": 74480,
+      "en": "And we'll have breaks, so there'll be a place where you can take a break",
+      "zh": "我们会有休息时间，所以会有一个你可以休息的地方"
+    },
+    {
+      "start_ms": 74480,
+      "end_ms": 76440,
+      "en": "to actually do some coding.",
+      "zh": "实际做一些编码。"
+    },
+    {
+      "start_ms": 76440,
+      "end_ms": 79470,
+      "en": "And that's important-- I call them \"you try it\" breaks.",
+      "zh": "这很重要——我称之为“你尝试一下”休息。"
+    },
+    {
+      "start_ms": 79470,
+      "end_ms": 81553,
+      "en": "That's important to make sure that you're actually",
+      "zh": "重要的是要确保您确实"
+    },
+    {
+      "start_ms": 81553,
+      "end_ms": 84780,
+      "en": "practicing what we are learning right at this time.",
+      "zh": "练习此时我们正在学习的内容。"
+    },
+    {
+      "start_ms": 84780,
+      "end_ms": 88290,
+      "en": "The main idea for lectures is, yes, I will do some teaching,",
+      "zh": "讲座的主要想法是，是的，我会做一些教学，"
+    },
+    {
+      "start_ms": 88290,
+      "end_ms": 93990,
+      "en": "but there will also be opportunities for questions and for you guys to try some programming",
+      "zh": "但也会有机会提问和尝试一些编程"
+    },
+    {
+      "start_ms": 93990,
+      "end_ms": 95010,
+      "en": "right on the spot.",
+      "zh": "就在现场。"
+    },
+    {
+      "start_ms": 95010,
+      "end_ms": 99390,
+      "en": "Even if you don't finish writing a program that we start talking about, I will finish it,",
+      "zh": "即使你没有写完我们开始讨论的程序，我也会完成它，"
+    },
+    {
+      "start_ms": 99390,
+      "end_ms": 101430,
+      "en": "and we can all talk about it together.",
+      "zh": "我们可以一起讨论。"
+    },
+    {
+      "start_ms": 101430,
+      "end_ms": 106270,
+      "en": "And I'll show you some pitfalls and things like that.",
+      "zh": "我将向您展示一些陷阱和类似的事情。"
+    },
+    {
+      "start_ms": 106270,
+      "end_ms": 107760,
+      "en": "There will be lots of opportunities",
+      "zh": "会有很多机会"
+    },
+    {
+      "start_ms": 107760,
+      "end_ms": 112320,
+      "en": "to practice in this class at various degrees of granularity.",
+      "zh": "在本课程中以不同程度的粒度进行练习。"
+    },
+    {
+      "start_ms": 112320,
+      "end_ms": 118050,
+      "en": "And then there's also lots of opportunities that I have in the handouts to do extra practice",
+      "zh": "然后讲义中也有很多机会进行额外练习"
+    },
+    {
+      "start_ms": 118050,
+      "end_ms": 122330,
+      "en": "at home and through a bunch of different resources as well.",
+      "zh": "在家中以及通过许多不同的资源。"
+    },
+    {
+      "start_ms": 122330,
+      "end_ms": 125590,
+      "en": "The reason why I stress participation and practice is",
+      "zh": "我之所以强调参与和实践是因为"
+    },
+    {
+      "start_ms": 125590,
+      "end_ms": 130180,
+      "en": "because part of the reason you're here is you want to learn how to program.",
+      "zh": "因为您来到这里的部分原因是您想学习如何编程。"
+    },
+    {
+      "start_ms": 130180,
+      "end_ms": 132160,
+      "en": "You don't know how to program yet.",
+      "zh": "你还不知道如何编程。"
+    },
+    {
+      "start_ms": 132160,
+      "end_ms": 134890,
+      "en": "And programming is actually a skill.",
+      "zh": "而编程实际上是一种技能。"
+    },
+    {
+      "start_ms": 134890,
+      "end_ms": 136090,
+      "en": "it's like math or reading.",
+      "zh": "就像数学或阅读一样。"
+    },
+    {
+      "start_ms": 136090,
+      "end_ms": 138100,
+      "en": "It's something that you have to practice.",
+      "zh": "这是你必须练习的事情。"
+    },
+    {
+      "start_ms": 138100,
+      "end_ms": 141290,
+      "en": "You can't just watch me type in a bunch of lines of code",
+      "zh": "你不能只是看着我输入一堆代码"
+    },
+    {
+      "start_ms": 141290,
+      "end_ms": 145600,
+      "en": "And then when it comes time to do the quiz, you automatically know how to do it.",
+      "zh": "然后，当需要进行测验时，您会自动知道该怎么做。"
+    },
+    {
+      "start_ms": 145600,
+      "end_ms": 152110,
+      "en": "You need to do it often, more and more so that it becomes sort of second nature.",
+      "zh": "你需要经常这样做，越来越多，这样它就会成为你的第二天性。"
+    },
+    {
+      "start_ms": 152110,
+      "end_ms": 157300,
+      "en": "So the three big things you'll get out of this class are knowledge of concepts, obviously--",
+      "zh": "所以你将从这门课中学到的三件大事显然是概念知识——"
+    },
+    {
+      "start_ms": 157300,
+      "end_ms": 163840,
+      "en": "we're going to learn some computer science ideas-- programming skill, and problem solving--",
+      "zh": "我们将学习一些计算机科学思想——编程技巧和问题解决——"
+    },
+    {
+      "start_ms": 163840,
+      "end_ms": 165190,
+      "en": "problem solving skills.",
+      "zh": "解决问题的能力。"
+    },
+    {
+      "start_ms": 165190,
+      "end_ms": 170500,
+      "en": "Lectures and exams basically help you with your knowledge of-- test your knowledge of concepts",
+      "zh": "讲座和考试基本上可以帮助您了解您的知识 - 测试您的概念知识"
+    },
+    {
+      "start_ms": 170500,
+      "end_ms": 172690,
+      "en": "and help you get knowledge of concepts.",
+      "zh": "并帮助您获得概念知识。"
+    },
+    {
+      "start_ms": 172690,
+      "end_ms": 176650,
+      "en": "Finger exercises give you the programming skills.",
+      "zh": "手指练习可以提高您的编程技能。"
+    },
+    {
+      "start_ms": 176650,
+      "end_ms": 179950,
+      "en": "And the problem sets help you with problem solving.",
+      "zh": "问题集可以帮助您解决问题。"
+    },
+    {
+      "start_ms": 179950,
+      "end_ms": 184070,
+      "en": "Basically, if you're given an English version of-- a problem",
+      "zh": "基本上，如果给你一个英文版本——一个问题"
+    },
+    {
+      "start_ms": 184070,
+      "end_ms": 187520,
+      "en": "in English, how do you go from that",
+      "zh": "用英语，你如何从那开始"
+    },
+    {
+      "start_ms": 187520,
+      "end_ms": 190730,
+      "en": "to thinking about what computer science concepts can I apply?",
+      "zh": "思考我可以应用哪些计算机科学概念？"
+    },
+    {
+      "start_ms": 190730,
+      "end_ms": 194300,
+      "en": "And then after that, how do I take those computer science",
+      "zh": "然后，我该如何学习计算机科学"
+    },
+    {
+      "start_ms": 194300,
+      "end_ms": 197340,
+      "en": "concepts and actually do the programming?",
+      "zh": "概念并实际进行编程？"
+    },
+    {
+      "start_ms": 197340,
+      "end_ms": 200760,
+      "en": "So what are some topics we'll be covering?",
+      "zh": "那么我们将讨论哪些主题？"
+    },
+    {
+      "start_ms": 200760,
+      "end_ms": 204800,
+      "en": "We will be, at the core of it, learning computational thinking.",
+      "zh": "我们的核心将是学习计算思维。"
+    },
+    {
+      "start_ms": 204800,
+      "end_ms": 208880,
+      "en": "So in the future, when you encounter a problem,",
+      "zh": "所以以后当你遇到问题的时候，"
+    },
+    {
+      "start_ms": 208880,
+      "end_ms": 214100,
+      "en": "your first thought shouldn't be, How do I mathematically solve this? or, How do I brute force",
+      "zh": "你的第一个想法不应该是，我该如何用数学方法解决这个问题？或者，我该如何暴力破解"
+    },
+    {
+      "start_ms": 214100,
+      "end_ms": 215700,
+      "en": "or manually solve this problem?",
+      "zh": "或者手动解决这个问题？"
+    },
+    {
+      "start_ms": 215700,
+      "end_ms": 219248,
+      "en": "How can I apply computation to help me solve this problem?",
+      "zh": "我如何应用计算来帮助我解决这个问题？"
+    },
+    {
+      "start_ms": 219248,
+      "end_ms": 224330,
+      "en": "And throughout these lectures, you're going to see some examples of us applying computation",
+      "zh": "在这些讲座中，您将看到我们应用计算的一些示例"
+    },
+    {
+      "start_ms": 224330,
+      "end_ms": 231060,
+      "en": "to a problem you might have already seen and maybe solved mathematically, which is pretty cool.",
+      "zh": "解决一个你可能已经见过并且可能已经用数学方法解决的问题，这非常酷。"
+    },
+    {
+      "start_ms": 231060,
+      "end_ms": 234710,
+      "en": "Obviously, to get that, we're going to learn the Python programming language.",
+      "zh": "显然，为了做到这一点，我们将学习 Python 编程语言。"
+    },
+    {
+      "start_ms": 234710,
+      "end_ms": 239600,
+      "en": "Once we get the basics, we're going to see how we can start to structure our code",
+      "zh": "一旦我们掌握了基础知识，我们将了解如何开始构建我们的代码"
+    },
+    {
+      "start_ms": 239600,
+      "end_ms": 244670,
+      "en": "to look a little bit better so we don't just have a bunch of code dumped in a file.",
+      "zh": "看起来更好一点，这样我们就不只是将一堆代码转储到文件中。"
+    },
+    {
+      "start_ms": 244670,
+      "end_ms": 246530,
+      "en": "We're going to start to organize our code",
+      "zh": "我们要开始组织我们的代码"
+    },
+    {
+      "start_ms": 246530,
+      "end_ms": 251360,
+      "en": "and see how we can make it neat, readable, and modular.",
+      "zh": "看看我们如何使它变得整洁、可读和模块化。"
+    },
+    {
+      "start_ms": 251360,
+      "end_ms": 256970,
+      "en": "And then towards the-- not in this lecture but in a couple of lectures",
+      "zh": "然后是——不是在这个讲座中，而是在几个讲座中"
+    },
+    {
+      "start_ms": 256970,
+      "end_ms": 260959,
+      "en": "and as a theme throughout this class, we're going to look at some algorithms.",
+      "zh": "作为本课程的主题，我们将研究一些算法。"
+    },
+    {
+      "start_ms": 260959,
+      "end_ms": 263300,
+      "en": "They're not super complicated, but they're",
+      "zh": "它们并不是非常复杂，但是它们"
+    },
+    {
+      "start_ms": 263300,
+      "end_ms": 268190,
+      "en": "kind of the base algorithms for a bunch of algorithms you might see in the future if you",
+      "zh": "如果您将来可能会看到一堆算法的基本算法"
+    },
+    {
+      "start_ms": 268190,
+      "end_ms": 270708,
+      "en": "decide to take more CS classes.",
+      "zh": "决定参加更多的 CS 课程。"
+    },
+    {
+      "start_ms": 270708,
+      "end_ms": 272250,
+      "en": "Lastly, towards the end of the class,",
+      "zh": "最后，在课程即将结束时，"
+    },
+    {
+      "start_ms": 272250,
+      "end_ms": 274940,
+      "en": "we're going to see algorithmic complexity, which basically",
+      "zh": "我们将看到算法的复杂性，基本上"
+    },
+    {
+      "start_ms": 274940,
+      "end_ms": 280160,
+      "en": "means we're going to start asking or trying to answer the question, how do we know the programs",
+      "zh": "意味着我们要开始询问或尝试回答这个问题，我们如何知道这些程序"
+    },
+    {
+      "start_ms": 280160,
+      "end_ms": 282070,
+      "en": "we write are efficient?",
+      "zh": "我们写的有效率吗？"
+    },
+    {
+      "start_ms": 282070,
+      "end_ms": 284570,
+      "en": "We can write programs, but how do we know that they're fast,",
+      "zh": "我们可以编写程序，但我们如何知道它们速度快，"
+    },
+    {
+      "start_ms": 284570,
+      "end_ms": 288620,
+      "en": "and how do we know that they don't take up all the memory in the computer?",
+      "zh": "我们怎么知道它们没有占用计算机中的所有内存？"
+    },
+    {
+      "start_ms": 288620,
+      "end_ms": 295670,
+      "en": "So things like that, comparing different algorithms that do the same thing against each other.",
+      "zh": "就这样，比较执行相同操作的不同算法。"
+    },
+    {
+      "start_ms": 295670,
+      "end_ms": 300340,
+      "en": "So if there's no questions-- again, as I said, a bunch of this information",
+      "zh": "所以，如果没有问题的话——正如我所说，一堆这样的信息"
+    },
+    {
+      "start_ms": 300340,
+      "end_ms": 305840,
+      "en": "is already in the handout plus more-- we can begin.",
+      "zh": "已经在讲义中加上更多内容——我们可以开始了。"
+    },
+    {
+      "start_ms": 305840,
+      "end_ms": 311240,
+      "en": "OK, so let's start by talking about knowledge.",
+      "zh": "好啦，那么我们就先从知识点开始说起吧。"
+    },
+    {
+      "start_ms": 311240,
+      "end_ms": 317420,
+      "en": "Declarative knowledge is a statement of fact, and a lot of us probably in math and in the past",
+      "zh": "陈述性知识是对事实的陈述，我们很多人可能在数学和过去"
+    },
+    {
+      "start_ms": 317420,
+      "end_ms": 319250,
+      "en": "have worked with declarative knowledge.",
+      "zh": "曾使用陈述性知识。"
+    },
+    {
+      "start_ms": 319250,
+      "end_ms": 323570,
+      "en": "But this is not how computer science, this is not how this class works.",
+      "zh": "但这不是计算机科学的方式，这不是这门课的运作方式。"
+    },
+    {
+      "start_ms": 323570,
+      "end_ms": 325940,
+      "en": "In computer science what we do is we",
+      "zh": "在计算机科学中，我们所做的是"
+    },
+    {
+      "start_ms": 325940,
+      "end_ms": 330540,
+      "en": "work with imperative knowledge, which is basically a recipe, how to do something.",
+      "zh": "使用命令性知识来工作，这基本上是一个秘诀，即如何做某事。"
+    },
+    {
+      "start_ms": 330540,
+      "end_ms": 333050,
+      "en": "And when we're programming, all we're doing",
+      "zh": "当我们编程时，我们所做的一切"
+    },
+    {
+      "start_ms": 333050,
+      "end_ms": 335870,
+      "en": "is writing a recipe for the computer to do something.",
+      "zh": "正在为计算机编写一个执行某些操作的方法。"
+    },
+    {
+      "start_ms": 335870,
+      "end_ms": 337920,
+      "en": "That's it.",
+      "zh": "就是这样。"
+    },
+    {
+      "start_ms": 337920,
+      "end_ms": 340530,
+      "en": "So here's a numerical example.",
+      "zh": "这是一个数值示例。"
+    },
+    {
+      "start_ms": 340530,
+      "end_ms": 344210,
+      "en": "The first statement is a declarative statement.",
+      "zh": "第一条语句是声明性语句。"
+    },
+    {
+      "start_ms": 344210,
+      "end_ms": 347930,
+      "en": "The square root of a number x is y such that y times y is equal to x.",
+      "zh": "数字 x 的平方根是 y，使得 y 乘以 y 等于 x。"
+    },
+    {
+      "start_ms": 347930,
+      "end_ms": 353600,
+      "en": "There are many possible values for x and y that this statement can be true, right?",
+      "zh": "x 和 y 有很多可能的值，这个陈述可以是正确的，对吗？"
+    },
+    {
+      "start_ms": 353600,
+      "end_ms": 357380,
+      "en": "But if we gave that statement to a computer, it wouldn't know what to do with it.",
+      "zh": "但如果我们把这个语句交给计算机，它就不知道如何处理它。"
+    },
+    {
+      "start_ms": 357380,
+      "end_ms": 363440,
+      "en": "What we need to do is tell the computer how to find the square root of a number",
+      "zh": "我们需要做的是告诉计算机如何求一个数的平方根"
+    },
+    {
+      "start_ms": 363440,
+      "end_ms": 366060,
+      "en": "and then tell us what the square root of that number is.",
+      "zh": "然后告诉我们这个数字的平方根是多少。"
+    },
+    {
+      "start_ms": 366060,
+      "end_ms": 369380,
+      "en": "And so the computer then needs a recipe.",
+      "zh": "所以计算机需要一个食谱。"
+    },
+    {
+      "start_ms": 369380,
+      "end_ms": 373010,
+      "en": "So the recipe, a really simple one for finding the square root of a number,",
+      "zh": "所以这个方法，一个非常简单的求数字平方根的方法，"
+    },
+    {
+      "start_ms": 373010,
+      "end_ms": 375500,
+      "en": "is steps one, two, three.",
+      "zh": "是步骤一、二、三。"
+    },
+    {
+      "start_ms": 375500,
+      "end_ms": 380680,
+      "en": "So what we do is-- let's say we want to find the square root of 16.",
+      "zh": "所以我们要做的是——假设我们想要找到 16 的平方根。"
+    },
+    {
+      "start_ms": 380680,
+      "end_ms": 383950,
+      "en": "We obviously know it's four, but the computer doesn't.",
+      "zh": "我们显然知道它是四，但计算机不知道。"
+    },
+    {
+      "start_ms": 383950,
+      "end_ms": 385530,
+      "en": "And so we give it an initial guess.",
+      "zh": "所以我们给出一个初步的猜测。"
+    },
+    {
+      "start_ms": 385530,
+      "end_ms": 387680,
+      "en": "Let's say the guess is three.",
+      "zh": "假设猜测是三。"
+    },
+    {
+      "start_ms": 387680,
+      "end_ms": 389400,
+      "en": "How do we go from there?",
+      "zh": "我们如何从那里开始？"
+    },
+    {
+      "start_ms": 389400,
+      "end_ms": 397140,
+      "en": "So the steps we follow-- step one, if 3 times 3, 9, is close enough to 16, we can stop.",
+      "zh": "所以我们遵循的步骤——第一步，如果 3 乘以 3、9 足够接近 16，我们可以停止。"
+    },
+    {
+      "start_ms": 397140,
+      "end_ms": 399320,
+      "en": "It's not really close enough for me.",
+      "zh": "对我来说还不够近。"
+    },
+    {
+      "start_ms": 399320,
+      "end_ms": 401910,
+      "en": "So let's keep going.",
+      "zh": "所以让我们继续吧。"
+    },
+    {
+      "start_ms": 401910,
+      "end_ms": 406940,
+      "en": "Step two-- otherwise, we're going to make a new guess by averaging g,",
+      "zh": "第二步——否则，我们将通过平均 g 来做出新的猜测，"
+    },
+    {
+      "start_ms": 406940,
+      "end_ms": 412280,
+      "en": "which is our original guess, 3, and x over g, which is 16 over 3.",
+      "zh": "这是我们最初的猜测，3，x 除以 g，即 16 除以 3。"
+    },
+    {
+      "start_ms": 412280,
+      "end_ms": 414420,
+      "en": "16 was the square root we wanted to find.",
+      "zh": "16 是我们想要求的平方根。"
+    },
+    {
+      "start_ms": 414420,
+      "end_ms": 418210,
+      "en": "So our next guess is 4.17.",
+      "zh": "所以我们的下一个猜测是 4.17。"
+    },
+    {
+      "start_ms": 418210,
+      "end_ms": 422200,
+      "en": "OK, using the new guess, repeat the process until we are close enough.",
+      "zh": "好的，使用新的猜测，重复这个过程，直到我们足够接近。"
+    },
+    {
+      "start_ms": 422200,
+      "end_ms": 423910,
+      "en": "So we go back to step one.",
+      "zh": "所以我们回到第一步。"
+    },
+    {
+      "start_ms": 423910,
+      "end_ms": 425800,
+      "en": "That's the first part of the process.",
+      "zh": "这是该过程的第一部分。"
+    },
+    {
+      "start_ms": 425800,
+      "end_ms": 427210,
+      "en": "We find guess squared.",
+      "zh": "我们找到猜测平方。"
+    },
+    {
+      "start_ms": 427210,
+      "end_ms": 430390,
+      "en": "4.17 squared is 17.36.",
+      "zh": "4.17 的平方是 17.36。"
+    },
+    {
+      "start_ms": 430390,
+      "end_ms": 433450,
+      "en": "So now we say, is that close enough?",
+      "zh": "现在我们说，这足够接近了吗？"
+    },
+    {
+      "start_ms": 433450,
+      "end_ms": 434290,
+      "en": "Not really.",
+      "zh": "并不真地。"
+    },
+    {
+      "start_ms": 434290,
+      "end_ms": 434830,
+      "en": "It's not.",
+      "zh": "它不是。"
+    },
+    {
+      "start_ms": 434830,
+      "end_ms": 435650,
+      "en": "It's 17.",
+      "zh": "17 了。"
+    },
+    {
+      "start_ms": 435650,
+      "end_ms": 437600,
+      "en": "It's not really even close to 16.",
+      "zh": "它实际上还没有接近16。"
+    },
+    {
+      "start_ms": 437600,
+      "end_ms": 439450,
+      "en": "So let's do it again.",
+      "zh": "那么让我们再做一次。"
+    },
+    {
+      "start_ms": 439450,
+      "end_ms": 446140,
+      "en": "We make a new guess by averaging 4.17 and 16 divided by 4.17.",
+      "zh": "我们通过平均 4.17 和 16 除以 4.17 来做出新的猜测。"
+    },
+    {
+      "start_ms": 446140,
+      "end_ms": 450150,
+      "en": "That gives us our new guess, 4.0035.",
+      "zh": "这给了我们新的猜测，4.0035。"
+    },
+    {
+      "start_ms": 450150,
+      "end_ms": 454210,
+      "en": "OK, next step, using the new guess, we repeat the process.",
+      "zh": "好的，下一步，使用新的猜测，我们重复这个过程。"
+    },
+    {
+      "start_ms": 454210,
+      "end_ms": 460080,
+      "en": "So 4.0035 squared is 16.277-- .0277.",
+      "zh": "所以 4.0035 的平方是 16.277-- .0277。"
+    },
+    {
+      "start_ms": 460080,
+      "end_ms": 462720,
+      "en": "Is that close enough to x?",
+      "zh": "足够接近 x 吗？"
+    },
+    {
+      "start_ms": 462720,
+      "end_ms": 464490,
+      "en": "Yeah, I could be happy with this.",
+      "zh": "是的，我对此感到高兴。"
+    },
+    {
+      "start_ms": 464490,
+      "end_ms": 467970,
+      "en": "I could stop there because we're within sort of plus/minus 1.",
+      "zh": "我可以就此打住，因为我们的差距在正负 1 之内。"
+    },
+    {
+      "start_ms": 467970,
+      "end_ms": 469300,
+      "en": "So I'm OK with that.",
+      "zh": "所以我对此很满意。"
+    },
+    {
+      "start_ms": 469300,
+      "end_ms": 472320,
+      "en": "But if we want it to be within plus or minus 1 times 10",
+      "zh": "但如果我们希望它在正负1乘10之内"
+    },
+    {
+      "start_ms": 472320,
+      "end_ms": 478760,
+      "en": "to the negative 6 or 7 or something like that, then we would continue the process.",
+      "zh": "到负数 6 或 7 或类似的值，然后我们将继续该过程。"
+    },
+    {
+      "start_ms": 478760,
+      "end_ms": 481840,
+      "en": "So really what we had there is an algorithm.",
+      "zh": "所以我们真正拥有的是一种算法。"
+    },
+    {
+      "start_ms": 481840,
+      "end_ms": 484900,
+      "en": "It's a sequence of steps-- step one, step two, step three.",
+      "zh": "这是一系列步骤——第一步、第二步、第三步。"
+    },
+    {
+      "start_ms": 484900,
+      "end_ms": 487450,
+      "en": "There's some sort of flow of control.",
+      "zh": "有某种控制流。"
+    },
+    {
+      "start_ms": 487450,
+      "end_ms": 493640,
+      "en": "We had a place where we said if the guess is close enough, then we can stop.",
+      "zh": "我们有一个地方说，如果猜测足够接近，那么我们就可以停下来。"
+    },
+    {
+      "start_ms": 493640,
+      "end_ms": 495550,
+      "en": "Otherwise, we do something else.",
+      "zh": "否则，我们就做别的事情。"
+    },
+    {
+      "start_ms": 495550,
+      "end_ms": 499240,
+      "en": "We had another flow of control where we said repeat this thing.",
+      "zh": "我们有另一个控制流程，我们说重复这件事。"
+    },
+    {
+      "start_ms": 499240,
+      "end_ms": 503160,
+      "en": "So we're kind of not going linearly, but we're changing the flow.",
+      "zh": "所以我们不是线性前进，而是改变流程。"
+    },
+    {
+      "start_ms": 503160,
+      "end_ms": 505740,
+      "en": "And then lastly is a way to stop.",
+      "zh": "最后是一种停止的方法。"
+    },
+    {
+      "start_ms": 505740,
+      "end_ms": 507810,
+      "en": "We don't want the algorithm to go on forever.",
+      "zh": "我们不希望算法永远持续下去。"
+    },
+    {
+      "start_ms": 507810,
+      "end_ms": 509370,
+      "en": "We would like to stop at some point.",
+      "zh": "我们想在某个时候停下来。"
+    },
+    {
+      "start_ms": 509370,
+      "end_ms": 512429,
+      "en": "And this stopping point, I was kind of vague about it.",
+      "zh": "对于这个停止点，我有点模糊。"
+    },
+    {
+      "start_ms": 512429,
+      "end_ms": 519669,
+      "en": "But it could be when we were within plus or minus 1 of the actual answer.",
+      "zh": "但也可能是当我们与实际答案相差正负 1 的范围内时。"
+    },
+    {
+      "start_ms": 519669,
+      "end_ms": 524680,
+      "en": "And so recipes are basically algorithms, right?",
+      "zh": "所以菜谱基本上就是算法，对吧？"
+    },
+    {
+      "start_ms": 524680,
+      "end_ms": 532020,
+      "en": "My grandmother was basically teaching algorithms when she would teach me to bake a cake.",
+      "zh": "我的祖母教我烤蛋糕时基本上是在教算法。"
+    },
+    {
+      "start_ms": 532020,
+      "end_ms": 535380,
+      "en": "She didn't call it that, but she was really.",
+      "zh": "她没有这么叫，但她确实是这样。"
+    },
+    {
+      "start_ms": 535380,
+      "end_ms": 538410,
+      "en": "And so even recipes have that same structure.",
+      "zh": "因此，即使是食谱也具有相同的结构。"
+    },
+    {
+      "start_ms": 538410,
+      "end_ms": 539697,
+      "en": "There's a sequence of steps.",
+      "zh": "有一系列步骤。"
+    },
+    {
+      "start_ms": 539697,
+      "end_ms": 540780,
+      "en": "There's a flow of control.",
+      "zh": "有控制流。"
+    },
+    {
+      "start_ms": 540780,
+      "end_ms": 543000,
+      "en": "Like, if you don't have egg, use egg substitute.",
+      "zh": "比如，如果你没有鸡蛋，就用鸡蛋替代品。"
+    },
+    {
+      "start_ms": 543000,
+      "end_ms": 546690,
+      "en": "Or repeat sticking a toothpick to see",
+      "zh": "或者用牙签重复粘一下看看"
+    },
+    {
+      "start_ms": 546690,
+      "end_ms": 549520,
+      "en": "if it comes out clean every minute or something like that.",
+      "zh": "如果它每分钟都干净或类似的东西。"
+    },
+    {
+      "start_ms": 549520,
+      "end_ms": 552210,
+      "en": "And then there's a way to stop.",
+      "zh": "然后就有办法停下来。"
+    },
+    {
+      "start_ms": 552210,
+      "end_ms": 556800,
+      "en": "When the toothpick comes out clean, you take it out of the oven, and you eat it.",
+      "zh": "当牙签干净的时候，你把它从烤箱里拿出来，然后就可以吃了。"
+    },
+    {
+      "start_ms": 556800,
+      "end_ms": 559700,
+      "en": "And so computers are machines that execute these algorithms.",
+      "zh": "因此，计算机是执行这些算法的机器。"
+    },
+    {
+      "start_ms": 559700,
+      "end_ms": 562190,
+      "en": "They're actually dumb.",
+      "zh": "他们其实是傻子。"
+    },
+    {
+      "start_ms": 562190,
+      "end_ms": 564240,
+      "en": "Computers are not very smart.",
+      "zh": "计算机不是很聪明。"
+    },
+    {
+      "start_ms": 564240,
+      "end_ms": 566220,
+      "en": "They don't make decisions on their own.",
+      "zh": "他们不会自己做决定。"
+    },
+    {
+      "start_ms": 566220,
+      "end_ms": 570440,
+      "en": "They just follow these sequences of steps that we told them to do.",
+      "zh": "他们只是按照我们告诉他们的步骤顺序进行操作。"
+    },
+    {
+      "start_ms": 570440,
+      "end_ms": 575000,
+      "en": "Computers are good at storing lots and lots of data.",
+      "zh": "计算机擅长存储大量数据。"
+    },
+    {
+      "start_ms": 575000,
+      "end_ms": 580520,
+      "en": "We can't really do that, but computers can store gigabytes of storage, terabytes even.",
+      "zh": "我们确实无法做到这一点，但计算机可以存储千兆字节、甚至兆兆字节的存储空间。"
+    },
+    {
+      "start_ms": 580520,
+      "end_ms": 584720,
+      "en": "And computers can do operations really, really quickly, which is something we can't do.",
+      "zh": "计算机可以非常非常快地进行运算，这是我们做不到的。"
+    },
+    {
+      "start_ms": 584720,
+      "end_ms": 587820,
+      "en": "They're good at those two things, but they're not very smart.",
+      "zh": "他们擅长这两件事，但他们不是很聪明。"
+    },
+    {
+      "start_ms": 587820,
+      "end_ms": 594180,
+      "en": "They can't make decisions unless they're told to make the decisions.",
+      "zh": "除非被告知要做出决定，否则他们无法做出决定。"
+    },
+    {
+      "start_ms": 594180,
+      "end_ms": 599240,
+      "en": "So really, the computer only does what you tell it to do.",
+      "zh": "事实上，计算机只会做你告诉它做的事情。"
+    },
+    {
+      "start_ms": 599240,
+      "end_ms": 605080,
+      "en": "And that's one of the big ideas that I want you to come away from this lecture with.",
+      "zh": "这是我希望你们在听完本次讲座后能够得到的重要想法之一。"
+    },
+    {
+      "start_ms": 605080,
+      "end_ms": 607420,
+      "en": "Computer only does what you tell it to do.",
+      "zh": "计算机只做你告诉它做的事。"
+    },
+    {
+      "start_ms": 607420,
+      "end_ms": 612520,
+      "en": "The sequences of steps that you tell it to do, that's the only thing it follows.",
+      "zh": "您告诉它执行的步骤序列是它唯一遵循的事情。"
+    },
+    {
+      "start_ms": 612520,
+      "end_ms": 615810,
+      "en": "So a little brief history just to make you appreciate",
+      "zh": "简单介绍一下历史只是为了让您欣赏"
+    },
+    {
+      "start_ms": 615810,
+      "end_ms": 622120,
+      "en": "programming, Python programming language before we actually get started with it is--",
+      "zh": "在我们真正开始使用 Python 编程语言之前，它是——"
+    },
+    {
+      "start_ms": 622120,
+      "end_ms": 627240,
+      "en": "so before the 1940s, we had these things called fixed program computers.",
+      "zh": "所以在 20 世纪 40 年代之前，我们有了称为固定程序计算机的东西。"
+    },
+    {
+      "start_ms": 627240,
+      "end_ms": 629280,
+      "en": "A pocket calculator as an example of that.",
+      "zh": "袖珍计算器就是一个例子。"
+    },
+    {
+      "start_ms": 629280,
+      "end_ms": 633910,
+      "en": "Every button was an operation.",
+      "zh": "每个按钮都是一次操作。"
+    },
+    {
+      "start_ms": 633910,
+      "end_ms": 636010,
+      "en": "In the little screen, you could use parentheses",
+      "zh": "在小屏幕中，您可以使用括号"
+    },
+    {
+      "start_ms": 636010,
+      "end_ms": 638110,
+      "en": "to put a bunch of different operations together,",
+      "zh": "将一堆不同的操作放在一起，"
+    },
+    {
+      "start_ms": 638110,
+      "end_ms": 641500,
+      "en": "but there was no way to store all these operations together",
+      "zh": "但没有办法将所有这些操作存储在一起"
+    },
+    {
+      "start_ms": 641500,
+      "end_ms": 646810,
+      "en": "to later put in different inputs for that same sequence of operations.",
+      "zh": "稍后为相同的操作序列输入不同的输入。"
+    },
+    {
+      "start_ms": 646810,
+      "end_ms": 652980,
+      "en": "You had to input it every single-- input those sequences of operations every single time.",
+      "zh": "你必须每次都输入它——每次都输入这些操作序列。"
+    },
+    {
+      "start_ms": 652980,
+      "end_ms": 657810,
+      "en": "After the 1940s, stored programs computers came into play.",
+      "zh": "20 世纪 40 年代后，存储程序计算机开始发挥作用。"
+    },
+    {
+      "start_ms": 657810,
+      "end_ms": 666390,
+      "en": "And they were able to store instructions to do things as data.",
+      "zh": "他们能够将执行操作的指令存储为数据。"
+    },
+    {
+      "start_ms": 666390,
+      "end_ms": 670860,
+      "en": "And there was a special program called an interpreter that executed these instructions.",
+      "zh": "有一个称为解释器的特殊程序可以执行这些指令。"
+    },
+    {
+      "start_ms": 670860,
+      "end_ms": 674370,
+      "en": "It knew how to follow simple sequences of steps.",
+      "zh": "它知道如何遵循简单的步骤序列。"
+    },
+    {
+      "start_ms": 674370,
+      "end_ms": 678180,
+      "en": "When the program told it to go to a different location, it did.",
+      "zh": "当程序告诉它去另一个位置时，它就这么做了。"
+    },
+    {
+      "start_ms": 678180,
+      "end_ms": 683780,
+      "en": "So it was basically executing these instructions.",
+      "zh": "所以它基本上是在执行这些指令。"
+    },
+    {
+      "start_ms": 683780,
+      "end_ms": 688730,
+      "en": "And the instructions that it did were arithmetic and logical,",
+      "zh": "它所做的指令是算术和逻辑的，"
+    },
+    {
+      "start_ms": 688730,
+      "end_ms": 690770,
+      "en": "so addition, subtraction, things like that;",
+      "zh": "加法、减法等等；"
+    },
+    {
+      "start_ms": 690770,
+      "end_ms": 694280,
+      "en": "simple tests like checking for equality between two values;",
+      "zh": "简单的测试，例如检查两个值之间是否相等；"
+    },
+    {
+      "start_ms": 694280,
+      "end_ms": 699560,
+      "en": "and moving data, so taking this value and putting it at a different memory location.",
+      "zh": "并移动数据，因此获取该值并将其放在不同的内存位置。"
+    },
+    {
+      "start_ms": 699560,
+      "end_ms": 701860,
+      "en": "So I just wanted to give you a really brief overview,",
+      "zh": "所以我只想给你一个非常简短的概述，"
+    },
+    {
+      "start_ms": 701860,
+      "end_ms": 707410,
+      "en": "and this is not super accurate, but it gives you a sense of how exactly things happen",
+      "zh": "这并不是非常准确，但它可以让你了解事情到底是如何发生的"
+    },
+    {
+      "start_ms": 707410,
+      "end_ms": 710420,
+      "en": "low level in the computer.",
+      "zh": "计算机中的低电平。"
+    },
+    {
+      "start_ms": 710420,
+      "end_ms": 714040,
+      "en": "So the computer basically has memory, where things are stored.",
+      "zh": "所以计算机基本上有内存，用来存储东西。"
+    },
+    {
+      "start_ms": 714040,
+      "end_ms": 717730,
+      "en": "It has an arithmetic logic unit that does operations.",
+      "zh": "它有一个进行运算的算术逻辑单元。"
+    },
+    {
+      "start_ms": 717730,
+      "end_ms": 721810,
+      "en": "It knows how to add things, subtract things, multiply things, compare things.",
+      "zh": "它知道如何加、减、乘、比较。"
+    },
+    {
+      "start_ms": 721810,
+      "end_ms": 726590,
+      "en": "And then it has the control unit, where this program counter is set.",
+      "zh": "然后它有控制单元，在其中设置程序计数器。"
+    },
+    {
+      "start_ms": 726590,
+      "end_ms": 728610,
+      "en": "And this is where you put a program in.",
+      "zh": "这就是你放置程序的地方。"
+    },
+    {
+      "start_ms": 728610,
+      "end_ms": 730570,
+      "en": "So let's see if this works.",
+      "zh": "那么让我们看看这是否有效。"
+    },
+    {
+      "start_ms": 730570,
+      "end_ms": 732280,
+      "en": "This is a program.",
+      "zh": "这是一个程序。"
+    },
+    {
+      "start_ms": 732280,
+      "end_ms": 734480,
+      "en": "And up here is our memory.",
+      "zh": "这里是我们的记忆。"
+    },
+    {
+      "start_ms": 734480,
+      "end_ms": 738250,
+      "en": "So we have a bunch of memory locations, 3456, 3457.",
+      "zh": "所以我们有一堆内存位置，3456、3457。"
+    },
+    {
+      "start_ms": 738250,
+      "end_ms": 744750,
+      "en": "And at each of these memory locations, we have some values stored, prefilled.",
+      "zh": "在每个内存位置，我们都存储和预填充了一些值。"
+    },
+    {
+      "start_ms": 744750,
+      "end_ms": 748170,
+      "en": "So when we first run this program, what ends up happening",
+      "zh": "所以当我们第一次运行这个程序时，最终会发生什么"
+    },
+    {
+      "start_ms": 748170,
+      "end_ms": 755650,
+      "en": "is that the interpreter sees the first instruction, Add, the values at 3456 and 3457 together.",
+      "zh": "是解释器看到第一条指令 Add，同时看到 3456 和 3457 处的值。"
+    },
+    {
+      "start_ms": 755650,
+      "end_ms": 760710,
+      "en": "So it goes to these memory locations here, grabs the 3 and the 4, and sends them",
+      "zh": "所以它会转到这里的这些内存位置，抓取 3 和 4，然后发送它们"
+    },
+    {
+      "start_ms": 760710,
+      "end_ms": 762480,
+      "en": "to the Arithmetic Logic Unit.",
+      "zh": "到算术逻辑单元。"
+    },
+    {
+      "start_ms": 762480,
+      "end_ms": 764710,
+      "en": "The ALU knows how to do the addition.",
+      "zh": "ALU 知道如何进行加法。"
+    },
+    {
+      "start_ms": 764710,
+      "end_ms": 769560,
+      "en": "So it adds 3 plus 4, 7, and sends the result back here.",
+      "zh": "所以它将 3 加 4、7 相加，并将结果发送回此处。"
+    },
+    {
+      "start_ms": 769560,
+      "end_ms": 772710,
+      "en": "Now, we never told it to store that result anywhere.",
+      "zh": "现在，我们从未告诉它将该结果存储在任何地方。"
+    },
+    {
+      "start_ms": 772710,
+      "end_ms": 777270,
+      "en": "But the next instruction says Store the value you just got back from the ALU",
+      "zh": "但下一条指令说存储你刚刚从 ALU 返回的值"
+    },
+    {
+      "start_ms": 777270,
+      "end_ms": 779760,
+      "en": "at this memory location, 3458.",
+      "zh": "在这个内存位置，3458。"
+    },
+    {
+      "start_ms": 779760,
+      "end_ms": 788320,
+      "en": "So the next step basically takes that 7 and stores it at memory location 3458.",
+      "zh": "所以下一步基本上采用 7 并将其存储在内存位置 3458 处。"
+    },
+    {
+      "start_ms": 788320,
+      "end_ms": 792650,
+      "en": "Super tedious-- all we did was add 3 plus 4.",
+      "zh": "超级乏味——我们所做的只是 3 加 4。"
+    },
+    {
+      "start_ms": 792650,
+      "end_ms": 794060,
+      "en": "We do that again.",
+      "zh": "我们再次这样做。"
+    },
+    {
+      "start_ms": 794060,
+      "end_ms": 798020,
+      "en": "We add the values at 7889 and 7890.",
+      "zh": "我们将 7889 和 7890 处的值相加。"
+    },
+    {
+      "start_ms": 798020,
+      "end_ms": 799310,
+      "en": "So it goes in the memory.",
+      "zh": "所以它就留在了记忆里。"
+    },
+    {
+      "start_ms": 799310,
+      "end_ms": 803410,
+      "en": "It grabs the 5 and the 2, sends it to the ALU.",
+      "zh": "它抓取 5 和 2，将其发送到 ALU。"
+    },
+    {
+      "start_ms": 803410,
+      "end_ms": 812270,
+      "en": "The ALU calculates it as 7, brings it back, and then we store that in location 7891.",
+      "zh": "ALU 将其计算为 7，将其返回，然后将其存储在位置 7891 中。"
+    },
+    {
+      "start_ms": 812270,
+      "end_ms": 814970,
+      "en": "And then after that, all we've done is two additions.",
+      "zh": "之后，我们所做的只是添加了两个内容。"
+    },
+    {
+      "start_ms": 814970,
+      "end_ms": 821780,
+      "en": "And then the next instruction says Compare the values at memory locations 3458 and 7891.",
+      "zh": "然后下一条指令说比较内存位置 3458 和 7891 处的值。"
+    },
+    {
+      "start_ms": 821780,
+      "end_ms": 825670,
+      "en": "So we're going to compare the 7 with the 7.",
+      "zh": "所以我们要比较 7 和 7。"
+    },
+    {
+      "start_ms": 825670,
+      "end_ms": 831350,
+      "en": "The ALU again does this comparison and says, all right, well, 7 and 7 are equivalent.",
+      "zh": "ALU 再次进行比较并说，好吧，7 和 7 是等价的。"
+    },
+    {
+      "start_ms": 831350,
+      "end_ms": 836860,
+      "en": "So this is true or whatever it wants to give back to the interpreter.",
+      "zh": "所以这是真的或者它想返回给解释器的任何东西。"
+    },
+    {
+      "start_ms": 836860,
+      "end_ms": 841820,
+      "en": "And then the last instruction here we have is Print the result of that comparison.",
+      "zh": "然后我们这里的最后一条指令是打印比较的结果。"
+    },
+    {
+      "start_ms": 841820,
+      "end_ms": 844930,
+      "en": "So we print True because they were equal.",
+      "zh": "所以我们打印 True 因为它们是相等的。"
+    },
+    {
+      "start_ms": 844930,
+      "end_ms": 850160,
+      "en": "Again, super high level, but it kind of gives you an appreciation for programming languages",
+      "zh": "同样，超高水平，但它可以让你对编程语言有一个欣赏"
+    },
+    {
+      "start_ms": 850160,
+      "end_ms": 850750,
+      "en": "these days.",
+      "zh": "这些天。"
+    },
+    {
+      "start_ms": 850750,
+      "end_ms": 856470,
+      "en": "This is very tedious to write if we had to write programs in this manner.",
+      "zh": "如果我们必须以这种方式编写程序，那么写起来非常乏味。"
+    },
+    {
+      "start_ms": 856470,
+      "end_ms": 860400,
+      "en": "Alan Turing a long time ago showed that you can compute anything with actually",
+      "zh": "艾伦图灵很久以前就表明你可以用实际计算任何东西"
+    },
+    {
+      "start_ms": 860400,
+      "end_ms": 863700,
+      "en": "an even more basic set of primitives, not addition, subtraction.",
+      "zh": "一组更基本的原语，而不是加法、减法。"
+    },
+    {
+      "start_ms": 863700,
+      "end_ms": 866640,
+      "en": "But instead, with a tape, you would actually",
+      "zh": "但相反，用磁带，你实际上会"
+    },
+    {
+      "start_ms": 866640,
+      "end_ms": 869820,
+      "en": "have six primitives-- move the tape left, move the tape right,",
+      "zh": "有六个原语——向左移动磁带，向右移动磁带，"
+    },
+    {
+      "start_ms": 869820,
+      "end_ms": 873780,
+      "en": "read the value at the tape, put a value on the tape,",
+      "zh": "读取磁带上的值，将值放在磁带上，"
+    },
+    {
+      "start_ms": 873780,
+      "end_ms": 878130,
+      "en": "erase the value from the tape, and no operation.",
+      "zh": "从磁带上删除该值，并且不进行任何操作。"
+    },
+    {
+      "start_ms": 878130,
+      "end_ms": 886760,
+      "en": "And so since he showed this what the result of it actually was is down here.",
+      "zh": "自从他展示了这个之后，实际的结果就在下面了。"
+    },
+    {
+      "start_ms": 886760,
+      "end_ms": 890820,
+      "en": "Anything computable in one language is computable in any other programming language.",
+      "zh": "任何可以用一种语言计算的东西也可以用任何其他编程语言计算。"
+    },
+    {
+      "start_ms": 890820,
+      "end_ms": 897530,
+      "en": "So if we had some program written in Java, that basically boils down to something super",
+      "zh": "因此，如果我们有一些用 Java 编写的程序，那么基本上可以归结为超级的东西"
+    },
+    {
+      "start_ms": 897530,
+      "end_ms": 902540,
+      "en": "long but something that is made up of these six primitives.",
+      "zh": "很长，但是由这六个原语组成。"
+    },
+    {
+      "start_ms": 902540,
+      "end_ms": 905150,
+      "en": "That means that if we boil down this program to these six",
+      "zh": "这意味着如果我们将这个计划归结为这六个"
+    },
+    {
+      "start_ms": 905150,
+      "end_ms": 910370,
+      "en": "primitives, we can build back up the same program in a completely different language.",
+      "zh": "原语，我们可以用完全不同的语言构建备份相同的程序。"
+    },
+    {
+      "start_ms": 910370,
+      "end_ms": 911660,
+      "en": "And that's really powerful.",
+      "zh": "这真的很强大。"
+    },
+    {
+      "start_ms": 911660,
+      "end_ms": 914400,
+      "en": "That's a really cool statement.",
+      "zh": "这是一个非常酷的声明。"
+    },
+    {
+      "start_ms": 914400,
+      "end_ms": 917970,
+      "en": "Now, we're not going to be working with those primitives.",
+      "zh": "现在，我们不会使用这些原语。"
+    },
+    {
+      "start_ms": 917970,
+      "end_ms": 923760,
+      "en": "We're going to be using the Python primitives, which are more convenient, and they allow",
+      "zh": "我们将使用 Python 原语，它更方便，并且允许"
+    },
+    {
+      "start_ms": 923760,
+      "end_ms": 926490,
+      "en": "us to do a lot more things in much less time.",
+      "zh": "我们可以在更短的时间内做更多的事情。"
+    },
+    {
+      "start_ms": 926490,
+      "end_ms": 932520,
+      "en": "I'm going to do a little comparison as we talk about the primitives of Python with English.",
+      "zh": "当我们谈论 Python 和英语的原语时，我将做一些比较。"
+    },
+    {
+      "start_ms": 932520,
+      "end_ms": 938430,
+      "en": "So in English, some of the primitives might be words or even we can do letters or characters.",
+      "zh": "所以在英语中，一些原语可能是单词，甚至我们可以做字母或字符。"
+    },
+    {
+      "start_ms": 938430,
+      "end_ms": 941785,
+      "en": "But we can say it's words.",
+      "zh": "但我们可以说这是文字。"
+    },
+    {
+      "start_ms": 941785,
+      "end_ms": 943410,
+      "en": "With characters, we can build up words.",
+      "zh": "有了字符，我们就可以构建单词。"
+    },
+    {
+      "start_ms": 943410,
+      "end_ms": 944993,
+      "en": "With words, we can build up sentences.",
+      "zh": "通过单词，我们可以构建句子。"
+    },
+    {
+      "start_ms": 944993,
+      "end_ms": 946710,
+      "en": "With sentences, we can build up stories.",
+      "zh": "通过句子，我们可以构建故事。"
+    },
+    {
+      "start_ms": 946710,
+      "end_ms": 950700,
+      "en": "With stories, we can build up books and things like that.",
+      "zh": "通过故事，我们可以建立书籍和类似的东西。"
+    },
+    {
+      "start_ms": 950700,
+      "end_ms": 958860,
+      "en": "In programming languages, the primitives are numbers, sequences of characters, operators",
+      "zh": "在编程语言中，原语是数字、字符序列、运算符"
+    },
+    {
+      "start_ms": 958860,
+      "end_ms": 964500,
+      "en": "like addition, multiplication, division,",
+      "zh": "如加法、乘法、除法、"
+    },
+    {
+      "start_ms": 964500,
+      "end_ms": 969160,
+      "en": "checking for equality, checking that something is greater than, things like that.",
+      "zh": "检查是否相等，检查是否大于，诸如此类。"
+    },
+    {
+      "start_ms": 969160,
+      "end_ms": 972210,
+      "en": "So once we have these primitives in a language,",
+      "zh": "因此，一旦我们在语言中拥有了这些原语，"
+    },
+    {
+      "start_ms": 972210,
+      "end_ms": 975700,
+      "en": "we can start to build up the syntax of the language.",
+      "zh": "我们可以开始构建该语言的语法。"
+    },
+    {
+      "start_ms": 975700,
+      "end_ms": 982050,
+      "en": "So in English, having something like noun and noun and noun doesn't make any sense.",
+      "zh": "所以在英语中，名词、名词、名词之类的东西没有任何意义。"
+    },
+    {
+      "start_ms": 982050,
+      "end_ms": 983980,
+      "en": "Cat dog boy doesn't make much sense.",
+      "zh": "猫狗男孩没有多大意义。"
+    },
+    {
+      "start_ms": 983980,
+      "end_ms": 986050,
+      "en": "It's not syntactically valid.",
+      "zh": "它在语法上无效。"
+    },
+    {
+      "start_ms": 986050,
+      "end_ms": 991100,
+      "en": "But noun verb noun is syntactically valid.",
+      "zh": "但名词动词名词在语法上是有效的。"
+    },
+    {
+      "start_ms": 991100,
+      "end_ms": 997890,
+      "en": "Similarly, in programming languages, we can have two objects kind of side by side.",
+      "zh": "类似地，在编程语言中，我们可以并排放置两个对象。"
+    },
+    {
+      "start_ms": 997890,
+      "end_ms": 1001090,
+      "en": "So here, this is a sequence of characters h and i.",
+      "zh": "所以在这里，这是字符 h 和 i 的序列。"
+    },
+    {
+      "start_ms": 1001090,
+      "end_ms": 1005270,
+      "en": "And this is the number 5 right beside that sequence of characters.",
+      "zh": "这是该字符序列旁边的数字 5。"
+    },
+    {
+      "start_ms": 1005270,
+      "end_ms": 1007372,
+      "en": "But that doesn't make any sense, right?",
+      "zh": "但这没有任何意义，对吧？"
+    },
+    {
+      "start_ms": 1007372,
+      "end_ms": 1010913,
+      "en": "What does it mean to have this sequence of characters and that number right beside it?",
+      "zh": "这个字符序列和旁边的数字意味着什么？"
+    },
+    {
+      "start_ms": 1010913,
+      "end_ms": 1012670,
+      "en": "It has no meaning in Python.",
+      "zh": "它在 Python 中没有任何意义。"
+    },
+    {
+      "start_ms": 1012670,
+      "end_ms": 1017480,
+      "en": "Instead, what we have to do is we have to add an operator in between these two objects.",
+      "zh": "相反，我们要做的是在这两个对象之间添加一个运算符。"
+    },
+    {
+      "start_ms": 1017480,
+      "end_ms": 1021550,
+      "en": "So here we add a little star operator in between the sequence of characters \"hi\"",
+      "zh": "所以在这里我们在字符序列“hi”之间添加一个小星号运算符"
+    },
+    {
+      "start_ms": 1021550,
+      "end_ms": 1022990,
+      "en": "and the number 5.",
+      "zh": "和数字5。"
+    },
+    {
+      "start_ms": 1022990,
+      "end_ms": 1028300,
+      "en": "And in Python, the meaning to this is I want to repeat the sequence of characters \"hi,\"",
+      "zh": "在 Python 中，其含义是我想重复字符序列“hi”，"
+    },
+    {
+      "start_ms": 1028300,
+      "end_ms": 1029770,
+      "en": "h-i, five times.",
+      "zh": "嗨，五次。"
+    },
+    {
+      "start_ms": 1029770,
+      "end_ms": 1033410,
+      "en": "So this would basically give me hi, hi, hi, hi, hi.",
+      "zh": "所以这基本上会让我嗨，嗨，嗨，嗨，嗨。"
+    },
+    {
+      "start_ms": 1033410,
+      "end_ms": 1041060,
+      "en": "So once we have sentences in English and expressions that are syntactically valid,",
+      "zh": "因此，一旦我们有了语法上有效的英语句子和表达方式，"
+    },
+    {
+      "start_ms": 1041060,
+      "end_ms": 1044280,
+      "en": "we can now talk about the static semantics of the language.",
+      "zh": "我们现在可以讨论该语言的静态语义。"
+    },
+    {
+      "start_ms": 1044280,
+      "end_ms": 1047150,
+      "en": "So in English, saying something like \"I are hungry\"",
+      "zh": "所以用英语说“我饿了”"
+    },
+    {
+      "start_ms": 1047150,
+      "end_ms": 1052010,
+      "en": "is syntactically correct, but it's not static--",
+      "zh": "语法上是正确的，但它不是静态的——"
+    },
+    {
+      "start_ms": 1052010,
+      "end_ms": 1057590,
+      "en": "it's not-- sorry, it doesn't have good static semantics.",
+      "zh": "抱歉，它没有良好的静态语义。"
+    },
+    {
+      "start_ms": 1057590,
+      "end_ms": 1064850,
+      "en": "There's no meaning-- there is no meaning to that because the \"are\" is for you or plural.",
+      "zh": "没有任何意义——没有任何意义，因为“are”是指你或复数。"
+    },
+    {
+      "start_ms": 1064850,
+      "end_ms": 1066620,
+      "en": "Similarly, in programming languages,",
+      "zh": "同样，在编程语言中，"
+    },
+    {
+      "start_ms": 1066620,
+      "end_ms": 1071000,
+      "en": "and this will differ depending on what programming language you use--",
+      "zh": "这会根据你使用的编程语言而有所不同——"
+    },
+    {
+      "start_ms": 1071000,
+      "end_ms": 1076610,
+      "en": "here, in the previous slide, we saw that you can use the star operator between the sequence",
+      "zh": "在上一张幻灯片中，我们看到您可以在序列之间使用星号运算符"
+    },
+    {
+      "start_ms": 1076610,
+      "end_ms": 1078020,
+      "en": "of characters and the number.",
+      "zh": "字符数和数量。"
+    },
+    {
+      "start_ms": 1078020,
+      "end_ms": 1081690,
+      "en": "And that meant repeat that sequence many times.",
+      "zh": "这意味着要多次重复该序列。"
+    },
+    {
+      "start_ms": 1081690,
+      "end_ms": 1087380,
+      "en": "But if we use a plus operator in between the sequence of characters and a number, that doesn't",
+      "zh": "但是如果我们在字符序列和数字之间使用加号运算符，则不会"
+    },
+    {
+      "start_ms": 1087380,
+      "end_ms": 1090410,
+      "en": "have any meaning in Python.",
+      "zh": "在Python中有任何意义。"
+    },
+    {
+      "start_ms": 1090410,
+      "end_ms": 1094700,
+      "en": "So it has a static semantic error, even though it's syntactically valid, right?",
+      "zh": "所以它有一个静态语义错误，即使它在语法上是有效的，对吗？"
+    },
+    {
+      "start_ms": 1094700,
+      "end_ms": 1101430,
+      "en": "We have operator-- sorry, object operator object.",
+      "zh": "我们有运算符——抱歉，是对象运算符对象。"
+    },
+    {
+      "start_ms": 1101430,
+      "end_ms": 1104490,
+      "en": "So, so far, we've been able to find really nice parallels",
+      "zh": "所以，到目前为止，我们已经能够找到非常好的相似之处"
+    },
+    {
+      "start_ms": 1104490,
+      "end_ms": 1108510,
+      "en": "with English, the English language and the programming languages.",
+      "zh": "与英语、英语语言和编程语言。"
+    },
+    {
+      "start_ms": 1108510,
+      "end_ms": 1113830,
+      "en": "But this is kind of where things break down, when we talk about the semantics of a language.",
+      "zh": "但这就是当我们谈论语言的语义时事情会崩溃的地方。"
+    },
+    {
+      "start_ms": 1113830,
+      "end_ms": 1117450,
+      "en": "So in English, you can have many different meanings.",
+      "zh": "所以在英语中，你可以有很多不同的含义。"
+    },
+    {
+      "start_ms": 1117450,
+      "end_ms": 1121680,
+      "en": "The chicken is ready to eat means let's eat this chicken.",
+      "zh": "鸡肉已经可以吃了，意味着我们可以吃这只鸡了。"
+    },
+    {
+      "start_ms": 1121680,
+      "end_ms": 1126060,
+      "en": "Or the chicken is ready to eat means the chicken wants to eat something.",
+      "zh": "或者鸡已经准备好吃意味着鸡想吃东西。"
+    },
+    {
+      "start_ms": 1126060,
+      "end_ms": 1130950,
+      "en": "Programming languages, there is no multiple meanings to a program that you write.",
+      "zh": "对于编程语言来说，您编写的程序没有多重含义。"
+    },
+    {
+      "start_ms": 1130950,
+      "end_ms": 1138000,
+      "en": "Because the computer, the machine, the language follows the set of instructions to a T,",
+      "zh": "因为计算机、机器、语言都遵循 T 的指令集，"
+    },
+    {
+      "start_ms": 1138000,
+      "end_ms": 1141870,
+      "en": "there is no ambiguity about what it needs to do.",
+      "zh": "它需要做什么是明确的。"
+    },
+    {
+      "start_ms": 1141870,
+      "end_ms": 1148350,
+      "en": "It just follows the instructions and does what it needs to do to the end, till it reaches the--",
+      "zh": "它只是按照指示去做它需要做的事情直到最后，直到它到达——"
+    },
+    {
+      "start_ms": 1148350,
+      "end_ms": 1150060,
+      "en": "it terminates the program.",
+      "zh": "它终止程序。"
+    },
+    {
+      "start_ms": 1150060,
+      "end_ms": 1154080,
+      "en": "And so programs only have one meaning, but the problem is it might not be the meaning",
+      "zh": "所以程序只有一种含义，但问题是它可能不是真正的含义"
+    },
+    {
+      "start_ms": 1154080,
+      "end_ms": 1157290,
+      "en": "that you intended it to have.",
+      "zh": "这是你想要的。"
+    },
+    {
+      "start_ms": 1157290,
+      "end_ms": 1159750,
+      "en": "And that's when things start to go wrong.",
+      "zh": "这就是事情开始出错的时候。"
+    },
+    {
+      "start_ms": 1159750,
+      "end_ms": 1164000,
+      "en": "We can have syntactic errors in our program, spelling errors",
+      "zh": "我们的程序中可能存在语法错误、拼写错误"
+    },
+    {
+      "start_ms": 1164000,
+      "end_ms": 1165840,
+      "en": "and indentation errors, things like that.",
+      "zh": "和缩进错误之类的事情。"
+    },
+    {
+      "start_ms": 1165840,
+      "end_ms": 1167270,
+      "en": "And those are easy to catch.",
+      "zh": "这些很容易捕获。"
+    },
+    {
+      "start_ms": 1167270,
+      "end_ms": 1171830,
+      "en": "Static semantic errors are 90% probably easy to catch.",
+      "zh": "静态语义错误 90% 可能很容易发现。"
+    },
+    {
+      "start_ms": 1171830,
+      "end_ms": 1175790,
+      "en": "But the problem comes in with the semantics.",
+      "zh": "但问题出在语义上。"
+    },
+    {
+      "start_ms": 1175790,
+      "end_ms": 1181770,
+      "en": "The meaning that you intended this program to have might not be what it's actually doing.",
+      "zh": "您希望该程序具有的含义可能不是它实际执行的操作。"
+    },
+    {
+      "start_ms": 1181770,
+      "end_ms": 1184800,
+      "en": "And that's where most of my errors happen.",
+      "zh": "这就是我大部分错误发生的地方。"
+    },
+    {
+      "start_ms": 1184800,
+      "end_ms": 1187130,
+      "en": "And that's where I get super frustrated when I program.",
+      "zh": "这就是我在编程时感到非常沮丧的地方。"
+    },
+    {
+      "start_ms": 1187130,
+      "end_ms": 1189630,
+      "en": "And that's probably where you guys will get super frustrated",
+      "zh": "这可能就是你们会感到超级沮丧的地方"
+    },
+    {
+      "start_ms": 1189630,
+      "end_ms": 1191600,
+      "en": "too because you write a program that you think",
+      "zh": "也是因为你写了一个你认为的程序"
+    },
+    {
+      "start_ms": 1191600,
+      "end_ms": 1196040,
+      "en": "is doing one thing, but instead, either it crashes right away,",
+      "zh": "正在做一件事，但相反，它要么立即崩溃，"
+    },
+    {
+      "start_ms": 1196040,
+      "end_ms": 1199520,
+      "en": "or it runs forever and doesn't really stop, or it terminates,",
+      "zh": "或者它会永远运行并且不会真正停止，或者它终止，"
+    },
+    {
+      "start_ms": 1199520,
+      "end_ms": 1201110,
+      "en": "but it gives you an incorrect answer.",
+      "zh": "但它给了你一个错误的答案。"
+    },
+    {
+      "start_ms": 1201110,
+      "end_ms": 1202990,
+      "en": "It's not what you were expecting.",
+      "zh": "这不是你所期待的。"
+    },
+    {
+      "start_ms": 1202990,
+      "end_ms": 1208550,
+      "en": "And we'll talk about this in a few lectures.",
+      "zh": "我们将在几场讲座中讨论这一点。"
+    },
+    {
+      "start_ms": 1208550,
+      "end_ms": 1214120,
+      "en": "So when we write programs, we're basically writing sequences of definitions and commands.",
+      "zh": "因此，当我们编写程序时，我们基本上是在编写定义和命令的序列。"
+    },
+    {
+      "start_ms": 1214120,
+      "end_ms": 1218770,
+      "en": "And we're going to write these either in a file editor or in a shell.",
+      "zh": "我们将在文件编辑器或 shell 中编写这些内容。"
+    },
+    {
+      "start_ms": 1218770,
+      "end_ms": 1222970,
+      "en": "The first, today at least, we're writing in the shell directly.",
+      "zh": "首先，至少今天，我们直接在 shell 中编写。"
+    },
+    {
+      "start_ms": 1222970,
+      "end_ms": 1230830,
+      "en": "And half of tomorrow, we'll write in the shell because we're not really writing any--",
+      "zh": "明天的一半时间，我们将在 shell 中编写，因为我们并没有真正编写任何内容——"
+    },
+    {
+      "start_ms": 1230830,
+      "end_ms": 1233790,
+      "en": "we're not really writing many lines of code.",
+      "zh": "我们并没有真正编写很多行代码。"
+    },
+    {
+      "start_ms": 1233790,
+      "end_ms": 1239980,
+      "en": "We're just going to be-- I'm just going to be showing you some really quick things",
+      "zh": "我们只是要——我只是要向你展示一些非常快速的东西"
+    },
+    {
+      "start_ms": 1239980,
+      "end_ms": 1242450,
+      "en": "that we can do with the Python programming language.",
+      "zh": "我们可以使用 Python 编程语言来做到这一点。"
+    },
+    {
+      "start_ms": 1242450,
+      "end_ms": 1247480,
+      "en": "So hopefully you all have installed the programming environment.",
+      "zh": "希望大家都已经安装了编程环境。"
+    },
+    {
+      "start_ms": 1247480,
+      "end_ms": 1249040,
+      "en": "This is the Code Editor.",
+      "zh": "这是代码编辑器。"
+    },
+    {
+      "start_ms": 1249040,
+      "end_ms": 1251750,
+      "en": "So tomorrow, we'll start working in here.",
+      "zh": "明天我们就开始在这里工作。"
+    },
+    {
+      "start_ms": 1251750,
+      "end_ms": 1254830,
+      "en": "But for today, we're really just going to work in the shell.",
+      "zh": "但今天，我们实际上只是在 shell 中工作。"
+    },
+    {
+      "start_ms": 1254830,
+      "end_ms": 1258940,
+      "en": "And even in the future, you can still type commands in the shell.",
+      "zh": "即使将来，您仍然可以在 shell 中键入命令。"
+    },
+    {
+      "start_ms": 1258940,
+      "end_ms": 1261730,
+      "en": "I find the shell very useful if there's just something really",
+      "zh": "我发现如果确实有东西的话 shell 非常有用"
+    },
+    {
+      "start_ms": 1261730,
+      "end_ms": 1266817,
+      "en": "quick that I want to check, that I don't want to write a program for and then run.",
+      "zh": "我想检查一下，我不想编写程序然后运行。"
+    },
+    {
+      "start_ms": 1266817,
+      "end_ms": 1269942,
+      "en": "It's just like a simple command that I want to check to make sure it's doing",
+      "zh": "这就像一个简单的命令，我想检查它以确保它正在执行"
+    },
+    {
+      "start_ms": 1269942,
+      "end_ms": 1274100,
+      "en": "what I think it's doing before I insert it in my code editor.",
+      "zh": "在将其插入代码编辑器之前我认为它正在做什么。"
+    },
+    {
+      "start_ms": 1274100,
+      "end_ms": 1279650,
+      "en": "So here we have this.",
+      "zh": "所以我们有这个。"
+    },
+    {
+      "start_ms": 1279650,
+      "end_ms": 1283160,
+      "en": "So mine is-- I guess I'm using the white theme just because I find",
+      "zh": "所以我的 - 我想我使用白色主题只是因为我发现"
+    },
+    {
+      "start_ms": 1283160,
+      "end_ms": 1285290,
+      "en": "it easier for you guys to see.",
+      "zh": "大家更容易看到。"
+    },
+    {
+      "start_ms": 1285290,
+      "end_ms": 1286940,
+      "en": "This is the file editor.",
+      "zh": "这是文件编辑器。"
+    },
+    {
+      "start_ms": 1286940,
+      "end_ms": 1290240,
+      "en": "And this is just a bunch of expressions or--",
+      "zh": "这只是一堆表达方式或者——"
+    },
+    {
+      "start_ms": 1290240,
+      "end_ms": 1292940,
+      "en": "yeah, a bunch of code that we're going to type in today.",
+      "zh": "是的，我们今天要输入的一堆代码。"
+    },
+    {
+      "start_ms": 1292940,
+      "end_ms": 1297095,
+      "en": "And we're going to type it in the shell today, so the thing on the right-hand side.",
+      "zh": "今天我们将在 shell 中输入它，也就是右侧的内容。"
+    },
+    {
+      "start_ms": 1300270,
+      "end_ms": 1305310,
+      "en": "OK, so what exactly do we do when we write a program?",
+      "zh": "好的，那么当我们编写程序时，我们到底要做什么呢？"
+    },
+    {
+      "start_ms": 1305310,
+      "end_ms": 1308220,
+      "en": "At the base of it, we are going to create",
+      "zh": "在此基础上，我们将创建"
+    },
+    {
+      "start_ms": 1308220,
+      "end_ms": 1313140,
+      "en": "objects inside our programs, and we're going to manipulate them.",
+      "zh": "我们的程序中的对象，我们将操纵它们。"
+    },
+    {
+      "start_ms": 1313140,
+      "end_ms": 1314100,
+      "en": "That's it.",
+      "zh": "就是这样。"
+    },
+    {
+      "start_ms": 1314100,
+      "end_ms": 1320320,
+      "en": "That's what programming is mostly about at its core.",
+      "zh": "这就是编程的核心内容。"
+    },
+    {
+      "start_ms": 1320320,
+      "end_ms": 1325080,
+      "en": "Now, when we create objects, it's important-- this is kind of something",
+      "zh": "现在，当我们创建对象时，这一点很重要——这是某种东西"
+    },
+    {
+      "start_ms": 1325080,
+      "end_ms": 1328770,
+      "en": "we're going to come back to again and again in a more high-level setting.",
+      "zh": "我们将在更高级别的环境中一次又一次地讨论。"
+    },
+    {
+      "start_ms": 1328770,
+      "end_ms": 1331440,
+      "en": "But right now what I want you to understand",
+      "zh": "但现在我想让你明白的是"
+    },
+    {
+      "start_ms": 1331440,
+      "end_ms": 1336870,
+      "en": "is that when we create an object, an object has a type.",
+      "zh": "就是当我们创建一个对象时，对象就有一个类型。"
+    },
+    {
+      "start_ms": 1336870,
+      "end_ms": 1343870,
+      "en": "And the type that an object has tells Python the things you're allowed to do with that object.",
+      "zh": "对象的类型告诉 Python 你可以对该对象执行哪些操作。"
+    },
+    {
+      "start_ms": 1343870,
+      "end_ms": 1345400,
+      "en": "So here are two examples.",
+      "zh": "这是两个例子。"
+    },
+    {
+      "start_ms": 1345400,
+      "end_ms": 1349100,
+      "en": "The number 30, it's a number.",
+      "zh": "30这个数字，是一个数字。"
+    },
+    {
+      "start_ms": 1349100,
+      "end_ms": 1351460,
+      "en": "The type we'll talk about it in a bit.",
+      "zh": "这种类型我们稍后会讨论。"
+    },
+    {
+      "start_ms": 1351460,
+      "end_ms": 1352550,
+      "en": "The type is an integer.",
+      "zh": "类型是整数。"
+    },
+    {
+      "start_ms": 1352550,
+      "end_ms": 1353763,
+      "en": "It's a whole number.",
+      "zh": "这是一个整数。"
+    },
+    {
+      "start_ms": 1353763,
+      "end_ms": 1357580,
+      "en": "But basically, what are the things we can do with this integer, with this number?",
+      "zh": "但基本上，我们可以用这个整数、这个数字做什么？"
+    },
+    {
+      "start_ms": 1357580,
+      "end_ms": 1359110,
+      "en": "We can add it to another number.",
+      "zh": "我们可以将其添加到另一个号码。"
+    },
+    {
+      "start_ms": 1359110,
+      "end_ms": 1360670,
+      "en": "We can subtract it to another number.",
+      "zh": "我们可以将它减去另一个数字。"
+    },
+    {
+      "start_ms": 1360670,
+      "end_ms": 1363110,
+      "en": "We can take it to another power.",
+      "zh": "我们可以把它带到另一种力量。"
+    },
+    {
+      "start_ms": 1363110,
+      "end_ms": 1367510,
+      "en": "We can take some other number to this power of 30.",
+      "zh": "我们可以取其他数字的 30 次方。"
+    },
+    {
+      "start_ms": 1367510,
+      "end_ms": 1372260,
+      "en": "A bunch of mathematical operations, as you would expect.",
+      "zh": "正如您所期望的，一堆数学运算。"
+    },
+    {
+      "start_ms": 1372260,
+      "end_ms": 1373940,
+      "en": "So that's pretty straightforward.",
+      "zh": "这非常简单。"
+    },
+    {
+      "start_ms": 1373940,
+      "end_ms": 1379190,
+      "en": "What about this one here, this quotation capital A, lowercase a--",
+      "zh": "这里这个怎么样，这个报价大写A，小写a——"
+    },
+    {
+      "start_ms": 1379190,
+      "end_ms": 1381590,
+      "en": "lowercase n, lowercase a quotation?",
+      "zh": "小写n，小写a 引文？"
+    },
+    {
+      "start_ms": 1381590,
+      "end_ms": 1384100,
+      "en": "So this is something we'll talk about next lecture.",
+      "zh": "这是我们下一讲要讨论的内容。"
+    },
+    {
+      "start_ms": 1384100,
+      "end_ms": 1385270,
+      "en": "It's called a string.",
+      "zh": "它被称为字符串。"
+    },
+    {
+      "start_ms": 1385270,
+      "end_ms": 1387640,
+      "en": "And it's a sequence of characters.",
+      "zh": "这是一个字符序列。"
+    },
+    {
+      "start_ms": 1387640,
+      "end_ms": 1390710,
+      "en": "The quotations tell Python it's a sequence of characters.",
+      "zh": "引号告诉 Python 这是一个字符序列。"
+    },
+    {
+      "start_ms": 1390710,
+      "end_ms": 1395500,
+      "en": "And the characters part of it are capital A, lowercase n, and lowercase a.",
+      "zh": "其中字符部分为大写A、小写n、小写a。"
+    },
+    {
+      "start_ms": 1395500,
+      "end_ms": 1400990,
+      "en": "The kinds of things I can do with this string are not the same kinds of things I'm allowed",
+      "zh": "我可以用这个字符串做的事情与我被允许做的事情不同"
+    },
+    {
+      "start_ms": 1400990,
+      "end_ms": 1402198,
+      "en": "to do with the number, right?",
+      "zh": "和数字有关吧？"
+    },
+    {
+      "start_ms": 1402198,
+      "end_ms": 1408790,
+      "en": "If I tried to take Ana and divide it by the sequence of characters Bob,",
+      "zh": "如果我尝试将 Ana 除以鲍勃的字符序列，"
+    },
+    {
+      "start_ms": 1408790,
+      "end_ms": 1413058,
+      "en": "Python would complain very much because you can't divide a string by another string,",
+      "zh": "Python 会抱怨很多，因为你不能将一个字符串除以另一个字符串，"
+    },
+    {
+      "start_ms": 1413058,
+      "end_ms": 1414100,
+      "en": "a sequence of characters.",
+      "zh": "字符序列。"
+    },
+    {
+      "start_ms": 1414100,
+      "end_ms": 1417700,
+      "en": "It doesn't make sense to divide it by another sequence of characters.",
+      "zh": "将其除以另一个字符序列是没有意义的。"
+    },
+    {
+      "start_ms": 1417700,
+      "end_ms": 1420790,
+      "en": "Similarly, I can't take Ana to some power.",
+      "zh": "同样，我也无法让安娜获得某种力量。"
+    },
+    {
+      "start_ms": 1420790,
+      "end_ms": 1425420,
+      "en": "I can't multiply-- I can't multiply by itself, things like that.",
+      "zh": "我不能乘法——我不能乘法本身，诸如此类。"
+    },
+    {
+      "start_ms": 1425420,
+      "end_ms": 1428860,
+      "en": "But the kinds of things that I am allowed to do on a sequence of characters",
+      "zh": "但是我可以对一系列字符执行的操作"
+    },
+    {
+      "start_ms": 1428860,
+      "end_ms": 1431720,
+      "en": "is different than the kinds of things I'm allowed to do on a number.",
+      "zh": "与我可以在号码上做的事情不同。"
+    },
+    {
+      "start_ms": 1431720,
+      "end_ms": 1436240,
+      "en": "So the things I can do with a sequence of characters is I can say, well, what's the character",
+      "zh": "所以我可以用一系列字符做的事情就是我可以说，好吧，这个字符是什么"
+    },
+    {
+      "start_ms": 1436240,
+      "end_ms": 1438010,
+      "en": "at the first position?",
+      "zh": "在第一位置？"
+    },
+    {
+      "start_ms": 1438010,
+      "end_ms": 1439780,
+      "en": "What's the middle character?",
+      "zh": "中间的角色是什么？"
+    },
+    {
+      "start_ms": 1439780,
+      "end_ms": 1442090,
+      "en": "How long is the sequence of characters?",
+      "zh": "字符序列有多长？"
+    },
+    {
+      "start_ms": 1442090,
+      "end_ms": 1444460,
+      "en": "How many characters do I have?",
+      "zh": "我有多少个角色？"
+    },
+    {
+      "start_ms": 1444460,
+      "end_ms": 1448560,
+      "en": "And so now you can see that the type of the object is actually really important.",
+      "zh": "现在您可以看到对象的类型实际上非常重要。"
+    },
+    {
+      "start_ms": 1448560,
+      "end_ms": 1453400,
+      "en": "Python uses it to know the kinds of operations you're allowed to do with it.",
+      "zh": "Python 使用它来了解您可以使用它执行的操作类型。"
+    },
+    {
+      "start_ms": 1453400,
+      "end_ms": 1459930,
+      "en": "And so there's actually scalar objects, and these are Python's primitives, numbers",
+      "zh": "所以实际上存在标量对象，这些是 Python 的原语、数字"
+    },
+    {
+      "start_ms": 1459930,
+      "end_ms": 1461670,
+      "en": "and truth values.",
+      "zh": "和真值。"
+    },
+    {
+      "start_ms": 1461670,
+      "end_ms": 1463320,
+      "en": "And there are nonscalar objects.",
+      "zh": "并且存在非标量对象。"
+    },
+    {
+      "start_ms": 1463320,
+      "end_ms": 1464920,
+      "en": "We're not talking about these yet.",
+      "zh": "我们还没有讨论这些。"
+    },
+    {
+      "start_ms": 1464920,
+      "end_ms": 1466628,
+      "en": "We'll talk about these in a few lectures.",
+      "zh": "我们将在几场讲座中讨论这些内容。"
+    },
+    {
+      "start_ms": 1466628,
+      "end_ms": 1468570,
+      "en": "But these have some sort of structure.",
+      "zh": "但这些都有某种结构。"
+    },
+    {
+      "start_ms": 1468570,
+      "end_ms": 1473862,
+      "en": "So for example, a list of numbers has a structure because there's a number at the beginning",
+      "zh": "例如，数字列表具有结构，因为开头有一个数字"
+    },
+    {
+      "start_ms": 1473862,
+      "end_ms": 1476778,
+      "en": "of the list, there's a number at the end of the list, things like that.",
+      "zh": "列表的末尾有一个数字，诸如此类。"
+    },
+    {
+      "start_ms": 1476778,
+      "end_ms": 1479470,
+      "en": "But a number itself doesn't have a structure.",
+      "zh": "但数字本身没有结构。"
+    },
+    {
+      "start_ms": 1479470,
+      "end_ms": 1482410,
+      "en": "It's just the number.",
+      "zh": "这只是数字。"
+    },
+    {
+      "start_ms": 1482410,
+      "end_ms": 1484912,
+      "en": "So what are the types of the scalar objects?",
+      "zh": "那么标量对象有哪些类型呢？"
+    },
+    {
+      "start_ms": 1484912,
+      "end_ms": 1486870,
+      "en": "What are the types of the primitives in Python?",
+      "zh": "Python 中的原语类型有哪些？"
+    },
+    {
+      "start_ms": 1486870,
+      "end_ms": 1492660,
+      "en": "Integers, so number 5, 0, negative 100, 1 million.",
+      "zh": "整数，所以数字5、0，负100、100万。"
+    },
+    {
+      "start_ms": 1492660,
+      "end_ms": 1495000,
+      "en": "Float is another type.",
+      "zh": "浮动是另一种类型。"
+    },
+    {
+      "start_ms": 1495000,
+      "end_ms": 1498870,
+      "en": "It represents all the real numbers, so 3.27.",
+      "zh": "它代表所有实数，即 3.27。"
+    },
+    {
+      "start_ms": 1498870,
+      "end_ms": 1504790,
+      "en": "2.0 is a float because it has a decimal number even though to us that just means 2.",
+      "zh": "2.0 是一个浮点数，因为它有一个十进制数，尽管对我们来说它只意味着 2。"
+    },
+    {
+      "start_ms": 1504790,
+      "end_ms": 1509020,
+      "en": "But to Python, if you put in 2.0, it says that's a type float.",
+      "zh": "但对于 Python 来说，如果你输入 2.0，它会说这是一个 float 类型。"
+    },
+    {
+      "start_ms": 1509020,
+      "end_ms": 1512350,
+      "en": "Negative 3.14159, things like that.",
+      "zh": "负数3.14159，诸如此类。"
+    },
+    {
+      "start_ms": 1512350,
+      "end_ms": 1513850,
+      "en": "Bool is a Boolean.",
+      "zh": "Bool 是一个布尔值。"
+    },
+    {
+      "start_ms": 1513850,
+      "end_ms": 1515620,
+      "en": "It represents truth values.",
+      "zh": "它代表真值。"
+    },
+    {
+      "start_ms": 1515620,
+      "end_ms": 1521470,
+      "en": "And there's only two possible values that a Boolean type has, True and False.",
+      "zh": "布尔类型只有两个可能的值：True 和 False。"
+    },
+    {
+      "start_ms": 1521470,
+      "end_ms": 1526690,
+      "en": "And it has to be capital T True and capital F False.",
+      "zh": "它必须是大写 T True 和大写 F False。"
+    },
+    {
+      "start_ms": 1526690,
+      "end_ms": 1531670,
+      "en": "And the last one is this NoneType type.",
+      "zh": "最后一种就是这个NoneType类型。"
+    },
+    {
+      "start_ms": 1531670,
+      "end_ms": 1533560,
+      "en": "It's literally called NoneType.",
+      "zh": "它的字面意思是 NoneType。"
+    },
+    {
+      "start_ms": 1533560,
+      "end_ms": 1536178,
+      "en": "And it has only one special value, None.",
+      "zh": "而且它只有一个特殊值，None。"
+    },
+    {
+      "start_ms": 1536178,
+      "end_ms": 1541240,
+      "en": "We're not going to talk about it for a bit, but we will sometime in the future.",
+      "zh": "我们暂时不会谈论它，但我们会在将来的某个时候谈论它。"
+    },
+    {
+      "start_ms": 1541240,
+      "end_ms": 1547360,
+      "en": "So to figure out the type of an object when you create that object, you use the type command.",
+      "zh": "因此，要在创建对象时确定该对象的类型，请使用 type 命令。"
+    },
+    {
+      "start_ms": 1547360,
+      "end_ms": 1550440,
+      "en": "So we can say something like type parentheses.",
+      "zh": "所以我们可以说类似类型括号之类的东西。"
+    },
+    {
+      "start_ms": 1550440,
+      "end_ms": 1551670,
+      "en": "And this is a command.",
+      "zh": "这是一个命令。"
+    },
+    {
+      "start_ms": 1551670,
+      "end_ms": 1555090,
+      "en": "And inside the parentheses, you say, what do you want to find the type of?",
+      "zh": "在括号内，你说，你想找到什么类型？"
+    },
+    {
+      "start_ms": 1555090,
+      "end_ms": 1559120,
+      "en": "So if we do type of 7, it tells me it's an int.",
+      "zh": "因此，如果我们输入 7，它会告诉我这是一个 int。"
+    },
+    {
+      "start_ms": 1559120,
+      "end_ms": 1562870,
+      "en": "And if you want to do the same command again, I hit the up arrow, and it automatically",
+      "zh": "如果你想再次执行相同的命令，我点击向上箭头，它会自动"
+    },
+    {
+      "start_ms": 1562870,
+      "end_ms": 1564580,
+      "en": "puts in what I wrote previously.",
+      "zh": "把我之前写的内容放进去。"
+    },
+    {
+      "start_ms": 1564580,
+      "end_ms": 1569485,
+      "en": "And then if I want to do type of 0.0, it's a float because there's a decimal point.",
+      "zh": "然后如果我想做 0.0 的类型，它是一个浮点数，因为有一个小数点。"
+    },
+    {
+      "start_ms": 1573110,
+      "end_ms": 1574540,
+      "en": "So this is basically what I said.",
+      "zh": "这基本上就是我所说的。"
+    },
+    {
+      "start_ms": 1574540,
+      "end_ms": 1576460,
+      "en": "So we type this in the shell.",
+      "zh": "所以我们在 shell 中输入这个。"
+    },
+    {
+      "start_ms": 1576460,
+      "end_ms": 1583290,
+      "en": "And the shell tells us what the output is.",
+      "zh": "shell 告诉我们输出是什么。"
+    },
+    {
+      "start_ms": 1583290,
+      "end_ms": 1591870,
+      "en": "So just to reiterate, int, float, bool, and NoneType are types of objects.",
+      "zh": "重申一下，int、float、bool 和 NoneType 都是对象类型。"
+    },
+    {
+      "start_ms": 1591870,
+      "end_ms": 1596850,
+      "en": "And there can be many different objects you can create of that type.",
+      "zh": "您可以创建该类型的许多不同对象。"
+    },
+    {
+      "start_ms": 1596850,
+      "end_ms": 1601140,
+      "en": "So if you think about it, ints and floats, we basically have an infinite number",
+      "zh": "所以如果你想一想，整数和浮点数，我们基本上有无限多个"
+    },
+    {
+      "start_ms": 1601140,
+      "end_ms": 1604020,
+      "en": "of objects we can create of those types",
+      "zh": "我们可以创建这些类型的对象"
+    },
+    {
+      "start_ms": 1604020,
+      "end_ms": 1609840,
+      "en": "because we can have 0, 1, 2, 3, 100, 200, 300, 1 million, and all the negatives.",
+      "zh": "因为我们可以有 0、1、2、3、100、200、300、100 万以及所有负数。"
+    },
+    {
+      "start_ms": 1609840,
+      "end_ms": 1614490,
+      "en": "There's almost an infinite number of values or objects",
+      "zh": "几乎有无限数量的值或对象"
+    },
+    {
+      "start_ms": 1614490,
+      "end_ms": 1616830,
+      "en": "that we can create of type int and float.",
+      "zh": "我们可以创建 int 和 float 类型。"
+    },
+    {
+      "start_ms": 1616830,
+      "end_ms": 1621450,
+      "en": "But bool, there's only two, the truth values True or False.",
+      "zh": "但是 bool，只有两个，真值 True 或 False。"
+    },
+    {
+      "start_ms": 1621450,
+      "end_ms": 1624930,
+      "en": "And the NoneType, there's only one, this None.",
+      "zh": "而 NoneType，只有一种，就是 None。"
+    },
+    {
+      "start_ms": 1624930,
+      "end_ms": 1631210,
+      "en": "So that's the type, and these are the possible values, possible objects we can create.",
+      "zh": "这就是类型，这些是我们可以创建的可能值、可能对象。"
+    },
+    {
+      "start_ms": 1631210,
+      "end_ms": 1632350,
+      "en": "You try it.",
+      "zh": "你试试吧。"
+    },
+    {
+      "start_ms": 1632350,
+      "end_ms": 1634700,
+      "en": "So you can just yell out the answers.",
+      "zh": "所以你可以直接喊出答案。"
+    },
+    {
+      "start_ms": 1634700,
+      "end_ms": 1640198,
+      "en": "There's nothing to type unless you want to check yourself so what is the type of 1234?",
+      "zh": "除非您想检查自己，否则没有什么可输入的，那么 1234 的类型是什么？"
+    },
+    {
+      "start_ms": 1640198,
+      "end_ms": 1641540,
+      "en": "AUDIENCE: Int.",
+      "zh": "观众：国际。"
+    },
+    {
+      "start_ms": 1641540,
+      "end_ms": 1642600,
+      "en": "ANA BELL: Int.",
+      "zh": "安娜·贝尔：国际。"
+    },
+    {
+      "start_ms": 1642600,
+      "end_ms": 1644730,
+      "en": "Type of 8.99?",
+      "zh": "8.99 的类型？"
+    },
+    {
+      "start_ms": 1644730,
+      "end_ms": 1645510,
+      "en": "Float.",
+      "zh": "漂浮。"
+    },
+    {
+      "start_ms": 1645510,
+      "end_ms": 1647220,
+      "en": "Type of 9.0?",
+      "zh": "9.0的类型？"
+    },
+    {
+      "start_ms": 1647220,
+      "end_ms": 1647880,
+      "en": "Float.",
+      "zh": "漂浮。"
+    },
+    {
+      "start_ms": 1647880,
+      "end_ms": 1649780,
+      "en": "Type of True?",
+      "zh": "类型为真？"
+    },
+    {
+      "start_ms": 1649780,
+      "end_ms": 1650280,
+      "en": "Bool.",
+      "zh": "布尔。"
+    },
+    {
+      "start_ms": 1650280,
+      "end_ms": 1651720,
+      "en": "And type of False?",
+      "zh": "False 的类型？"
+    },
+    {
+      "start_ms": 1651720,
+      "end_ms": 1652440,
+      "en": "Bool.",
+      "zh": "布尔。"
+    },
+    {
+      "start_ms": 1652440,
+      "end_ms": 1653400,
+      "en": "Perfect.",
+      "zh": "完美的。"
+    },
+    {
+      "start_ms": 1653400,
+      "end_ms": 1657425,
+      "en": "If you ever wonder what the type of something is, you type it in here.",
+      "zh": "如果您想知道某物的类型是什么，请在此处输入。"
+    },
+    {
+      "start_ms": 1657425,
+      "end_ms": 1658650,
+      "en": "You guys are doing well.",
+      "zh": "你们做得很好。"
+    },
+    {
+      "start_ms": 1658650,
+      "end_ms": 1659700,
+      "en": "Type is bool.",
+      "zh": "类型为布尔值。"
+    },
+    {
+      "start_ms": 1659700,
+      "end_ms": 1666390,
+      "en": "Type of lowercase t true is an error, just wanted to point that out just to reiterate the fact",
+      "zh": "小写 t true 的类型是一个错误，只是想指出这一点只是为了重申这一事实"
+    },
+    {
+      "start_ms": 1666390,
+      "end_ms": 1669000,
+      "en": "that capitalization matters in Python.",
+      "zh": "Python 中大小写很重要。"
+    },
+    {
+      "start_ms": 1669000,
+      "end_ms": 1671280,
+      "en": "This is our first error, by the way, guys.",
+      "zh": "顺便说一句，伙计们，这是我们的第一个错误。"
+    },
+    {
+      "start_ms": 1671280,
+      "end_ms": 1672600,
+      "en": "Very exciting.",
+      "zh": "非常令人兴奋。"
+    },
+    {
+      "start_ms": 1672600,
+      "end_ms": 1680150,
+      "en": "The error is a NameError, and this is the message associated with it.",
+      "zh": "该错误是 NameError，这是与其关联的消息。"
+    },
+    {
+      "start_ms": 1680150,
+      "end_ms": 1686500,
+      "en": "You also know that it's something special in Python when you have color-coded stuff.",
+      "zh": "您还知道，当您使用颜色编码的内容时，Python 中有一些特殊之处。"
+    },
+    {
+      "start_ms": 1686500,
+      "end_ms": 1693310,
+      "en": "So you see capital T True, capital F False are this dark blue here, whereas anything",
+      "zh": "所以你看到大写的 T True，大写的 F False 在这里是深蓝色的，而任何东西"
+    },
+    {
+      "start_ms": 1693310,
+      "end_ms": 1697900,
+      "en": "that's not special in Python is just black.",
+      "zh": "这在 Python 中并不特殊，只是黑色。"
+    },
+    {
+      "start_ms": 1697900,
+      "end_ms": 1699910,
+      "en": "So type is a special command.",
+      "zh": "所以 type 是一个特殊的命令。"
+    },
+    {
+      "start_ms": 1699910,
+      "end_ms": 1703700,
+      "en": "This is a float, so you see they're color coded.",
+      "zh": "这是一个浮点数，所以你会看到它们是用颜色编码的。"
+    },
+    {
+      "start_ms": 1703700,
+      "end_ms": 1705110,
+      "en": "OK.",
+      "zh": "好的。"
+    },
+    {
+      "start_ms": 1705110,
+      "end_ms": 1710300,
+      "en": "So once we create objects, one thing we can do with these objects is to cast them",
+      "zh": "因此，一旦我们创建了对象，我们可以对这些对象做的一件事就是对它们进行强制转换"
+    },
+    {
+      "start_ms": 1710300,
+      "end_ms": 1711680,
+      "en": "to a different type.",
+      "zh": "到不同的类型。"
+    },
+    {
+      "start_ms": 1711680,
+      "end_ms": 1716300,
+      "en": "Now, this is a little bit maybe confusing",
+      "zh": "现在，这可能有点令人困惑"
+    },
+    {
+      "start_ms": 1716300,
+      "end_ms": 1720720,
+      "en": "because we're not actually changing the object once we've created it.",
+      "zh": "因为一旦我们创建了对象，我们实际上并没有改变它。"
+    },
+    {
+      "start_ms": 1720720,
+      "end_ms": 1726210,
+      "en": "So once we create the integer 3, it's there in memory.",
+      "zh": "所以一旦我们创建了整数 3，它就存在于内存中。"
+    },
+    {
+      "start_ms": 1726210,
+      "end_ms": 1732240,
+      "en": "If we cast that integer to a float version of it, we're creating a new object in memory.",
+      "zh": "如果我们将该整数转换为它的浮点版本，我们将在内存中创建一个新对象。"
+    },
+    {
+      "start_ms": 1732240,
+      "end_ms": 1733290,
+      "en": "We're not changing the 3.",
+      "zh": "我们不会改变 3。"
+    },
+    {
+      "start_ms": 1733290,
+      "end_ms": 1735310,
+      "en": "The 3 already exists.",
+      "zh": "3 已经存在。"
+    },
+    {
+      "start_ms": 1735310,
+      "end_ms": 1740440,
+      "en": "We're just getting the float version of it and storing it as a new object in memory.",
+      "zh": "我们只是获取它的浮点版本并将其作为新对象存储在内存中。"
+    },
+    {
+      "start_ms": 1740440,
+      "end_ms": 1748140,
+      "en": "So when we do float 3, this is a command that gets for me the float version of the integer 3.",
+      "zh": "因此，当我们执行 float 3 时，这是一个为我获取整数 3 的浮点版本的命令。"
+    },
+    {
+      "start_ms": 1748140,
+      "end_ms": 1750720,
+      "en": "So that will give me 3.0.",
+      "zh": "所以这会给我 3.0。"
+    },
+    {
+      "start_ms": 1750720,
+      "end_ms": 1756750,
+      "en": "So for example, this is what I had, float 3.",
+      "zh": "例如，这就是我的 float 3。"
+    },
+    {
+      "start_ms": 1756750,
+      "end_ms": 1758970,
+      "en": "The output is 3.0.",
+      "zh": "输出为3.0。"
+    },
+    {
+      "start_ms": 1758970,
+      "end_ms": 1769090,
+      "en": "If I do int of 5.2, it truncates it, and it gives me the integer portion of this float.",
+      "zh": "如果我执行 int of 5.2，它会截断它，并给出该浮点数的整数部分。"
+    },
+    {
+      "start_ms": 1769090,
+      "end_ms": 1775540,
+      "en": "If I do int of 5.9, it still truncates it and gives me the integer version of this float.",
+      "zh": "如果我执行 int of 5.9，它仍然会截断它并给出该浮点数的整数版本。"
+    },
+    {
+      "start_ms": 1775540,
+      "end_ms": 1777670,
+      "en": "It doesn't round.",
+      "zh": "它不圆。"
+    },
+    {
+      "start_ms": 1777670,
+      "end_ms": 1782200,
+      "en": "I'm just asking for the integer version of this float.",
+      "zh": "我只是要求这个浮点数的整数版本。"
+    },
+    {
+      "start_ms": 1782200,
+      "end_ms": 1788870,
+      "en": "Some operations like round is an operation we can do has an implicit cast in it.",
+      "zh": "有些操作（例如 round）是我们可以执行的操作，其中包含隐式强制转换。"
+    },
+    {
+      "start_ms": 1788870,
+      "end_ms": 1795710,
+      "en": "So if I round 5.9, it's actually going to round it to 6.0 and then cast it to an integer.",
+      "zh": "因此，如果我舍入 5.9，它实际上会将其舍入为 6.0，然后将其转换为整数。"
+    },
+    {
+      "start_ms": 1795710,
+      "end_ms": 1798550,
+      "en": "So notice it doesn't give me as an output 6.0.",
+      "zh": "所以请注意，它没有给我输出 6.0。"
+    },
+    {
+      "start_ms": 1798550,
+      "end_ms": 1800620,
+      "en": "It then rounds it to just six.",
+      "zh": "然后将其四舍五入为六。"
+    },
+    {
+      "start_ms": 1803560,
+      "end_ms": 1808100,
+      "en": "So that's basically what I said in the example.",
+      "zh": "这基本上就是我在例子中所说的。"
+    },
+    {
+      "start_ms": 1808100,
+      "end_ms": 1810940,
+      "en": "So let's have you try this.",
+      "zh": "那么让我们来尝试一下吧。"
+    },
+    {
+      "start_ms": 1810940,
+      "end_ms": 1812800,
+      "en": "What are the types of the following?",
+      "zh": "以下有哪些类型？"
+    },
+    {
+      "start_ms": 1812800,
+      "end_ms": 1814820,
+      "en": "I don't need the values but the types.",
+      "zh": "我不需要值，而是类型。"
+    },
+    {
+      "start_ms": 1814820,
+      "end_ms": 1823640,
+      "en": "So if I get type of float of 123, what is the type of that?",
+      "zh": "那么如果我得到 123 的 float 类型，它的类型是什么？"
+    },
+    {
+      "start_ms": 1823640,
+      "end_ms": 1824990,
+      "en": "Float, yeah, exactly.",
+      "zh": "漂浮，是的，没错。"
+    },
+    {
+      "start_ms": 1824990,
+      "end_ms": 1826850,
+      "en": "Yep.",
+      "zh": "是的。"
+    },
+    {
+      "start_ms": 1826850,
+      "end_ms": 1828830,
+      "en": "What if I round 7.9?",
+      "zh": "如果我的成绩是 7.9 呢？"
+    },
+    {
+      "start_ms": 1828830,
+      "end_ms": 1830180,
+      "en": "What's the type of the result?",
+      "zh": "结果的类型是什么？"
+    },
+    {
+      "start_ms": 1830180,
+      "end_ms": 1831080,
+      "en": "Int, yep.",
+      "zh": "国际特，是的。"
+    },
+    {
+      "start_ms": 1831080,
+      "end_ms": 1835700,
+      "en": "What if I create a float of the round of 7.2?",
+      "zh": "如果我创建一个 7.2 回合的浮点数会怎样？"
+    },
+    {
+      "start_ms": 1835700,
+      "end_ms": 1836390,
+      "en": "AUDIENCE: Float.",
+      "zh": "观众：漂浮。"
+    },
+    {
+      "start_ms": 1836390,
+      "end_ms": 1837920,
+      "en": "ANA BELL: Yes, good.",
+      "zh": "安娜·贝尔： 是的，很好。"
+    },
+    {
+      "start_ms": 1837920,
+      "end_ms": 1839300,
+      "en": "Float would be 7.0.",
+      "zh": "浮动值为 7.0。"
+    },
+    {
+      "start_ms": 1839300,
+      "end_ms": 1841550,
+      "en": "And the int of 7.2?",
+      "zh": "7.2 的 int 呢？"
+    },
+    {
+      "start_ms": 1841550,
+      "end_ms": 1842924,
+      "en": "AUDIENCE: 7.",
+      "zh": "观众：7。"
+    },
+    {
+      "start_ms": 1842924,
+      "end_ms": 1843840,
+      "en": "Int.",
+      "zh": "国际。"
+    },
+    {
+      "start_ms": 1843840,
+      "end_ms": 1845040,
+      "en": "ANA BELL: Int, yes, exactly.",
+      "zh": "ANA BELL： 正确，是的，完全正确。"
+    },
+    {
+      "start_ms": 1845040,
+      "end_ms": 1846510,
+      "en": "I want the type not the value.",
+      "zh": "我想要类型而不是值。"
+    },
+    {
+      "start_ms": 1846510,
+      "end_ms": 1851490,
+      "en": "And the int of 7.9 is an int, exactly.",
+      "zh": "7.9 的 int 确实是一个 int 。"
+    },
+    {
+      "start_ms": 1851490,
+      "end_ms": 1854060,
+      "en": "Awesome, good.",
+      "zh": "厉害了，不错"
+    },
+    {
+      "start_ms": 1854060,
+      "end_ms": 1857075,
+      "en": "OK, so we've created a bunch of objects.",
+      "zh": "好的，我们已经创建了一堆对象。"
+    },
+    {
+      "start_ms": 1857075,
+      "end_ms": 1859670,
+      "en": "We know that we can create a bunch of objects in our programs.",
+      "zh": "我们知道我们可以在程序中创建一堆对象。"
+    },
+    {
+      "start_ms": 1859670,
+      "end_ms": 1861180,
+      "en": "What do we do with them?",
+      "zh": "我们用它们做什么？"
+    },
+    {
+      "start_ms": 1861180,
+      "end_ms": 1865380,
+      "en": "Well, we can combine them into expressions.",
+      "zh": "好吧，我们可以将它们组合成表达式。"
+    },
+    {
+      "start_ms": 1865380,
+      "end_ms": 1868790,
+      "en": "So let's say we have 3 plus 2.",
+      "zh": "假设我们有 3 加 2。"
+    },
+    {
+      "start_ms": 1868790,
+      "end_ms": 1871490,
+      "en": "I've got object, operator, object.",
+      "zh": "我有对象、运算符、对象。"
+    },
+    {
+      "start_ms": 1871490,
+      "end_ms": 1875910,
+      "en": "Cool, syntactically valid in Python and has no static semantic error.",
+      "zh": "很酷，在 Python 中语法有效，并且没有静态语义错误。"
+    },
+    {
+      "start_ms": 1875910,
+      "end_ms": 1881120,
+      "en": "So if I do that in Python, it's going to be OK.",
+      "zh": "所以如果我用 Python 来做这件事，那就没问题了。"
+    },
+    {
+      "start_ms": 1881120,
+      "end_ms": 1885100,
+      "en": "3 plus 2, 5.",
+      "zh": "3 加 2、5。"
+    },
+    {
+      "start_ms": 1885100,
+      "end_ms": 1891420,
+      "en": "And the type of 3 plus 2 is an integer.",
+      "zh": "而3加2的类型是整数。"
+    },
+    {
+      "start_ms": 1891420,
+      "end_ms": 1898320,
+      "en": "So basically what I've done here, I've put an expression within this type command.",
+      "zh": "所以基本上我在这里所做的就是在这个类型命令中放置一个表达式。"
+    },
+    {
+      "start_ms": 1898320,
+      "end_ms": 1899760,
+      "en": "And that's OK.",
+      "zh": "没关系。"
+    },
+    {
+      "start_ms": 1899760,
+      "end_ms": 1901530,
+      "en": "That's, in fact, encouraged in Python.",
+      "zh": "事实上，Python 鼓励这样做。"
+    },
+    {
+      "start_ms": 1901530,
+      "end_ms": 1904665,
+      "en": "You don't just want to calculate and then stick in.",
+      "zh": "你不只是想计算然后坚持下去。"
+    },
+    {
+      "start_ms": 1904665,
+      "end_ms": 1906040,
+      "en": "That would be very, very tedious.",
+      "zh": "那将是非常非常乏味的。"
+    },
+    {
+      "start_ms": 1906040,
+      "end_ms": 1910360,
+      "en": "So you can insert expressions in many, many different places.",
+      "zh": "因此您可以在很多很多不同的地方插入表达式。"
+    },
+    {
+      "start_ms": 1910360,
+      "end_ms": 1913510,
+      "en": "So here we have 3 plus 2, 5 divided by 3.",
+      "zh": "所以这里有 3 加 2、5 除以 3。"
+    },
+    {
+      "start_ms": 1913510,
+      "end_ms": 1916630,
+      "en": "Again, we've got 5 divided by 3 has this decimal value.",
+      "zh": "同样，我们得到 5 除以 3 得到的十进制值。"
+    },
+    {
+      "start_ms": 1916630,
+      "end_ms": 1921830,
+      "en": "And the result has a float-- is of type float.",
+      "zh": "结果有一个浮点数——是浮点数类型。"
+    },
+    {
+      "start_ms": 1921830,
+      "end_ms": 1928390,
+      "en": "So the important thing to remember when we're doing expressions is Python reads the expression,",
+      "zh": "所以当我们做表达式时要记住的重要一点是Python读取表达式，"
+    },
+    {
+      "start_ms": 1928390,
+      "end_ms": 1932680,
+      "en": "but it does not store the expression in memory.",
+      "zh": "但它不会将表达式存储在内存中。"
+    },
+    {
+      "start_ms": 1932680,
+      "end_ms": 1938330,
+      "en": "What it does is it reads the expression, evaluates it to one single value,",
+      "zh": "它的作用是读取表达式，将其计算为一个值，"
+    },
+    {
+      "start_ms": 1938330,
+      "end_ms": 1942050,
+      "en": "and then it stores the result value in memory.",
+      "zh": "然后将结果值存储在内存中。"
+    },
+    {
+      "start_ms": 1942050,
+      "end_ms": 1943690,
+      "en": "So it never stores the expression.",
+      "zh": "所以它从不存储表达式。"
+    },
+    {
+      "start_ms": 1943690,
+      "end_ms": 1947650,
+      "en": "It evaluates the expression and then stores the value.",
+      "zh": "它评估表达式，然后存储值。"
+    },
+    {
+      "start_ms": 1947650,
+      "end_ms": 1953180,
+      "en": "And so this is the syntax for an expression-- object, operator, object, as we just saw.",
+      "zh": "这就是表达式的语法——对象、运算符、对象，正如我们刚才所看到的。"
+    },
+    {
+      "start_ms": 1953180,
+      "end_ms": 1960340,
+      "en": "And that's really-- and the idea I said before, where Python stores values of expressions,",
+      "zh": "这确实是——我之前说过的想法，Python 存储表达式的值，"
+    },
+    {
+      "start_ms": 1960340,
+      "end_ms": 1965480,
+      "en": "not the expressions themselves, is really, really important.",
+      "zh": "真正非常重要的不是表达本身。"
+    },
+    {
+      "start_ms": 1965480,
+      "end_ms": 1968420,
+      "en": "So this is my first big idea slide.",
+      "zh": "这是我的第一张大创意幻灯片。"
+    },
+    {
+      "start_ms": 1968420,
+      "end_ms": 1973590,
+      "en": "I decided to insert these because I think they stress the importance of several concepts.",
+      "zh": "我决定插入这些是因为我认为它们强调了几个概念的重要性。"
+    },
+    {
+      "start_ms": 1973590,
+      "end_ms": 1975240,
+      "en": "So I hope this is one.",
+      "zh": "所以我希望这是其中之一。"
+    },
+    {
+      "start_ms": 1975240,
+      "end_ms": 1977690,
+      "en": "So we're taking expressions.",
+      "zh": "所以我们正在采用表达式。"
+    },
+    {
+      "start_ms": 1977690,
+      "end_ms": 1979320,
+      "en": "They can be as complex as you'd like.",
+      "zh": "它们可以像您想要的那样复杂。"
+    },
+    {
+      "start_ms": 1979320,
+      "end_ms": 1985070,
+      "en": "We can use parentheses, a bunch of-- it doesn't just have to be object, operator, object.",
+      "zh": "我们可以使用括号，一堆——它不仅仅必须是对象、运算符、对象。"
+    },
+    {
+      "start_ms": 1985070,
+      "end_ms": 1987440,
+      "en": "It can be more complex than that.",
+      "zh": "它可能比这更复杂。"
+    },
+    {
+      "start_ms": 1987440,
+      "end_ms": 1990590,
+      "en": "But basically, however complex that expression",
+      "zh": "但基本上，无论这个表达式多么复杂"
+    },
+    {
+      "start_ms": 1990590,
+      "end_ms": 1994730,
+      "en": "is, we evaluate it, and we replace it with one value.",
+      "zh": "是，我们评估它，然后用一个值替换它。"
+    },
+    {
+      "start_ms": 1994730,
+      "end_ms": 1998350,
+      "en": "And the expression can be something like this.",
+      "zh": "表达式可以是这样的。"
+    },
+    {
+      "start_ms": 1998350,
+      "end_ms": 2000920,
+      "en": "It doesn't just have to be something that's mathematical.",
+      "zh": "它不仅仅必须是数学上的东西。"
+    },
+    {
+      "start_ms": 2000920,
+      "end_ms": 2004400,
+      "en": "This was a mathematical expression, but this is also an expression.",
+      "zh": "这是一个数学表达式，但这也是一个表达式。"
+    },
+    {
+      "start_ms": 2004400,
+      "end_ms": 2005660,
+      "en": "And it evaluates.",
+      "zh": "它会评估。"
+    },
+    {
+      "start_ms": 2005660,
+      "end_ms": 2014270,
+      "en": "So this entire thing evaluates to this word, this word which represents the type integer.",
+      "zh": "所以整个事情的计算结果就是这个词，这个词代表整数类型。"
+    },
+    {
+      "start_ms": 2014270,
+      "end_ms": 2016660,
+      "en": "So here are some more examples.",
+      "zh": "这里还有一些例子。"
+    },
+    {
+      "start_ms": 2016660,
+      "end_ms": 2019480,
+      "en": "3 plus 2, again.",
+      "zh": "3加2，又是3加2。"
+    },
+    {
+      "start_ms": 2019480,
+      "end_ms": 2024220,
+      "en": "We've got these examples with the parentheses, 4 plus 2 times 6 minus 1 obviously",
+      "zh": "我们有这些带括号的例子，显然是 4 加 2 乘以 6 减 1"
+    },
+    {
+      "start_ms": 2024220,
+      "end_ms": 2026140,
+      "en": "gives us the number, 35.",
+      "zh": "给我们数字，35。"
+    },
+    {
+      "start_ms": 2026140,
+      "end_ms": 2029120,
+      "en": "And then we can insert expressions wherever we'd like.",
+      "zh": "然后我们可以在任何我们想要的地方插入表达式。"
+    },
+    {
+      "start_ms": 2029120,
+      "end_ms": 2034220,
+      "en": "So here I'm inserting that specific expression in the type command.",
+      "zh": "因此，我在这里将特定表达式插入到 type 命令中。"
+    },
+    {
+      "start_ms": 2034220,
+      "end_ms": 2036940,
+      "en": "And this is also an expression, like I just said.",
+      "zh": "这也是一种表达，就像我刚才说的。"
+    },
+    {
+      "start_ms": 2036940,
+      "end_ms": 2040570,
+      "en": "And its result is int.",
+      "zh": "它的结果是int。"
+    },
+    {
+      "start_ms": 2040570,
+      "end_ms": 2044080,
+      "en": "And similarly, we can also insert that expression here.",
+      "zh": "同样，我们也可以在此处插入该表达式。"
+    },
+    {
+      "start_ms": 2044080,
+      "end_ms": 2046900,
+      "en": "And then we can wrap that around cast.",
+      "zh": "然后我们可以将其围绕演员阵容。"
+    },
+    {
+      "start_ms": 2046900,
+      "end_ms": 2048489,
+      "en": "And it gives us a float.",
+      "zh": "它给了我们一个浮动。"
+    },
+    {
+      "start_ms": 2048489,
+      "end_ms": 2049796,
+      "en": "Yes?",
+      "zh": "是的？"
+    },
+    {
+      "start_ms": 2049796,
+      "end_ms": 2056253,
+      "en": "AUDIENCE: So when you're inserting expressions include the operators-- operators in?",
+      "zh": "听众：所以当你插入表达式时要包含运算符——运算符？"
+    },
+    {
+      "start_ms": 2056253,
+      "end_ms": 2059299,
+      "en": "ANA BELL: When you're inserting-- sorry, when you're inserting what?",
+      "zh": "ANA BELL：当你插入时——抱歉，当你插入什么时？"
+    },
+    {
+      "start_ms": 2059299,
+      "end_ms": 2061424,
+      "en": "AUDIENCE: Well, since you said they're expressions,",
+      "zh": "听众：好吧，既然你说它们是表情，"
+    },
+    {
+      "start_ms": 2061424,
+      "end_ms": 2065969,
+      "en": "and you said that you need like object, operator, object, expression, type.",
+      "zh": "你说你需要像对象、运算符、对象、表达式、类型。"
+    },
+    {
+      "start_ms": 2065969,
+      "end_ms": 2068090,
+      "en": "What would be the operators in this case?",
+      "zh": "在这种情况下，运营商会是什么？"
+    },
+    {
+      "start_ms": 2068090,
+      "end_ms": 2070157,
+      "en": "ANA BELL: Oh, I see.",
+      "zh": "安娜·贝尔：哦，我明白了。"
+    },
+    {
+      "start_ms": 2070157,
+      "end_ms": 2071449,
+      "en": "AUDIENCE: How are they defined?",
+      "zh": "听众：它们是如何定义的？"
+    },
+    {
+      "start_ms": 2071449,
+      "end_ms": 2074429,
+      "en": "ANA BELL: Yeah, that's a good-- that's a good question.",
+      "zh": "安娜·贝尔： 是的，这是一个很好的问题。"
+    },
+    {
+      "start_ms": 2074429,
+      "end_ms": 2081909,
+      "en": "So in this particular case, the type and the float are not--",
+      "zh": "所以在这种特殊情况下，类型和浮点数不是——"
+    },
+    {
+      "start_ms": 2081909,
+      "end_ms": 2084949,
+      "en": "there is no operator I guess in this particular case.",
+      "zh": "我想在这种特殊情况下没有运算符。"
+    },
+    {
+      "start_ms": 2084949,
+      "end_ms": 2088210,
+      "en": "It's more like a command that gives us an output.",
+      "zh": "它更像是一个为我们提供输出的命令。"
+    },
+    {
+      "start_ms": 2088210,
+      "end_ms": 2094510,
+      "en": "But there is still some-- there is still an output that it gives us.",
+      "zh": "但仍然有一些——仍然有它给我们的输出。"
+    },
+    {
+      "start_ms": 2094510,
+      "end_ms": 2100240,
+      "en": "So we can then take the result of this and save it somewhere else.",
+      "zh": "这样我们就可以得到结果并将其保存在其他地方。"
+    },
+    {
+      "start_ms": 2100240,
+      "end_ms": 2104140,
+      "en": "Sorry, yeah, I guess the example I gave on the previous slide",
+      "zh": "抱歉，是的，我猜是我在上一张幻灯片中给出的示例"
+    },
+    {
+      "start_ms": 2104140,
+      "end_ms": 2108695,
+      "en": "was just an example of an expression where we could do object, operator, object.",
+      "zh": "这只是一个表达式的示例，我们可以在其中执行对象、运算符、对象。"
+    },
+    {
+      "start_ms": 2108695,
+      "end_ms": 2109195,
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "start_ms": 2114830,
+      "end_ms": 2119480,
+      "en": "Yeah, so when we have these-- I guess it works for mathematical expressions.",
+      "zh": "是的，所以当我们有了这些——我想它适用于数学表达式。"
+    },
+    {
+      "start_ms": 2119480,
+      "end_ms": 2122600,
+      "en": "Mathematical expressions work left to right, just like in math.",
+      "zh": "数学表达式从左到右工作，就像数学一样。"
+    },
+    {
+      "start_ms": 2122600,
+      "end_ms": 2129150,
+      "en": "Parentheses can override certain precedents.",
+      "zh": "括号可以覆盖某些先例。"
+    },
+    {
+      "start_ms": 2129150,
+      "end_ms": 2136310,
+      "en": "If we have commands that have computations, then we have this command with the parentheses.",
+      "zh": "如果我们有包含计算的命令，那么我们会将此命令带括号。"
+    },
+    {
+      "start_ms": 2136310,
+      "end_ms": 2139140,
+      "en": "And we evaluate what's inside the parentheses first.",
+      "zh": "我们首先评估括号内的内容。"
+    },
+    {
+      "start_ms": 2139140,
+      "end_ms": 2142310,
+      "en": "So we work our way in to out in that particular case.",
+      "zh": "因此，在这种特殊情况下，我们会努力从头到尾。"
+    },
+    {
+      "start_ms": 2145130,
+      "end_ms": 2146570,
+      "en": "So here are some examples.",
+      "zh": "这里有一些例子。"
+    },
+    {
+      "start_ms": 2146570,
+      "end_ms": 2147700,
+      "en": "Let's have you try these.",
+      "zh": "让我们来尝试一下这些。"
+    },
+    {
+      "start_ms": 2147700,
+      "end_ms": 2150520,
+      "en": "So we can type these in our console.",
+      "zh": "所以我们可以在控制台中输入这些内容。"
+    },
+    {
+      "start_ms": 2150520,
+      "end_ms": 2153560,
+      "en": "What are the values of the following expressions?",
+      "zh": "下列表达式的值是什么？"
+    },
+    {
+      "start_ms": 2153560,
+      "end_ms": 2157640,
+      "en": "So 13 minus 4 divided by 12 times 12.",
+      "zh": "所以 13 减 4 除以 12 乘以 12。"
+    },
+    {
+      "start_ms": 2157640,
+      "end_ms": 2158635,
+      "en": "So we can try that.",
+      "zh": "所以我们可以尝试一下。"
+    },
+    {
+      "start_ms": 2163310,
+      "end_ms": 2165977,
+      "en": "I don't know off the top of my head, so we'll have to type it in.",
+      "zh": "我完全不知道，所以我们必须输入它。"
+    },
+    {
+      "start_ms": 2165977,
+      "end_ms": 2167720,
+      "en": "0.0625, OK.",
+      "zh": "0.0625，好的。"
+    },
+    {
+      "start_ms": 2167720,
+      "end_ms": 2170960,
+      "en": "So the value of that expression is a float, right?",
+      "zh": "所以该表达式的值是一个浮点数，对吗？"
+    },
+    {
+      "start_ms": 2170960,
+      "end_ms": 2172160,
+      "en": "0.0625.",
+      "zh": "0.0625。"
+    },
+    {
+      "start_ms": 2172160,
+      "end_ms": 2177512,
+      "en": "What's the value of the expression type 4 times 3?",
+      "zh": "表达式类型 4 乘以 3 的值是多少？"
+    },
+    {
+      "start_ms": 2177512,
+      "end_ms": 2178500,
+      "en": "AUDIENCE: Int.",
+      "zh": "观众：国际。"
+    },
+    {
+      "start_ms": 2178500,
+      "end_ms": 2179340,
+      "en": "ANA BELL: Int, yeah.",
+      "zh": "安娜·贝尔： Int，是的。"
+    },
+    {
+      "start_ms": 2179340,
+      "end_ms": 2183690,
+      "en": "What about the type of the expression 4.0 times 3?",
+      "zh": "表达式 4.0 × 3 的类型怎么样？"
+    },
+    {
+      "start_ms": 2183690,
+      "end_ms": 2184420,
+      "en": "AUDIENCE: Float.",
+      "zh": "观众：漂浮。"
+    },
+    {
+      "start_ms": 2184420,
+      "end_ms": 2186370,
+      "en": "ANA BELL: Yes, exactly.",
+      "zh": "安娜·贝尔： 是的，完全正确。"
+    },
+    {
+      "start_ms": 2186370,
+      "end_ms": 2187210,
+      "en": "That's very good.",
+      "zh": "那很好。"
+    },
+    {
+      "start_ms": 2187210,
+      "end_ms": 2190000,
+      "en": "So type of 4 times 3 is int.",
+      "zh": "所以4乘3的类型是int。"
+    },
+    {
+      "start_ms": 2190000,
+      "end_ms": 2192550,
+      "en": "But 4.0 times 3 is a float.",
+      "zh": "但 4.0 乘以 3 是一个浮点数。"
+    },
+    {
+      "start_ms": 2192550,
+      "end_ms": 2193510,
+      "en": "Good.",
+      "zh": "好的。"
+    },
+    {
+      "start_ms": 2193510,
+      "end_ms": 2197260,
+      "en": "And then what about int of a half or of 1 over 2?",
+      "zh": "那么二分之一或 1 除 2 的整数又如何呢？"
+    },
+    {
+      "start_ms": 2200515,
+      "end_ms": 2202380,
+      "en": "AUDIENCE: So it's 0.",
+      "zh": "观众：所以是 0。"
+    },
+    {
+      "start_ms": 2202380,
+      "end_ms": 2205040,
+      "en": "ANA BELL: Yeah, exactly, it's 0.",
+      "zh": "ANA BELL： 是的，准确地说，是 0。"
+    },
+    {
+      "start_ms": 2205040,
+      "end_ms": 2210220,
+      "en": "Yep, because it's 0.5, and we truncate to 0.",
+      "zh": "是的，因为它是 0.5，我们截断为 0。"
+    },
+    {
+      "start_ms": 2210220,
+      "end_ms": 2214070,
+      "en": "The reason I had this here is because it leads nicely into this slide.",
+      "zh": "我之所以把它放在这里，是因为它很好地引出了这张幻灯片。"
+    },
+    {
+      "start_ms": 2214070,
+      "end_ms": 2216310,
+      "en": "You don't have to memorize these rules.",
+      "zh": "您不必记住这些规则。"
+    },
+    {
+      "start_ms": 2216310,
+      "end_ms": 2219340,
+      "en": "You can always check it out in the console.",
+      "zh": "您随时可以在控制台中查看。"
+    },
+    {
+      "start_ms": 2219340,
+      "end_ms": 2223220,
+      "en": "But there are some rules for the resulting types when we do operations.",
+      "zh": "但是当我们进行运算时，结果类型是有一些规则的。"
+    },
+    {
+      "start_ms": 2223220,
+      "end_ms": 2231730,
+      "en": "So when we do operations with numbers, addition, subtraction, and multiplication always",
+      "zh": "所以当我们进行数字运算时，总是加、减、乘"
+    },
+    {
+      "start_ms": 2231730,
+      "end_ms": 2235540,
+      "en": "yield an integer if both of the operators are integers.",
+      "zh": "如果两个运算符都是整数，则产生一个整数。"
+    },
+    {
+      "start_ms": 2235540,
+      "end_ms": 2239410,
+      "en": "If one is a float or both are floats, then it gives me a float.",
+      "zh": "如果一个是浮动或两个都是浮动，那么它给我一个浮动。"
+    },
+    {
+      "start_ms": 2239410,
+      "end_ms": 2240820,
+      "en": "Division is different.",
+      "zh": "分工不同。"
+    },
+    {
+      "start_ms": 2240820,
+      "end_ms": 2244510,
+      "en": "No matter what types you divide, you will always get a float.",
+      "zh": "无论你划分什么类型，你总是会得到一个浮点数。"
+    },
+    {
+      "start_ms": 2247190,
+      "end_ms": 2250090,
+      "en": "Now what about this // and this percent?",
+      "zh": "现在这个 // 和这个百分比怎么样？"
+    },
+    {
+      "start_ms": 2250090,
+      "end_ms": 2252250,
+      "en": "These are actually useful operations.",
+      "zh": "这些实际上都是有用的操作。"
+    },
+    {
+      "start_ms": 2252250,
+      "end_ms": 2255110,
+      "en": "They kind of go hand in hand with division.",
+      "zh": "它们与分裂齐头并进。"
+    },
+    {
+      "start_ms": 2255110,
+      "end_ms": 2261726,
+      "en": "So when I do 5 divided by 3, it's this 1.667.",
+      "zh": "所以当我用 5 除以 3 时，就是 1.667。"
+    },
+    {
+      "start_ms": 2261726,
+      "end_ms": 2269250,
+      "en": "// is basically a floor or getting the integer portion of the division.",
+      "zh": "// 基本上是一个下限或获取除法的整数部分。"
+    },
+    {
+      "start_ms": 2269250,
+      "end_ms": 2272460,
+      "en": "So 5//3 gives me one.",
+      "zh": "所以 5//3 给了我一个。"
+    },
+    {
+      "start_ms": 2272460,
+      "end_ms": 2277620,
+      "en": "It truncates the fraction.",
+      "zh": "它截断分数。"
+    },
+    {
+      "start_ms": 2277620,
+      "end_ms": 2281140,
+      "en": "The percent gives me the remainder.",
+      "zh": "百分比给了我余数。"
+    },
+    {
+      "start_ms": 2281140,
+      "end_ms": 2285630,
+      "en": "So 5%3 gives me the remainder when I divide 5 by 3.",
+      "zh": "所以 5%3 给出了 5 除以 3 的余数。"
+    },
+    {
+      "start_ms": 2285630,
+      "end_ms": 2289530,
+      "en": "So it's going to give me-- give it to me in a whole number.",
+      "zh": "所以它将给我——给我一个整数。"
+    },
+    {
+      "start_ms": 2289530,
+      "end_ms": 2295440,
+      "en": "So that's going to be 2 because there's 2 left over when I divide 5 by 3.",
+      "zh": "所以这将是 2，因为当我将 5 除以 3 时还剩下 2。"
+    },
+    {
+      "start_ms": 2295440,
+      "end_ms": 2297810,
+      "en": "So these are pretty useful operations,",
+      "zh": "所以这些都是非常有用的操作，"
+    },
+    {
+      "start_ms": 2297810,
+      "end_ms": 2303210,
+      "en": "the // and the percent, when we do mathematical programs.",
+      "zh": "当我们做数学程序时， // 和百分比。"
+    },
+    {
+      "start_ms": 2303210,
+      "end_ms": 2310320,
+      "en": "The last thing is the ** is how we denote power, exponentiation, kind of different",
+      "zh": "最后一件事是 ** 是我们表示幂、指数的方式，有点不同"
+    },
+    {
+      "start_ms": 2310320,
+      "end_ms": 2312960,
+      "en": "than you might be used to in math.",
+      "zh": "比你在数学中可能习惯的要多。"
+    },
+    {
+      "start_ms": 2312960,
+      "end_ms": 2316980,
+      "en": "So 2 to the power of 3, 8.",
+      "zh": "所以 2 的 3 次方、8 次方。"
+    },
+    {
+      "start_ms": 2316980,
+      "end_ms": 2319620,
+      "en": "2 to the power of 3.0, 8.0.",
+      "zh": "2的3.0次方、8.0次方。"
+    },
+    {
+      "start_ms": 2319620,
+      "end_ms": 2325080,
+      "en": "And the rules for integer division, percent,",
+      "zh": "以及整数除法、百分比的规则，"
+    },
+    {
+      "start_ms": 2325080,
+      "end_ms": 2329610,
+      "en": "and exponentiation are just like addition, subtraction, multiplication.",
+      "zh": "求幂就像加法、减法、乘法一样。"
+    },
+    {
+      "start_ms": 2329610,
+      "end_ms": 2332580,
+      "en": "If one is a float, then the result will be a float as well.",
+      "zh": "如果一个是浮点数，那么结果也将是浮点数。"
+    },
+    {
+      "start_ms": 2337040,
+      "end_ms": 2337540,
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "start_ms": 2340270,
+      "end_ms": 2344260,
+      "en": "OK, and we talked about the type of output.",
+      "zh": "好的，我们讨论了输出的类型。"
+    },
+    {
+      "start_ms": 2344260,
+      "end_ms": 2346110,
+      "en": "So I think I briefly mentioned this.",
+      "zh": "所以我想我简要地提到了这一点。"
+    },
+    {
+      "start_ms": 2346110,
+      "end_ms": 2349290,
+      "en": "The operator precedence is exponentiation and then",
+      "zh": "运算符优先级是求幂，然后"
+    },
+    {
+      "start_ms": 2349290,
+      "end_ms": 2354550,
+      "en": "multiplication, division, percent or remainder at the next level, and then addition,",
+      "zh": "下一级的乘法、除法、百分比或余数，然后是加法，"
+    },
+    {
+      "start_ms": 2354550,
+      "end_ms": 2355720,
+      "en": "subtraction at the bottom.",
+      "zh": "减法在底部。"
+    },
+    {
+      "start_ms": 2355720,
+      "end_ms": 2360510,
+      "en": "But you can always override these using parentheses.",
+      "zh": "但您始终可以使用括号覆盖这些内容。"
+    },
+    {
+      "start_ms": 2360510,
+      "end_ms": 2364810,
+      "en": "OK, questions so far before we move on?",
+      "zh": "好的，在我们继续之前，到目前为止还有什么问题吗？"
+    },
+    {
+      "start_ms": 2364810,
+      "end_ms": 2365520,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start_ms": 2365520,
+      "end_ms": 2370110,
+      "en": "AUDIENCE: So why does division-- why does it always result in float if you have 9 by 3",
+      "zh": "听众：那么，如果你有 9 × 3，为什么除法总是会产生浮点数"
+    },
+    {
+      "start_ms": 2370110,
+      "end_ms": 2372330,
+      "en": "and that's why does it ??",
+      "zh": "这就是为什么呢？"
+    },
+    {
+      "start_ms": 2372330,
+      "end_ms": 2376410,
+      "en": "ANA BELL: Yeah, so the question is, why does it always result in a float?",
+      "zh": "ANA BELL：是的，所以问题是，为什么它总是导致浮动？"
+    },
+    {
+      "start_ms": 2376410,
+      "end_ms": 2380520,
+      "en": "If it didn't, I think it would the operation itself would have",
+      "zh": "如果没有的话，我想手术本身就会有"
+    },
+    {
+      "start_ms": 2380520,
+      "end_ms": 2384490,
+      "en": "to do extra work to figure out whether it's a whole number or not.",
+      "zh": "做额外的工作来确定它是否是一个整数。"
+    },
+    {
+      "start_ms": 2384490,
+      "end_ms": 2390390,
+      "en": "So I think it's just easier that it gives us always a float, I guess.",
+      "zh": "所以我认为它更容易让我们始终保持浮动，我想。"
+    },
+    {
+      "start_ms": 2390390,
+      "end_ms": 2394230,
+      "en": "Previous versions of Python, the / was actually,",
+      "zh": "以前版本的 Python，/ 实际上是，"
+    },
+    {
+      "start_ms": 2394230,
+      "end_ms": 2398100,
+      "en": "I think, integer division, which is super counterintuitive",
+      "zh": "我认为，整数除法，这是超级违反直觉的"
+    },
+    {
+      "start_ms": 2398100,
+      "end_ms": 2400047,
+      "en": "because you would use that in your program.",
+      "zh": "因为你会在你的程序中使用它。"
+    },
+    {
+      "start_ms": 2400047,
+      "end_ms": 2403320,
+      "en": "And then you would basically integer divide, and things would go wrong.",
+      "zh": "然后你基本上会进行整数除法，事情就会出错。"
+    },
+    {
+      "start_ms": 2403320,
+      "end_ms": 2408310,
+      "en": "But again, just a design choice on behalf of the programmers.",
+      "zh": "但同样，这只是代表程序员的设计选择。"
+    },
+    {
+      "start_ms": 2408310,
+      "end_ms": 2411630,
+      "en": "Other questions so far?",
+      "zh": "到目前为止还有其他问题吗？"
+    },
+    {
+      "start_ms": 2411630,
+      "end_ms": 2415110,
+      "en": "OK, so we have a lot of objects.",
+      "zh": "好的，所以我们有很多对象。"
+    },
+    {
+      "start_ms": 2415110,
+      "end_ms": 2420120,
+      "en": "Objects have different types, again, floats, integers, Booleans.",
+      "zh": "对象有不同的类型，同样是浮点数、整数、布尔值。"
+    },
+    {
+      "start_ms": 2420120,
+      "end_ms": 2422310,
+      "en": "What can we do with them?",
+      "zh": "我们能用它们做什么？"
+    },
+    {
+      "start_ms": 2422310,
+      "end_ms": 2426600,
+      "en": "So far, they're kind of just sitting in there, and we can get properties about them.",
+      "zh": "到目前为止，它们只是坐在那里，我们可以获得它们的属性。"
+    },
+    {
+      "start_ms": 2426600,
+      "end_ms": 2430590,
+      "en": "But what we'd like to do is write programs, basically trying to automate some things",
+      "zh": "但我们想做的是编写程序，基本上是尝试自动化一些事情"
+    },
+    {
+      "start_ms": 2430590,
+      "end_ms": 2436740,
+      "en": "about these objects, manipulate them to help us achieve a more complicated and interesting",
+      "zh": "关于这些对象，操纵它们可以帮助我们实现更加复杂和有趣的"
+    },
+    {
+      "start_ms": 2436740,
+      "end_ms": 2438370,
+      "en": "program.",
+      "zh": "程序。"
+    },
+    {
+      "start_ms": 2438370,
+      "end_ms": 2448260,
+      "en": "So what we can do to get to that end is to start assigning names to some of these objects.",
+      "zh": "因此，为了达到这个目的，我们可以做的就是开始为其中一些对象分配名称。"
+    },
+    {
+      "start_ms": 2448260,
+      "end_ms": 2454860,
+      "en": "If I create an object for pi in my program to 20 decimal places",
+      "zh": "如果我在程序中为 pi 创建一个精确到小数点后 20 位的对象"
+    },
+    {
+      "start_ms": 2454860,
+      "end_ms": 2459390,
+      "en": "somehow, and I have that number in my program, that float in my program--",
+      "zh": "不知何故，我的程序中有这个数字，它在我的程序中浮动--"
+    },
+    {
+      "start_ms": 2459390,
+      "end_ms": 2464670,
+      "en": "if I want to use that number in many different places in my program, I'd have to copy and paste",
+      "zh": "如果我想在程序中的许多不同位置使用该数字，我必须复制并粘贴"
+    },
+    {
+      "start_ms": 2464670,
+      "end_ms": 2472640,
+      "en": "it a whole bunch of times so far, which is very tedious, lots of errors will happen.",
+      "zh": "到目前为止已经很多次了，这非常乏味，会发生很多错误。"
+    },
+    {
+      "start_ms": 2472640,
+      "end_ms": 2473730,
+      "en": "I don't want to do that.",
+      "zh": "我不想那样做。"
+    },
+    {
+      "start_ms": 2473730,
+      "end_ms": 2481100,
+      "en": "So instead what I can do is I can give a name to this ridiculously long value of pi called pi.",
+      "zh": "所以我能做的就是给这个长得可笑的 pi 值起一个名字，叫做 pi。"
+    },
+    {
+      "start_ms": 2481100,
+      "end_ms": 2486290,
+      "en": "And then I can just use this name anywhere I want to grab that ridiculously long value for pi",
+      "zh": "然后我可以在任何我想要获取 pi 的长得可笑的值的地方使用这个名字"
+    },
+    {
+      "start_ms": 2486290,
+      "end_ms": 2487490,
+      "en": "in my program.",
+      "zh": "在我的程序中。"
+    },
+    {
+      "start_ms": 2487490,
+      "end_ms": 2489860,
+      "en": "It's a lot easier to read.",
+      "zh": "它更容易阅读。"
+    },
+    {
+      "start_ms": 2489860,
+      "end_ms": 2492350,
+      "en": "It's a lot easier for me to write this program.",
+      "zh": "对我来说编写这个程序容易多了。"
+    },
+    {
+      "start_ms": 2492350,
+      "end_ms": 2498780,
+      "en": "And it leads to a really nice and neat program.",
+      "zh": "它会产生一个非常漂亮和整洁的程序。"
+    },
+    {
+      "start_ms": 2498780,
+      "end_ms": 2505610,
+      "en": "So what we can do is we can start saying that the float 0.001 will be referenced by the name",
+      "zh": "所以我们能做的是我们可以开始说浮点数 0.001 将由名称引用"
+    },
+    {
+      "start_ms": 2505610,
+      "end_ms": 2512790,
+      "en": "\"small\" or the 100.4 will be referenced by the name \"temp.\"",
+      "zh": "“small”或 100.4 将通过名称“temp”引用。"
+    },
+    {
+      "start_ms": 2512790,
+      "end_ms": 2516110,
+      "en": "So what we want to do is create these things called variables.",
+      "zh": "所以我们要做的就是创建这些称为变量的东西。"
+    },
+    {
+      "start_ms": 2516110,
+      "end_ms": 2522800,
+      "en": "And a variable is different in computer science from a mathematical variable or variables",
+      "zh": "在计算机科学中，变量与数学变量不同"
+    },
+    {
+      "start_ms": 2522800,
+      "end_ms": 2524360,
+      "en": "that you've known so far in math.",
+      "zh": "到目前为止你在数学中已经知道的。"
+    },
+    {
+      "start_ms": 2524360,
+      "end_ms": 2529530,
+      "en": "So math variables come back to the idea of declarative knowledge, a declarative statement.",
+      "zh": "因此，数学变量又回到了声明性知识的概念，即声明性陈述。"
+    },
+    {
+      "start_ms": 2529530,
+      "end_ms": 2532470,
+      "en": "You can have something like a plus b is equal to b minus 1",
+      "zh": "你可以有像 a 加 b 等于 b 减 1 这样的东西"
+    },
+    {
+      "start_ms": 2532470,
+      "end_ms": 2539040,
+      "en": "in math, or x is equal to-- or x times x is equal to y, and that's perfectly OK.",
+      "zh": "在数学中，或者 x 等于——或者 x 乘以 x 等于 y，这是完全可以的。"
+    },
+    {
+      "start_ms": 2539040,
+      "end_ms": 2544970,
+      "en": "In math, we basically say that variable x represents all the square roots of y.",
+      "zh": "在数学中，我们基本上说变量 x 代表 y 的所有平方根。"
+    },
+    {
+      "start_ms": 2544970,
+      "end_ms": 2547805,
+      "en": "That's not going to fly in computer science.",
+      "zh": "这在计算机科学中是行不通的。"
+    },
+    {
+      "start_ms": 2547805,
+      "end_ms": 2552275,
+      "en": "In computer science, we don't have-- we don't do declarative knowledge.",
+      "zh": "在计算机科学中，我们没有——我们不做陈述性知识。"
+    },
+    {
+      "start_ms": 2552275,
+      "end_ms": 2553400,
+      "en": "We do imperative knowledge.",
+      "zh": "我们做的是必要的知识。"
+    },
+    {
+      "start_ms": 2553400,
+      "end_ms": 2559790,
+      "en": "And so what we're working with in computer science is a bunch of assignment statements.",
+      "zh": "因此，我们在计算机科学中使用的是一堆赋值语句。"
+    },
+    {
+      "start_ms": 2559790,
+      "end_ms": 2567750,
+      "en": "So what we can do in computer science is we're going to basically bind a value to a variable.",
+      "zh": "因此，我们在计算机科学中可以做的就是将一个值基本上绑定到一个变量。"
+    },
+    {
+      "start_ms": 2567750,
+      "end_ms": 2570860,
+      "en": "So we're going to say this variable name is bound to this value.",
+      "zh": "所以我们要说这个变量名绑定到这个值。"
+    },
+    {
+      "start_ms": 2570860,
+      "end_ms": 2575100,
+      "en": "Every time I want to grab this value, I'm going to invoke this variable name.",
+      "zh": "每次我想要获取这个值时，我都会调用这个变量名。"
+    },
+    {
+      "start_ms": 2575100,
+      "end_ms": 2576560,
+      "en": "So here are some examples.",
+      "zh": "这里有一些例子。"
+    },
+    {
+      "start_ms": 2576560,
+      "end_ms": 2579900,
+      "en": "I've got a is equal to b plus 1.",
+      "zh": "我得到 a 等于 b 加 1。"
+    },
+    {
+      "start_ms": 2579900,
+      "end_ms": 2583260,
+      "en": "The thing on the right-hand side will evaluate to some value",
+      "zh": "右边的东西会计算出一些值"
+    },
+    {
+      "start_ms": 2583260,
+      "end_ms": 2589050,
+      "en": "as long as I have something that b has a value for.",
+      "zh": "只要我有 b 有价值的东西。"
+    },
+    {
+      "start_ms": 2589050,
+      "end_ms": 2591540,
+      "en": "I've got here m is equal to 10.",
+      "zh": "我这里 m 等于 10。"
+    },
+    {
+      "start_ms": 2591540,
+      "end_ms": 2592920,
+      "en": "So m is a variable.",
+      "zh": "所以m是一个变量。"
+    },
+    {
+      "start_ms": 2592920,
+      "end_ms": 2594870,
+      "en": "Its value is 10.",
+      "zh": "它的值为10。"
+    },
+    {
+      "start_ms": 2594870,
+      "end_ms": 2599010,
+      "en": "I've got F is equal to m times 9.98.",
+      "zh": "我得到 F 等于 m 乘以 9.98。"
+    },
+    {
+      "start_ms": 2599010,
+      "end_ms": 2602730,
+      "en": "So again, I have an expression on the right-hand side, and that's OK.",
+      "zh": "同样，我在右侧有一个表达式，这没关系。"
+    },
+    {
+      "start_ms": 2602730,
+      "end_ms": 2607320,
+      "en": "I'm going to use the value of 10, so F's value will be 99.8.",
+      "zh": "我将使用值 10，因此 F 的值将为 99.8。"
+    },
+    {
+      "start_ms": 2607320,
+      "end_ms": 2608205,
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "start_ms": 2608205,
+      "end_ms": 2614310,
+      "en": "AUDIENCE: Can you put it so that for F-- is it like this one value of m?",
+      "zh": "观众：你能这么说吗，F-- 是不是像这样的 m 值？"
+    },
+    {
+      "start_ms": 2614310,
+      "end_ms": 2618365,
+      "en": "Or can you have it so it's going to be whatever m assigned recently?",
+      "zh": "或者你可以拥有它，这样它就可以是我最近分配的任何东西吗？"
+    },
+    {
+      "start_ms": 2618365,
+      "end_ms": 2618990,
+      "en": "ANA BELL: Yeah.",
+      "zh": "安娜·贝尔：是的。"
+    },
+    {
+      "start_ms": 2618990,
+      "end_ms": 2622630,
+      "en": "The question is, can you have m whatever it recently is?",
+      "zh": "问题是，最近的东西你能吃吗？"
+    },
+    {
+      "start_ms": 2622630,
+      "end_ms": 2625350,
+      "en": "So in this particular case, I just have these two lines.",
+      "zh": "所以在这个特殊情况下，我只有这两行。"
+    },
+    {
+      "start_ms": 2625350,
+      "end_ms": 2627240,
+      "en": "And m will be whatever 10 is.",
+      "zh": "m 将是 10 的任意值。"
+    },
+    {
+      "start_ms": 2627240,
+      "end_ms": 2633750,
+      "en": "But we'll see in a couple lectures that we can write a loop where you change m.",
+      "zh": "但我们会在几个讲座中看到，我们可以编写一个循环来更改 m。"
+    },
+    {
+      "start_ms": 2633750,
+      "end_ms": 2638070,
+      "en": "And then every time you change m, you immediately calculate F.",
+      "zh": "然后每次改变m，你就立即计算F。"
+    },
+    {
+      "start_ms": 2638070,
+      "end_ms": 2641320,
+      "en": "And then it'll calculate F based on the new value of m.",
+      "zh": "然后它会根据新的m值计算F。"
+    },
+    {
+      "start_ms": 2641320,
+      "end_ms": 2645430,
+      "en": "But if we just have these two lines, that's all there is.",
+      "zh": "但如果我们只有这两行，就足够了。"
+    },
+    {
+      "start_ms": 2645430,
+      "end_ms": 2647190,
+      "en": "It just uses 10.",
+      "zh": "只用了10个。"
+    },
+    {
+      "start_ms": 2647190,
+      "end_ms": 2648315,
+      "en": "Was there another question?",
+      "zh": "还有其他问题吗？"
+    },
+    {
+      "start_ms": 2651820,
+      "end_ms": 2655300,
+      "en": "So in computer science, you have only one variable",
+      "zh": "所以在计算机科学中，你只有一个变量"
+    },
+    {
+      "start_ms": 2655300,
+      "end_ms": 2658540,
+      "en": "to the left of this equal sign, called the assignment operator.",
+      "zh": "等号左边的，称为赋值运算符。"
+    },
+    {
+      "start_ms": 2658540,
+      "end_ms": 2664220,
+      "en": "And you have a value to the right-hand side of the equal sign, the assignment operator.",
+      "zh": "等号右侧有一个值，即赋值运算符。"
+    },
+    {
+      "start_ms": 2664220,
+      "end_ms": 2669670,
+      "en": "So one variable basically maps to or binds to one value.",
+      "zh": "因此，一个变量基本上映射或绑定到一个值。"
+    },
+    {
+      "start_ms": 2669670,
+      "end_ms": 2674220,
+      "en": "So the equal sign is an assignment statement.",
+      "zh": "所以等号是一个赋值语句。"
+    },
+    {
+      "start_ms": 2674220,
+      "end_ms": 2675460,
+      "en": "It's not equality.",
+      "zh": "这不是平等。"
+    },
+    {
+      "start_ms": 2675460,
+      "end_ms": 2677760,
+      "en": "It's not a solve for x type of situation.",
+      "zh": "它不能解决 x 类型的情况。"
+    },
+    {
+      "start_ms": 2677760,
+      "end_ms": 2679260,
+      "en": "It's just an assignment.",
+      "zh": "这只是一个任务。"
+    },
+    {
+      "start_ms": 2679260,
+      "end_ms": 2682850,
+      "en": "It binds this name to this value.",
+      "zh": "它将这个名称绑定到这个值。"
+    },
+    {
+      "start_ms": 2682850,
+      "end_ms": 2686950,
+      "en": "So the way that we figure out the name with the value",
+      "zh": "所以我们计算名称和值的方式"
+    },
+    {
+      "start_ms": 2686950,
+      "end_ms": 2691807,
+      "en": "is, well, if we have this assignment statement here, we first look at the right-hand side.",
+      "zh": "是的，如果我们这里有这个赋值语句，我们首先看右侧。"
+    },
+    {
+      "start_ms": 2691807,
+      "end_ms": 2693640,
+      "en": "So we always start with the right-hand side.",
+      "zh": "所以我们总是从右侧开始。"
+    },
+    {
+      "start_ms": 2693640,
+      "end_ms": 2695540,
+      "en": "And we evaluate it.",
+      "zh": "我们对其进行评估。"
+    },
+    {
+      "start_ms": 2695540,
+      "end_ms": 2698120,
+      "en": "Remember, we have an expression on the right.",
+      "zh": "请记住，我们在右侧有一个表达式。"
+    },
+    {
+      "start_ms": 2698120,
+      "end_ms": 2700970,
+      "en": "We have to evaluate it to one value.",
+      "zh": "我们必须将其评估为一个值。"
+    },
+    {
+      "start_ms": 2700970,
+      "end_ms": 2704950,
+      "en": "So this will be 3.14, whatever it is, 1.159.",
+      "zh": "所以无论它是什么，这将是 3.14，1.159。"
+    },
+    {
+      "start_ms": 2704950,
+      "end_ms": 2709810,
+      "en": "And then we take that value and bind it to the name pi.",
+      "zh": "然后我们获取该值并将其绑定到名称 pi。"
+    },
+    {
+      "start_ms": 2709810,
+      "end_ms": 2714160,
+      "en": "So anytime I type in p-i, \"pi,\" in my program from now on,",
+      "zh": "因此，从现在开始，每当我在程序中输入 p-i“pi”时，"
+    },
+    {
+      "start_ms": 2714160,
+      "end_ms": 2718450,
+      "en": "Python will automatically grab 3.14159 from memory.",
+      "zh": "Python 会自动从内存中抓取 3.14159。"
+    },
+    {
+      "start_ms": 2718450,
+      "end_ms": 2721430,
+      "en": "So it's bound to that value now.",
+      "zh": "所以现在它与该值绑定。"
+    },
+    {
+      "start_ms": 2721430,
+      "end_ms": 2723410,
+      "en": "OK, there are some rules.",
+      "zh": "好的，有一些规则。"
+    },
+    {
+      "start_ms": 2723410,
+      "end_ms": 2724910,
+      "en": "Did I have them on the previous one?",
+      "zh": "我之前的那张有吗？"
+    },
+    {
+      "start_ms": 2724910,
+      "end_ms": 2733920,
+      "en": "Yes, there are some rules to variable names, but we'll talk about that in a bit.",
+      "zh": "是的，变量名称有一些规则，但我们稍后会讨论这一点。"
+    },
+    {
+      "start_ms": 2733920,
+      "end_ms": 2737720,
+      "en": "For now, I want you to tell me if any of the following are allowed.",
+      "zh": "现在，我希望您告诉我是否允许以下​​任何行为。"
+    },
+    {
+      "start_ms": 2737720,
+      "end_ms": 2740190,
+      "en": "If I do x is equal to 6, is that allowed in Python?",
+      "zh": "如果我 x 等于 6，Python 中允许吗？"
+    },
+    {
+      "start_ms": 2740190,
+      "end_ms": 2741630,
+      "en": "AUDIENCE: Yes.",
+      "zh": "观众：是的。"
+    },
+    {
+      "start_ms": 2741630,
+      "end_ms": 2742550,
+      "en": "ANA BELL: Yes, it is.",
+      "zh": "安娜·贝尔：是的，确实如此。"
+    },
+    {
+      "start_ms": 2742550,
+      "end_ms": 2742820,
+      "en": "Good.",
+      "zh": "好的。"
+    },
+    {
+      "start_ms": 2742820,
+      "end_ms": 2745250,
+      "en": "Because I have one variable name bound to one value, 6.",
+      "zh": "因为我有一个变量名绑定到一个值，6。"
+    },
+    {
+      "start_ms": 2745250,
+      "end_ms": 2746480,
+      "en": "What about 6 equals x?",
+      "zh": "6 等于 x 又如何呢？"
+    },
+    {
+      "start_ms": 2746480,
+      "end_ms": 2747530,
+      "en": "It's just backward.",
+      "zh": "只是落后而已。"
+    },
+    {
+      "start_ms": 2747530,
+      "end_ms": 2748130,
+      "en": "AUDIENCE: No.",
+      "zh": "观众：没有。"
+    },
+    {
+      "start_ms": 2748130,
+      "end_ms": 2749300,
+      "en": "ANA BELL: OK, good.",
+      "zh": "安娜·贝尔： 好的，很好。"
+    },
+    {
+      "start_ms": 2749300,
+      "end_ms": 2753500,
+      "en": "6 equals x is bad, syntax error.",
+      "zh": "6 等于 x 不好，语法错误。"
+    },
+    {
+      "start_ms": 2753500,
+      "end_ms": 2756560,
+      "en": "How about x times y equals 3 plus 4?",
+      "zh": "x 乘以 y 等于 3 加 4 怎么样？"
+    },
+    {
+      "start_ms": 2756560,
+      "end_ms": 2757320,
+      "en": "AUDIENCE: No.",
+      "zh": "观众：没有。"
+    },
+    {
+      "start_ms": 2757320,
+      "end_ms": 2760970,
+      "en": "ANA BELL: No, exactly, because the thing on the left has an operator in it.",
+      "zh": "安娜·贝尔：不，确切地说，因为左边的东西里面有一个运算符。"
+    },
+    {
+      "start_ms": 2760970,
+      "end_ms": 2762830,
+      "en": "And operators are special.",
+      "zh": "而且运营商也很特殊。"
+    },
+    {
+      "start_ms": 2762830,
+      "end_ms": 2766910,
+      "en": "So it can't have-- you can't have a variable with that * as a name.",
+      "zh": "所以它不能有——你不能有一个以 * 作为名称的变量。"
+    },
+    {
+      "start_ms": 2766910,
+      "end_ms": 2769790,
+      "en": "How about xy equals 3 plus 4?",
+      "zh": "xy 等于 3 加 4 怎么样？"
+    },
+    {
+      "start_ms": 2769790,
+      "end_ms": 2770457,
+      "en": "AUDIENCE: Yes.",
+      "zh": "观众：是的。"
+    },
+    {
+      "start_ms": 2770457,
+      "end_ms": 2771790,
+      "en": "ANA BELL: Allowed, yes, exactly.",
+      "zh": "ANA BELL： 允许，是的，完全正确。"
+    },
+    {
+      "start_ms": 2771790,
+      "end_ms": 2774160,
+      "en": "I was hoping to get you guys with that, but I didn't.",
+      "zh": "我本来希望能帮到你们，但我没有。"
+    },
+    {
+      "start_ms": 2774160,
+      "end_ms": 2777730,
+      "en": "Xy equals 3 plus 4 is OK.",
+      "zh": "Xy 等于 3 加 4 即可。"
+    },
+    {
+      "start_ms": 2777730,
+      "end_ms": 2778730,
+      "en": "There was no error.",
+      "zh": "没有错误。"
+    },
+    {
+      "start_ms": 2778730,
+      "end_ms": 2783980,
+      "en": "And then I can invoke the name of the variable I just created simply by typing it in.",
+      "zh": "然后我只需输入刚刚创建的变量的名称即可调用它。"
+    },
+    {
+      "start_ms": 2783980,
+      "end_ms": 2787690,
+      "en": "So if I type in xy, it gives me 7.",
+      "zh": "所以如果我输入 xy，它会给出 7。"
+    },
+    {
+      "start_ms": 2787690,
+      "end_ms": 2792250,
+      "en": "And then I can do operations with it, xy plus 1 is 8.",
+      "zh": "然后我就可以用它进行运算，xy加1就是8。"
+    },
+    {
+      "start_ms": 2792250,
+      "end_ms": 2792820,
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "start_ms": 2792820,
+      "end_ms": 2795760,
+      "en": "AUDIENCE: Before you were putting the strings with apostrophes.",
+      "zh": "听众：在你给字符串加上撇号之前。"
+    },
+    {
+      "start_ms": 2795760,
+      "end_ms": 2797420,
+      "en": "So wouldn't you need that?",
+      "zh": "那么你不需要那个吗？"
+    },
+    {
+      "start_ms": 2797420,
+      "end_ms": 2800360,
+      "en": "ANA BELL: So those are strings, right, sequences of characters.",
+      "zh": "ANA BELL：所以这些是字符串，对吧，字符序列。"
+    },
+    {
+      "start_ms": 2800360,
+      "end_ms": 2802140,
+      "en": "Here, these are variables.",
+      "zh": "在这里，这些是变量。"
+    },
+    {
+      "start_ms": 2802140,
+      "end_ms": 2807280,
+      "en": "So these are names that I am giving as a variable.",
+      "zh": "这些是我作为变量给出的名称。"
+    },
+    {
+      "start_ms": 2807280,
+      "end_ms": 2808530,
+      "en": "Yeah, that's a great question.",
+      "zh": "是的，这是一个很好的问题。"
+    },
+    {
+      "start_ms": 2808530,
+      "end_ms": 2811010,
+      "en": "So this is going to be a string.",
+      "zh": "所以这将是一个字符串。"
+    },
+    {
+      "start_ms": 2811010,
+      "end_ms": 2812840,
+      "en": "And you notice it changed color.",
+      "zh": "你注意到它改变了颜色。"
+    },
+    {
+      "start_ms": 2812840,
+      "end_ms": 2815390,
+      "en": "It has some meaning in Python.",
+      "zh": "它在 Python 中具有一定的意义。"
+    },
+    {
+      "start_ms": 2815390,
+      "end_ms": 2818690,
+      "en": "But xy is a variable that I create.",
+      "zh": "但 xy 是我创建的变量。"
+    },
+    {
+      "start_ms": 2823760,
+      "end_ms": 2828080,
+      "en": "OK, so why do we want to give names to variables?",
+      "zh": "好的，那么为什么我们要给变量命名呢？"
+    },
+    {
+      "start_ms": 2828080,
+      "end_ms": 2834530,
+      "en": "Because as I showed you with the pi example, it's a lot easier to write readable code",
+      "zh": "因为正如我向您展示的 pi 示例，编写可读代码要容易得多"
+    },
+    {
+      "start_ms": 2834530,
+      "end_ms": 2838470,
+      "en": "if you have variable names within your programs.",
+      "zh": "如果你的程序中有变量名。"
+    },
+    {
+      "start_ms": 2838470,
+      "end_ms": 2845060,
+      "en": "So when you grab-- when you write programs, it's important to choose variable names wisely.",
+      "zh": "因此，当您编写程序时，明智地选择变量名称非常重要。"
+    },
+    {
+      "start_ms": 2845060,
+      "end_ms": 2847472,
+      "en": "You don't want to use just single letters.",
+      "zh": "您不想只使用单个字母。"
+    },
+    {
+      "start_ms": 2847472,
+      "end_ms": 2851305,
+      "en": "You don't want to name it something that doesn't have something to do with the program you're",
+      "zh": "您不想将其命名为与您正在使用的程序无关的名称"
+    },
+    {
+      "start_ms": 2851305,
+      "end_ms": 2856940,
+      "en": "writing, because you're going to want to reread these programs sometime in the future.",
+      "zh": "写作，因为你将来会想重读这些程序。"
+    },
+    {
+      "start_ms": 2856940,
+      "end_ms": 2860730,
+      "en": "Or others might want to read your programs sometime in the future.",
+      "zh": "或者其他人将来可能想阅读您的程序。"
+    },
+    {
+      "start_ms": 2860730,
+      "end_ms": 2863240,
+      "en": "So here's an example of a nice program.",
+      "zh": "这是一个很好的程序的例子。"
+    },
+    {
+      "start_ms": 2863240,
+      "end_ms": 2868350,
+      "en": "It's just basically four assignment statements that do some calculations.",
+      "zh": "它基本上只是四个赋值语句来进行一些计算。"
+    },
+    {
+      "start_ms": 2868350,
+      "end_ms": 2871050,
+      "en": "The first line of the program is not really a line.",
+      "zh": "程序的第一行并不是真正的一行。"
+    },
+    {
+      "start_ms": 2871050,
+      "end_ms": 2872950,
+      "en": "It's called a comment.",
+      "zh": "这就是所谓的评论。"
+    },
+    {
+      "start_ms": 2872950,
+      "end_ms": 2874700,
+      "en": "You can have as many of these as you like.",
+      "zh": "您可以拥有任意数量的这些。"
+    },
+    {
+      "start_ms": 2874700,
+      "end_ms": 2876020,
+      "en": "They start with a hash.",
+      "zh": "他们从哈希开始。"
+    },
+    {
+      "start_ms": 2876020,
+      "end_ms": 2877520,
+      "en": "It's a line that starts with a hash.",
+      "zh": "这是一行以哈希开头的行。"
+    },
+    {
+      "start_ms": 2877520,
+      "end_ms": 2885690,
+      "en": "And it's basically a text that you write that helps you or others figure out what",
+      "zh": "它基本上是你写的一段文字，可以帮助你或其他人弄清楚什么"
+    },
+    {
+      "start_ms": 2885690,
+      "end_ms": 2887020,
+      "en": "the code is supposed to do.",
+      "zh": "代码应该做的。"
+    },
+    {
+      "start_ms": 2887020,
+      "end_ms": 2893700,
+      "en": "And usually we comment large chunks of code at a time, not line by line.",
+      "zh": "通常我们一次注释大块代码，而不是逐行注释。"
+    },
+    {
+      "start_ms": 2893700,
+      "end_ms": 2897790,
+      "en": "Then we have these four assignment statements.",
+      "zh": "然后我们就有了这四个赋值语句。"
+    },
+    {
+      "start_ms": 2897790,
+      "end_ms": 2902160,
+      "en": "So here I'm defining variable named pi bound to the value",
+      "zh": "所以在这里我定义了名为 pi 的变量，该变量绑定到该值"
+    },
+    {
+      "start_ms": 2902160,
+      "end_ms": 2905430,
+      "en": "here, so not the division but 3.14159.",
+      "zh": "这里，所以不是除法而是 3.14159。"
+    },
+    {
+      "start_ms": 2905430,
+      "end_ms": 2908820,
+      "en": "Variable named radius bound to this float 2.2.",
+      "zh": "名为 radius 的变量绑定到此浮点 2.2。"
+    },
+    {
+      "start_ms": 2908820,
+      "end_ms": 2914580,
+      "en": "And then I have a variable named area which is bound to the result of this expression.",
+      "zh": "然后我有一个名为 area 的变量，它绑定到该表达式的结果。"
+    },
+    {
+      "start_ms": 2914580,
+      "end_ms": 2918330,
+      "en": "So when Python sees my pi and my radius,",
+      "zh": "所以当Python看到我的圆周率和半径时，"
+    },
+    {
+      "start_ms": 2918330,
+      "end_ms": 2922260,
+      "en": "it grabs them from memory, replaces them with the values,",
+      "zh": "它从内存中抓取它们，用值替换它们，"
+    },
+    {
+      "start_ms": 2922260,
+      "end_ms": 2925680,
+      "en": "evaluates the expression, grabs that one",
+      "zh": "评估表达式，抓住那个"
+    },
+    {
+      "start_ms": 2925680,
+      "end_ms": 2929280,
+      "en": "value that we evaluated to 15-point-something, whatever",
+      "zh": "我们评估为 15 分的价值，无论如何"
+    },
+    {
+      "start_ms": 2929280,
+      "end_ms": 2934200,
+      "en": "this is, and binds the 15-point-something to the name area.",
+      "zh": "这是，并将 15 点内容绑定到名称区域。"
+    },
+    {
+      "start_ms": 2934200,
+      "end_ms": 2935760,
+      "en": "Same with circumference.",
+      "zh": "与周长相同。"
+    },
+    {
+      "start_ms": 2939578,
+      "end_ms": 2943270,
+      "en": "Code style is something that we're actually going to look at in your problem sets.",
+      "zh": "代码风格是我们实际上要在问题集中查看的内容。"
+    },
+    {
+      "start_ms": 2943270,
+      "end_ms": 2945540,
+      "en": "So I just wanted to quickly talk about that.",
+      "zh": "所以我只想快速谈谈这个问题。"
+    },
+    {
+      "start_ms": 2945540,
+      "end_ms": 2949560,
+      "en": "Here is a program that has really bad style.",
+      "zh": "这是一个风格非常糟糕的程序。"
+    },
+    {
+      "start_ms": 2949560,
+      "end_ms": 2950940,
+      "en": "Actually, that shouldn't be meh.",
+      "zh": "其实，这不应该是嗯。"
+    },
+    {
+      "start_ms": 2950940,
+      "end_ms": 2953370,
+      "en": "It should be terrible or something like that.",
+      "zh": "它应该是可怕的或类似的东西。"
+    },
+    {
+      "start_ms": 2953370,
+      "end_ms": 2957900,
+      "en": "But in case you haven't noticed, it's the same program as on the previous slide.",
+      "zh": "但如果您没有注意到，它与上一张幻灯片中的程序相同。"
+    },
+    {
+      "start_ms": 2957900,
+      "end_ms": 2960600,
+      "en": "But if I gave you this program straight off the bat,",
+      "zh": "但如果我立即给你这个程序"
+    },
+    {
+      "start_ms": 2960600,
+      "end_ms": 2963030,
+      "en": "you probably wouldn't know what it's doing.",
+      "zh": "你可能不知道它在做什么。"
+    },
+    {
+      "start_ms": 2963030,
+      "end_ms": 2967020,
+      "en": "It's reusing 355 over 113 twice here.",
+      "zh": "这里重复使用了 355 和 113 两次。"
+    },
+    {
+      "start_ms": 2967020,
+      "end_ms": 2970140,
+      "en": "It's using just a and c as variable names.",
+      "zh": "它仅使用 a 和 c 作为变量名。"
+    },
+    {
+      "start_ms": 2970140,
+      "end_ms": 2975060,
+      "en": "Its description is \"do calculations.\" So pretty bad.",
+      "zh": "它的描述是“做计算”。太糟糕了。"
+    },
+    {
+      "start_ms": 2975060,
+      "end_ms": 2976660,
+      "en": "This is a little bit better.",
+      "zh": "这个好一点了。"
+    },
+    {
+      "start_ms": 2976660,
+      "end_ms": 2980980,
+      "en": "I've recognized that 355 over 113 is being used twice.",
+      "zh": "我发现 355 比 113 被使用了两次。"
+    },
+    {
+      "start_ms": 2980980,
+      "end_ms": 2983050,
+      "en": "So I'm saving it as a variable.",
+      "zh": "所以我将它保存为变量。"
+    },
+    {
+      "start_ms": 2983050,
+      "end_ms": 2987930,
+      "en": "But my variables are still single characters.",
+      "zh": "但我的变量仍然是单个字符。"
+    },
+    {
+      "start_ms": 2987930,
+      "end_ms": 2991530,
+      "en": "And my comments are pretty bad.",
+      "zh": "而且我的评论很糟糕。"
+    },
+    {
+      "start_ms": 2991530,
+      "end_ms": 2994620,
+      "en": "I'm basically saying what the code is doing.",
+      "zh": "我基本上是在说代码在做什么。"
+    },
+    {
+      "start_ms": 2994620,
+      "end_ms": 2996670,
+      "en": "Please don't do that.",
+      "zh": "请不要这样做。"
+    },
+    {
+      "start_ms": 2996670,
+      "end_ms": 3001410,
+      "en": "We can see that a equals p times r times r.",
+      "zh": "我们可以看到 a 等于 p 乘以 r 乘以 r。"
+    },
+    {
+      "start_ms": 3001410,
+      "end_ms": 3003850,
+      "en": "I see that I'm multiplying p with r squared.",
+      "zh": "我看到我正在将 p 乘以 r 平方。"
+    },
+    {
+      "start_ms": 3003850,
+      "end_ms": 3007020,
+      "en": "I don't need to read that in English.",
+      "zh": "我不需要读英文版的。"
+    },
+    {
+      "start_ms": 3007020,
+      "end_ms": 3010590,
+      "en": "What I would like to see is a comment like this.",
+      "zh": "我希望看到的是这样的评论。"
+    },
+    {
+      "start_ms": 3010590,
+      "end_ms": 3013920,
+      "en": "Here I'm commenting a chunk of code.",
+      "zh": "在这里我评论了一段代码。"
+    },
+    {
+      "start_ms": 3013920,
+      "end_ms": 3019020,
+      "en": "And someone who doesn't want to read this chunk of code just reads the comment, and I already",
+      "zh": "不想阅读这段代码的人只需阅读评论，我已经"
+    },
+    {
+      "start_ms": 3019020,
+      "end_ms": 3023670,
+      "en": "know that I'm calculating the area and circumference using an approximation for pi.",
+      "zh": "知道我正在使用 pi 的近似值来计算面积和周长。"
+    },
+    {
+      "start_ms": 3023670,
+      "end_ms": 3031200,
+      "en": "That's a pretty nice comment there and good descriptive names and all that.",
+      "zh": "这是一个非常好的评论，还有很好的描述性名称等等。"
+    },
+    {
+      "start_ms": 3031200,
+      "end_ms": 3034640,
+      "en": "So we can actually-- once we create an object,",
+      "zh": "所以我们实际上可以——一旦我们创建了一个对象，"
+    },
+    {
+      "start_ms": 3034640,
+      "end_ms": 3037370,
+      "en": "a variable-- sorry, once we create an object and bind it",
+      "zh": "一个变量——抱歉，一旦我们创建了一个对象并绑定它"
+    },
+    {
+      "start_ms": 3037370,
+      "end_ms": 3041270,
+      "en": "to a variable, we can change the bindings.",
+      "zh": "对于变量，我们可以更改绑定。"
+    },
+    {
+      "start_ms": 3041270,
+      "end_ms": 3046620,
+      "en": "So we can take that variable name and bind it to a completely different value.",
+      "zh": "因此我们可以获取该变量名称并将其绑定到一个完全不同的值。"
+    },
+    {
+      "start_ms": 3046620,
+      "end_ms": 3053000,
+      "en": "This might not be useful right now, but it will be useful when we introduce",
+      "zh": "现在这可能没用，但是当我们引入时它会很有用"
+    },
+    {
+      "start_ms": 3053000,
+      "end_ms": 3055640,
+      "en": "control flow in our programs.",
+      "zh": "控制我们程序中的流程。"
+    },
+    {
+      "start_ms": 3055640,
+      "end_ms": 3061640,
+      "en": "So to rebind a variable what that means is we're going to take the name, we're",
+      "zh": "因此，要重新绑定变量，这意味着我们将采用名称，我们是"
+    },
+    {
+      "start_ms": 3061640,
+      "end_ms": 3065970,
+      "en": "going to lose the binding to the previous value, and we're going to rebind it to a new value.",
+      "zh": "将失去与先前值的绑定，我们将其重新绑定为新值。"
+    },
+    {
+      "start_ms": 3065970,
+      "end_ms": 3068870,
+      "en": "So I'm going to show you how this looks like in memory.",
+      "zh": "所以我将向您展示这在内存中是什么样子的。"
+    },
+    {
+      "start_ms": 3068870,
+      "end_ms": 3074750,
+      "en": "I'm going to use this sort of cloud picture to represent what happens behind the scenes",
+      "zh": "我将使用这种云图来表示幕后发生的事情"
+    },
+    {
+      "start_ms": 3074750,
+      "end_ms": 3076040,
+      "en": "whenever we write programs.",
+      "zh": "每当我们编写程序时。"
+    },
+    {
+      "start_ms": 3076040,
+      "end_ms": 3080760,
+      "en": "And it's like a little animation to help you understand line by line what's going on.",
+      "zh": "它就像一个小动画，可以帮助您逐行了解正在发生的事情。"
+    },
+    {
+      "start_ms": 3080760,
+      "end_ms": 3084080,
+      "en": "So here we have pi equals 3.14.",
+      "zh": "所以这里 pi 等于 3.14。"
+    },
+    {
+      "start_ms": 3084080,
+      "end_ms": 3087920,
+      "en": "So the green 3.14 is my value in memory.",
+      "zh": "所以绿色的3.14就是我记忆中的值。"
+    },
+    {
+      "start_ms": 3087920,
+      "end_ms": 3088700,
+      "en": "Cloud is memory.",
+      "zh": "云是记忆。"
+    },
+    {
+      "start_ms": 3088700,
+      "end_ms": 3089960,
+      "en": "That's my value in memory.",
+      "zh": "这就是我的记忆价值。"
+    },
+    {
+      "start_ms": 3089960,
+      "end_ms": 3092450,
+      "en": "And it's bound to this name pi.",
+      "zh": "并且它与这个名字 pi 绑定。"
+    },
+    {
+      "start_ms": 3092450,
+      "end_ms": 3095440,
+      "en": "So this is my variable name.",
+      "zh": "这是我的变量名。"
+    },
+    {
+      "start_ms": 3095440,
+      "end_ms": 3098590,
+      "en": "The next line, radius equals 2.2, same thing.",
+      "zh": "下一行，半径等于 2.2，同样的事情。"
+    },
+    {
+      "start_ms": 3098590,
+      "end_ms": 3101740,
+      "en": "I've got 2.2 as my value in memory, my object.",
+      "zh": "我的内存值是 2.2，我的对象。"
+    },
+    {
+      "start_ms": 3101740,
+      "end_ms": 3104930,
+      "en": "And radius is the name for that object.",
+      "zh": "半径是该对象的名称。"
+    },
+    {
+      "start_ms": 3104930,
+      "end_ms": 3107190,
+      "en": "Area equals pi times radius squared.",
+      "zh": "面积等于 pi 乘以半径的平方。"
+    },
+    {
+      "start_ms": 3107190,
+      "end_ms": 3111517,
+      "en": "So what happens behind the scenes is it calculates this value.",
+      "zh": "那么幕后发生的事情就是计算这个值。"
+    },
+    {
+      "start_ms": 3111517,
+      "end_ms": 3112850,
+      "en": "It doesn't store the expression.",
+      "zh": "它不存储表达式。"
+    },
+    {
+      "start_ms": 3112850,
+      "end_ms": 3118430,
+      "en": "It stores the value resulting from the calculation, and then it saves it--",
+      "zh": "它存储计算所得的值，然后保存它--"
+    },
+    {
+      "start_ms": 3118430,
+      "end_ms": 3121530,
+      "en": "or binds it to the name area.",
+      "zh": "或将其绑定到名称区域。"
+    },
+    {
+      "start_ms": 3121530,
+      "end_ms": 3123090,
+      "en": "OK, everything OK so far?",
+      "zh": "好的，到目前为止一切都还好吗？"
+    },
+    {
+      "start_ms": 3123090,
+      "end_ms": 3124360,
+      "en": "We've seen this code before.",
+      "zh": "我们以前见过这段代码。"
+    },
+    {
+      "start_ms": 3124360,
+      "end_ms": 3124860,
+      "en": "Cool.",
+      "zh": "凉爽的。"
+    },
+    {
+      "start_ms": 3124860,
+      "end_ms": 3129720,
+      "en": "So now what happens when we do this, radius equals radius plus 1?",
+      "zh": "那么现在当我们这样做时会发生什么，半径等于半径加 1？"
+    },
+    {
+      "start_ms": 3129720,
+      "end_ms": 3135610,
+      "en": "In math, that would say 0 equals 1.",
+      "zh": "在数学中，0 等于 1。"
+    },
+    {
+      "start_ms": 3135610,
+      "end_ms": 3136840,
+      "en": "But we're not in math here.",
+      "zh": "但我们这里不是数学。"
+    },
+    {
+      "start_ms": 3136840,
+      "end_ms": 3140620,
+      "en": "We're in computer science, and this is perfectly valid.",
+      "zh": "我们从事计算机科学，这是完全正确的。"
+    },
+    {
+      "start_ms": 3140620,
+      "end_ms": 3145180,
+      "en": "We're following the rule when we have an assignment that",
+      "zh": "当我们有一项任务时，我们会遵守规则"
+    },
+    {
+      "start_ms": 3145180,
+      "end_ms": 3152570,
+      "en": "says look at the right-hand side first and evaluate it and then bind it to the left-hand side.",
+      "zh": "说首先查看右侧并对其进行评估，然后将其绑定到左侧。"
+    },
+    {
+      "start_ms": 3152570,
+      "end_ms": 3157422,
+      "en": "So if we look at the right-hand side first, we see radius.",
+      "zh": "因此，如果我们先看右侧，我们会看到半径。"
+    },
+    {
+      "start_ms": 3157422,
+      "end_ms": 3158380,
+      "en": "Well, what's the value?",
+      "zh": "那么，有什么价值呢？"
+    },
+    {
+      "start_ms": 3158380,
+      "end_ms": 3160060,
+      "en": "2.2.",
+      "zh": "2.2."
+    },
+    {
+      "start_ms": 3160060,
+      "end_ms": 3163870,
+      "en": "We see add 1 to it, 3.2.",
+      "zh": "我们看到加 1，即 3.2。"
+    },
+    {
+      "start_ms": 3163870,
+      "end_ms": 3165610,
+      "en": "Save that in memory.",
+      "zh": "将其保存在内存中。"
+    },
+    {
+      "start_ms": 3165610,
+      "end_ms": 3167840,
+      "en": "And then we see the assignment.",
+      "zh": "然后我们就看到了任务。"
+    },
+    {
+      "start_ms": 3167840,
+      "end_ms": 3172000,
+      "en": "Now save it with the name radius.",
+      "zh": "现在用名称 radius 保存它。"
+    },
+    {
+      "start_ms": 3172000,
+      "end_ms": 3178030,
+      "en": "OK, so we can only have one variable assigned to one value at a time.",
+      "zh": "好的，所以我们一次只能将一个变量分配给一个值。"
+    },
+    {
+      "start_ms": 3178030,
+      "end_ms": 3179590,
+      "en": "This is not math.",
+      "zh": "这不是数学。"
+    },
+    {
+      "start_ms": 3179590,
+      "end_ms": 3180850,
+      "en": "This is computer science.",
+      "zh": "这是计算机科学。"
+    },
+    {
+      "start_ms": 3180850,
+      "end_ms": 3185380,
+      "en": "So you can only have radius point to one thing at a time.",
+      "zh": "所以你一次只能让半径指向一件事。"
+    },
+    {
+      "start_ms": 3185380,
+      "end_ms": 3188590,
+      "en": "With this line of code, radius equals radius plus 1.",
+      "zh": "对于这行代码，半径等于半径加 1。"
+    },
+    {
+      "start_ms": 3188590,
+      "end_ms": 3197520,
+      "en": "We've lost the binding to 2.2, this object in memory, and we've rebound it to the value 3.2.",
+      "zh": "我们失去了与 2.2（内存中该对象）的绑定，并将其重新绑定到值 3.2。"
+    },
+    {
+      "start_ms": 3197520,
+      "end_ms": 3199320,
+      "en": "And that's perfectly fine.",
+      "zh": "那完全没问题。"
+    },
+    {
+      "start_ms": 3199320,
+      "end_ms": 3201330,
+      "en": "2.2 is now just sitting in memory.",
+      "zh": "2.2现在只是留在记忆中。"
+    },
+    {
+      "start_ms": 3201330,
+      "end_ms": 3205380,
+      "en": "We can't get back to it unless we say maybe radius equals 2.2.",
+      "zh": "除非我们说半径可能等于 2.2，否则我们无法回到它。"
+    },
+    {
+      "start_ms": 3205380,
+      "end_ms": 3209910,
+      "en": "It just sits in memory and then might be collected later on by-- or reclaimed",
+      "zh": "它只是存在于内存中，然后可能会被收集或回收"
+    },
+    {
+      "start_ms": 3209910,
+      "end_ms": 3211840,
+      "en": "by garbage collection or something like that.",
+      "zh": "通过垃圾收集或类似的东西。"
+    },
+    {
+      "start_ms": 3211840,
+      "end_ms": 3214470,
+      "en": "But for now, we can't get back to it.",
+      "zh": "但现在，我们还无法回到过去。"
+    },
+    {
+      "start_ms": 3214470,
+      "end_ms": 3219800,
+      "en": "Now, what's the value for area at the end of these lines?",
+      "zh": "现在，这些线末端的面积值是多少？"
+    },
+    {
+      "start_ms": 3219800,
+      "end_ms": 3223640,
+      "en": "Well, according to this, it's 15.1976.",
+      "zh": "嗯，根据这个，是 1976 年 15 月。"
+    },
+    {
+      "start_ms": 3223640,
+      "end_ms": 3227700,
+      "en": "So it's using the old 2.2 value for radius.",
+      "zh": "所以它使用旧的 2.2 半径值。"
+    },
+    {
+      "start_ms": 3227700,
+      "end_ms": 3235950,
+      "en": "And that's OK because the program never told-- never had a line that said recalculate area",
+      "zh": "这没关系，因为程序从来没有告诉过——从来没有一行说重新计算面积"
+    },
+    {
+      "start_ms": 3235950,
+      "end_ms": 3239380,
+      "en": "after we changed the radius.",
+      "zh": "当我们改变半径后。"
+    },
+    {
+      "start_ms": 3239380,
+      "end_ms": 3242830,
+      "en": "It's just following, dumb, line by line.",
+      "zh": "它只是一行一行地跟随，愚蠢的。"
+    },
+    {
+      "start_ms": 3242830,
+      "end_ms": 3248050,
+      "en": "It doesn't know that, hey, if I change the radius, the user might want the area changed.",
+      "zh": "它不知道，嘿，如果我改变半径，用户可能希望改变面积。"
+    },
+    {
+      "start_ms": 3248050,
+      "end_ms": 3249980,
+      "en": "It doesn't make those connections.",
+      "zh": "它不会建立这些联系。"
+    },
+    {
+      "start_ms": 3249980,
+      "end_ms": 3252190,
+      "en": "It's just following instructions.",
+      "zh": "这只是按照说明进行操作。"
+    },
+    {
+      "start_ms": 3252190,
+      "end_ms": 3253330,
+      "en": "And that's OK.",
+      "zh": "没关系。"
+    },
+    {
+      "start_ms": 3253330,
+      "end_ms": 3258400,
+      "en": "If we want it to change the area, we would have to copy this line and paste it",
+      "zh": "如果我们希望它更改区域，我们必须复制此行并粘贴它"
+    },
+    {
+      "start_ms": 3258400,
+      "end_ms": 3260020,
+      "en": "after we've changed the radius.",
+      "zh": "当我们改变半径之后。"
+    },
+    {
+      "start_ms": 3260020,
+      "end_ms": 3264215,
+      "en": "And then the area would change as well.",
+      "zh": "然后该区域也会发生变化。"
+    },
+    {
+      "start_ms": 3264215,
+      "end_ms": 3265090,
+      "en": "Does that make sense?",
+      "zh": "这有道理吗？"
+    },
+    {
+      "start_ms": 3265090,
+      "end_ms": 3268320,
+      "en": "That's kind of an important part of this lecture.",
+      "zh": "这是本次讲座的一个重要部分。"
+    },
+    {
+      "start_ms": 3268320,
+      "end_ms": 3270410,
+      "en": "OK, cool.",
+      "zh": "好吧，酷。"
+    },
+    {
+      "start_ms": 3270410,
+      "end_ms": 3274160,
+      "en": "So big idea here is our lines are evaluated one after the other.",
+      "zh": "这里的一个重要想法是我们的​​线路被一个接一个地评估。"
+    },
+    {
+      "start_ms": 3274160,
+      "end_ms": 3275060,
+      "en": "We're not skipping.",
+      "zh": "我们不会逃课。"
+    },
+    {
+      "start_ms": 3275060,
+      "end_ms": 3276500,
+      "en": "We're not repeating things.",
+      "zh": "我们不会重复事情。"
+    },
+    {
+      "start_ms": 3276500,
+      "end_ms": 3278610,
+      "en": "That's something we're going to learn about later.",
+      "zh": "这是我们稍后要了解的内容。"
+    },
+    {
+      "start_ms": 3278610,
+      "end_ms": 3281820,
+      "en": "But for now, line by line.",
+      "zh": "但现在，逐行进行。"
+    },
+    {
+      "start_ms": 3281820,
+      "end_ms": 3284390,
+      "en": "So here's a little you try it.",
+      "zh": "所以这里有一点你可以尝试一下。"
+    },
+    {
+      "start_ms": 3284390,
+      "end_ms": 3286340,
+      "en": "These three lines are executed in order.",
+      "zh": "这三行是按顺序执行的。"
+    },
+    {
+      "start_ms": 3286340,
+      "end_ms": 3291230,
+      "en": "What are the values for meters and feet variables at each line?",
+      "zh": "每行米和英尺变量的值是多少？"
+    },
+    {
+      "start_ms": 3291230,
+      "end_ms": 3297450,
+      "en": "So how about at the first line, what's the value for meters after we execute the first line?",
+      "zh": "那么在第一行，执行第一行后，meters 的值是多少呢？"
+    },
+    {
+      "start_ms": 3297450,
+      "end_ms": 3297950,
+      "en": "100.",
+      "zh": "100."
+    },
+    {
+      "start_ms": 3297950,
+      "end_ms": 3298715,
+      "en": "What about feet?",
+      "zh": "脚呢？"
+    },
+    {
+      "start_ms": 3301620,
+      "end_ms": 3305930,
+      "en": "So at the end of the first line, there is no value for feet yet.",
+      "zh": "所以在第一行的末尾，脚还没有值。"
+    },
+    {
+      "start_ms": 3305930,
+      "end_ms": 3307730,
+      "en": "How about after the second line?",
+      "zh": "第二行之后怎么样？"
+    },
+    {
+      "start_ms": 3307730,
+      "end_ms": 3309320,
+      "en": "328.08.",
+      "zh": "328.08。"
+    },
+    {
+      "start_ms": 3309320,
+      "end_ms": 3309980,
+      "en": "Right?",
+      "zh": "正确的？"
+    },
+    {
+      "start_ms": 3309980,
+      "end_ms": 3311960,
+      "en": "How about the value for meters?",
+      "zh": "米的价值怎么样？"
+    },
+    {
+      "start_ms": 3311960,
+      "end_ms": 3312680,
+      "en": "AUDIENCE: 100.",
+      "zh": "观众：100。"
+    },
+    {
+      "start_ms": 3312680,
+      "end_ms": 3313970,
+      "en": "ANA BELL: 100 still.",
+      "zh": "安娜·贝尔：还是 100。"
+    },
+    {
+      "start_ms": 3313970,
+      "end_ms": 3315950,
+      "en": "And what about after the third line?",
+      "zh": "那么第三行之后呢？"
+    },
+    {
+      "start_ms": 3315950,
+      "end_ms": 3320360,
+      "en": "I'm changing meters to 200.",
+      "zh": "我正在将米更改为 200。"
+    },
+    {
+      "start_ms": 3320360,
+      "end_ms": 3321380,
+      "en": "Exactly, yeah.",
+      "zh": "没错，是的。"
+    },
+    {
+      "start_ms": 3321380,
+      "end_ms": 3326240,
+      "en": "Meters is 200, but feet is still 328.08.",
+      "zh": "米为 200，但英尺仍为 328.08。"
+    },
+    {
+      "start_ms": 3326240,
+      "end_ms": 3329980,
+      "en": "And this is something I want to show you guys today.",
+      "zh": "这就是我今天想向大家展示的内容。"
+    },
+    {
+      "start_ms": 3329980,
+      "end_ms": 3334870,
+      "en": "And we're going to use this Python Tutor a lot more in the future.",
+      "zh": "我们将来会更多地使用这个 Python Tutor。"
+    },
+    {
+      "start_ms": 3334870,
+      "end_ms": 3339460,
+      "en": "Python Tutor is a nice website that allows you to step in your code--",
+      "zh": "Python Tutor 是一个不错的网站，允许您单步执行代码——"
+    },
+    {
+      "start_ms": 3339460,
+      "end_ms": 3341600,
+      "en": "step through your code step by step.",
+      "zh": "逐步执行您的代码。"
+    },
+    {
+      "start_ms": 3341600,
+      "end_ms": 3347950,
+      "en": "So at each line that you execute, you get to see the values of all the variables in the code.",
+      "zh": "因此，在执行的每一行，您都可以看到代码中所有变量的值。"
+    },
+    {
+      "start_ms": 3347950,
+      "end_ms": 3349790,
+      "en": "It's a very useful debugging tool.",
+      "zh": "这是一个非常有用的调试工具。"
+    },
+    {
+      "start_ms": 3349790,
+      "end_ms": 3352990,
+      "en": "I hope you'll try it out today and on Monday, maybe,",
+      "zh": "我希望你今天和周一可以尝试一下，也许，"
+    },
+    {
+      "start_ms": 3352990,
+      "end_ms": 3355810,
+      "en": "for the finger exercises if you're having trouble.",
+      "zh": "如果您遇到困难，可以进行手指练习。"
+    },
+    {
+      "start_ms": 3355810,
+      "end_ms": 3359350,
+      "en": "And you can use it for quizzes to help you debug.",
+      "zh": "您可以使用它进行测验来帮助您进行调试。"
+    },
+    {
+      "start_ms": 3359350,
+      "end_ms": 3360700,
+      "en": "But I can just show you.",
+      "zh": "但我只能告诉你。"
+    },
+    {
+      "start_ms": 3360700,
+      "end_ms": 3363740,
+      "en": "It's pretty simple here because it's just a step by step.",
+      "zh": "这里非常简单，因为它只是一步一步进行。"
+    },
+    {
+      "start_ms": 3363740,
+      "end_ms": 3365470,
+      "en": "So we step through.",
+      "zh": "所以我们一步步过去。"
+    },
+    {
+      "start_ms": 3365470,
+      "end_ms": 3368320,
+      "en": "So the red says the line I'm going to execute.",
+      "zh": "所以红色表示我要执行的行。"
+    },
+    {
+      "start_ms": 3368320,
+      "end_ms": 3370310,
+      "en": "Green is the line I just executed.",
+      "zh": "绿色是我刚刚执行的行。"
+    },
+    {
+      "start_ms": 3370310,
+      "end_ms": 3372230,
+      "en": "So I just executed meters 100.",
+      "zh": "所以我只执行了100米。"
+    },
+    {
+      "start_ms": 3372230,
+      "end_ms": 3376120,
+      "en": "So here I have my meters variable with the value 100.",
+      "zh": "所以这里我的meters 变量的值为100。"
+    },
+    {
+      "start_ms": 3376120,
+      "end_ms": 3377630,
+      "en": "Step through next.",
+      "zh": "接下来逐步进行。"
+    },
+    {
+      "start_ms": 3377630,
+      "end_ms": 3379450,
+      "en": "So I just executed feet equals this.",
+      "zh": "所以我刚刚执行的英尺等于这个。"
+    },
+    {
+      "start_ms": 3379450,
+      "end_ms": 3384770,
+      "en": "So I now have a variable named feet with a value 328.08.",
+      "zh": "现在我有一个名为 foot 的变量，其值为 328.08。"
+    },
+    {
+      "start_ms": 3384770,
+      "end_ms": 3386590,
+      "en": "Meters still 100.",
+      "zh": "米还是100。"
+    },
+    {
+      "start_ms": 3386590,
+      "end_ms": 3393760,
+      "en": "And then meters 200, feet remained 328.08.",
+      "zh": "然后米200，英尺仍然是328.08。"
+    },
+    {
+      "start_ms": 3393760,
+      "end_ms": 3397240,
+      "en": "So obviously, this is a pretty simple program to run the Python Tutor on, but you",
+      "zh": "显然，这是一个运行 Python Tutor 的非常简单的程序，但是您"
+    },
+    {
+      "start_ms": 3397240,
+      "end_ms": 3404500,
+      "en": "can imagine using it in more complex settings.",
+      "zh": "可以想象在更复杂的设置中使用它。"
+    },
+    {
+      "start_ms": 3404500,
+      "end_ms": 3405700,
+      "en": "How about one more?",
+      "zh": "再来一张怎么样？"
+    },
+    {
+      "start_ms": 3405700,
+      "end_ms": 3407770,
+      "en": "And this is my last example.",
+      "zh": "这是我的最后一个例子。"
+    },
+    {
+      "start_ms": 3407770,
+      "end_ms": 3411910,
+      "en": "I want you to try to write a program that swaps the values of x and y.",
+      "zh": "我希望你尝试编写一个程序来交换 x 和 y 的值。"
+    },
+    {
+      "start_ms": 3411910,
+      "end_ms": 3415610,
+      "en": "So originally-- and I'll draw this, the memory diagram real quick.",
+      "zh": "所以最初——我会很快地画出这个内存图。"
+    },
+    {
+      "start_ms": 3415610,
+      "end_ms": 3418330,
+      "en": "So we have-- this is our memory.",
+      "zh": "所以我们有——这是我们的记忆。"
+    },
+    {
+      "start_ms": 3418330,
+      "end_ms": 3420970,
+      "en": "We have x is bound to 1.",
+      "zh": "我们有 x 绑定到 1。"
+    },
+    {
+      "start_ms": 3420970,
+      "end_ms": 3423550,
+      "en": "Y is bound to 2.",
+      "zh": "Y 绑定到 2。"
+    },
+    {
+      "start_ms": 3423550,
+      "end_ms": 3428110,
+      "en": "And what I want to do without saying x equals 2,",
+      "zh": "我想做的就是不说 x 等于 2，"
+    },
+    {
+      "start_ms": 3428110,
+      "end_ms": 3430750,
+      "en": "y equals 1, what I want to do is swap the values.",
+      "zh": "y 等于 1，我想做的是交换值。"
+    },
+    {
+      "start_ms": 3430750,
+      "end_ms": 3434980,
+      "en": "I want x to be associated with 2 and y to be associated with 1",
+      "zh": "我希望 x 与 2 关联，y 与 1 关联"
+    },
+    {
+      "start_ms": 3434980,
+      "end_ms": 3439000,
+      "en": "but only using commands like this.",
+      "zh": "但只能使用这样的命令。"
+    },
+    {
+      "start_ms": 3439000,
+      "end_ms": 3442780,
+      "en": "And so the code here is buggy.",
+      "zh": "所以这里的代码是有问题的。"
+    },
+    {
+      "start_ms": 3442780,
+      "end_ms": 3443980,
+      "en": "That means it's wrong.",
+      "zh": "这意味着它是错误的。"
+    },
+    {
+      "start_ms": 3443980,
+      "end_ms": 3446650,
+      "en": "It has an error in it.",
+      "zh": "它有一个错误。"
+    },
+    {
+      "start_ms": 3446650,
+      "end_ms": 3449710,
+      "en": "Well, let's step through-- let's step through a little bit at a time.",
+      "zh": "好吧，让我们逐步进行——让我们一次逐步进行一点。"
+    },
+    {
+      "start_ms": 3449710,
+      "end_ms": 3452110,
+      "en": "Y equals x.",
+      "zh": "Y 等于 x。"
+    },
+    {
+      "start_ms": 3452110,
+      "end_ms": 3454630,
+      "en": "What do I do when y equals x here?",
+      "zh": "当 y 等于 x 时我该怎么办？"
+    },
+    {
+      "start_ms": 3457610,
+      "end_ms": 3463110,
+      "en": "Yeah, exactly, y is going to move from 2 to 1.",
+      "zh": "是的，确实，y 将从 2 变为 1。"
+    },
+    {
+      "start_ms": 3463110,
+      "end_ms": 3465285,
+      "en": "Now, what happens when I do x equals y?",
+      "zh": "现在，当我 x 等于 y 时会发生什么？"
+    },
+    {
+      "start_ms": 3467840,
+      "end_ms": 3469820,
+      "en": "Yes, x stays the same.",
+      "zh": "是的，x 保持不变。"
+    },
+    {
+      "start_ms": 3469820,
+      "end_ms": 3474260,
+      "en": "My first line, y equals x, lost the binding to 2.",
+      "zh": "我的第一行，y 等于 x，失去了对 2 的绑定。"
+    },
+    {
+      "start_ms": 3474260,
+      "end_ms": 3478470,
+      "en": "And now it's all messed up because I can't get it back.",
+      "zh": "现在一切都乱了，因为我无法把它拿回来。"
+    },
+    {
+      "start_ms": 3478470,
+      "end_ms": 3480860,
+      "en": "So instead-- so if you didn't understand this,",
+      "zh": "因此，如果你不明白这一点，"
+    },
+    {
+      "start_ms": 3480860,
+      "end_ms": 3485510,
+      "en": "you can click Python Tutor and just step through step by step on your own.",
+      "zh": "您可以单击“Python 导师”并自行逐步完成。"
+    },
+    {
+      "start_ms": 3485510,
+      "end_ms": 3487943,
+      "en": "But how can we fix this?",
+      "zh": "但我们该如何解决这个问题呢？"
+    },
+    {
+      "start_ms": 3487943,
+      "end_ms": 3489755,
+      "en": "AUDIENCE: Create a third variable.",
+      "zh": "观众：创建第三个变量。"
+    },
+    {
+      "start_ms": 3489755,
+      "end_ms": 3491600,
+      "en": "ANA BELL: Create a third variable?",
+      "zh": "ANA BELL：创建第三个变量？"
+    },
+    {
+      "start_ms": 3491600,
+      "end_ms": 3492820,
+      "en": "Yeah, that's a great idea.",
+      "zh": "是的，这是个好主意。"
+    },
+    {
+      "start_ms": 3492820,
+      "end_ms": 3494540,
+      "en": "Yeah, we can create a third variable.",
+      "zh": "是的，我们可以创建第三个变量。"
+    },
+    {
+      "start_ms": 3494540,
+      "end_ms": 3497863,
+      "en": "So x is 1, y is 1-- y is 2.",
+      "zh": "所以 x 是 1，y 是 1——y 是 2。"
+    },
+    {
+      "start_ms": 3497863,
+      "end_ms": 3499280,
+      "en": "So we can create a third variable.",
+      "zh": "所以我们可以创建第三个变量。"
+    },
+    {
+      "start_ms": 3499280,
+      "end_ms": 3503230,
+      "en": "What do you want to make the variable equal to?",
+      "zh": "你想让变量等于什么？"
+    },
+    {
+      "start_ms": 3503230,
+      "end_ms": 3505090,
+      "en": "X or y?",
+      "zh": "X 还是 y？"
+    },
+    {
+      "start_ms": 3505090,
+      "end_ms": 3507280,
+      "en": "Yeah, either one.",
+      "zh": "是的，无论是其中之一。"
+    },
+    {
+      "start_ms": 3507280,
+      "end_ms": 3510190,
+      "en": "I made it y, so let's do y.",
+      "zh": "我做到了，所以让我们做吧。"
+    },
+    {
+      "start_ms": 3510190,
+      "end_ms": 3516970,
+      "en": "So here I've got a temporary variable called \"temp,\" and I made it equal to 2.",
+      "zh": "所以这里我有一个名为“temp”的临时变量，我将其设置为等于 2。"
+    },
+    {
+      "start_ms": 3516970,
+      "end_ms": 3518395,
+      "en": "And now what can I do?",
+      "zh": "现在我能做什么呢？"
+    },
+    {
+      "start_ms": 3521890,
+      "end_ms": 3523410,
+      "en": "Which one can I reassign now?",
+      "zh": "我现在可以重新分配哪一个？"
+    },
+    {
+      "start_ms": 3523410,
+      "end_ms": 3527390,
+      "en": "X equals y, or y equals x?",
+      "zh": "X 等于 y，还是 y 等于 x？"
+    },
+    {
+      "start_ms": 3527390,
+      "end_ms": 3533430,
+      "en": "Exactly, y equals-- if I do x equals y, I lose my binding to 1, and it messed up again.",
+      "zh": "确切地说，y 等于——如果我确实 x 等于 y，我就会失去对 1 的绑定，并且再次陷入混乱。"
+    },
+    {
+      "start_ms": 3533430,
+      "end_ms": 3535610,
+      "en": "So y equals x is OK to do.",
+      "zh": "所以 y 等于 x 就可以了。"
+    },
+    {
+      "start_ms": 3535610,
+      "end_ms": 3541120,
+      "en": "So I'm going to lose the binding from y from 2 and bind it up to 1.",
+      "zh": "所以我将失去 2 中 y 的绑定并将其绑定到 1。"
+    },
+    {
+      "start_ms": 3541120,
+      "end_ms": 3544590,
+      "en": "And now what do I do?",
+      "zh": "现在我该怎么办？"
+    },
+    {
+      "start_ms": 3544590,
+      "end_ms": 3550960,
+      "en": "Yeah, now I can safely reassign x to temp.",
+      "zh": "是的，现在我可以安全地将 x 重新分配给 temp。"
+    },
+    {
+      "start_ms": 3550960,
+      "end_ms": 3554830,
+      "en": "So I can say x is equal to temp because temp points to 2.",
+      "zh": "所以我可以说 x 等于 temp，因为 temp 指向 2。"
+    },
+    {
+      "start_ms": 3554830,
+      "end_ms": 3559470,
+      "en": "And I want to make x point to 2 as well.",
+      "zh": "我也想让 x 指向 2。"
+    },
+    {
+      "start_ms": 3559470,
+      "end_ms": 3563297,
+      "en": "So in terms of code, that's sort of the diagram.",
+      "zh": "就代码而言，这就是图表。"
+    },
+    {
+      "start_ms": 3563297,
+      "end_ms": 3564380,
+      "en": "But we can write the code.",
+      "zh": "但我们可以编写代码。"
+    },
+    {
+      "start_ms": 3564380,
+      "end_ms": 3567680,
+      "en": "So you don't-- let's see.",
+      "zh": "所以你不——让我们看看。"
+    },
+    {
+      "start_ms": 3567680,
+      "end_ms": 3572828,
+      "en": "We don't write it in here, but on your own, you can write it in here if you'd like.",
+      "zh": "我们不会把它写在这里，但是如果你愿意的话，你可以自己写在这里。"
+    },
+    {
+      "start_ms": 3572828,
+      "end_ms": 3573870,
+      "en": "Or we can do it together.",
+      "zh": "或者我们可以一起做。"
+    },
+    {
+      "start_ms": 3573870,
+      "end_ms": 3575480,
+      "en": "So x is equal-- oops.",
+      "zh": "所以 x 是相等的——哎呀。"
+    },
+    {
+      "start_ms": 3575480,
+      "end_ms": 3579050,
+      "en": "X equals 1, y equals 2.",
+      "zh": "X 等于 1，y 等于 2。"
+    },
+    {
+      "start_ms": 3579050,
+      "end_ms": 3581780,
+      "en": "And then we had temp.",
+      "zh": "然后我们有了温度。"
+    },
+    {
+      "start_ms": 3581780,
+      "end_ms": 3585020,
+      "en": "We wanted to assign it to whatever y was.",
+      "zh": "我们想将它分配给任何 y 。"
+    },
+    {
+      "start_ms": 3585020,
+      "end_ms": 3588120,
+      "en": "So we say temp is equal to y.",
+      "zh": "所以我们说 temp 等于 y。"
+    },
+    {
+      "start_ms": 3588120,
+      "end_ms": 3592350,
+      "en": "And if you want to check the values of the variables, you can just invoke the names.",
+      "zh": "如果您想检查变量的值，只需调用名称即可。"
+    },
+    {
+      "start_ms": 3592350,
+      "end_ms": 3599380,
+      "en": "So x is 1, y is 2, and temp should be whatever y is, 2.",
+      "zh": "所以 x 是 1，y 是 2，而 temp 应该是 y 的值 2。"
+    },
+    {
+      "start_ms": 3599380,
+      "end_ms": 3600980,
+      "en": "OK, good so far.",
+      "zh": "好的，到目前为止还不错。"
+    },
+    {
+      "start_ms": 3600980,
+      "end_ms": 3607210,
+      "en": "So now I'm at the step here, I think, right?",
+      "zh": "所以现在我就到这里了，我想，对吧？"
+    },
+    {
+      "start_ms": 3607210,
+      "end_ms": 3608480,
+      "en": "I've just created this.",
+      "zh": "我刚刚创建了这个。"
+    },
+    {
+      "start_ms": 3608480,
+      "end_ms": 3615730,
+      "en": "And then the last thing I need to do is lose the binding from x to whatever temp is.",
+      "zh": "然后我需要做的最后一件事就是失去从 x 到任何 temp 的绑定。"
+    },
+    {
+      "start_ms": 3615730,
+      "end_ms": 3623540,
+      "en": "So I want to do this operation here, which means I want to assign x to be equal to temp.",
+      "zh": "所以我想在这里做这个操作，这意味着我想指定x等于temp。"
+    },
+    {
+      "start_ms": 3623540,
+      "end_ms": 3626960,
+      "en": "So now x is 2, y is 1.",
+      "zh": "所以现在 x 是 2，y 是 1。"
+    },
+    {
+      "start_ms": 3629720,
+      "end_ms": 3632850,
+      "en": "What did I do?",
+      "zh": "我做了什么？"
+    },
+    {
+      "start_ms": 3632850,
+      "end_ms": 3636120,
+      "en": "Yeah, so this happens sometimes.",
+      "zh": "是的，所以有时会发生这种情况。"
+    },
+    {
+      "start_ms": 3636120,
+      "end_ms": 3639210,
+      "en": "We can just start all over.",
+      "zh": "我们可以从头开始。"
+    },
+    {
+      "start_ms": 3639210,
+      "end_ms": 3641670,
+      "en": "So y equals temp.",
+      "zh": "所以 y 等于温度。"
+    },
+    {
+      "start_ms": 3641670,
+      "end_ms": 3642540,
+      "en": "Sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start_ms": 3642540,
+      "end_ms": 3644910,
+      "en": "Temp equals y.",
+      "zh": "温度等于 y。"
+    },
+    {
+      "start_ms": 3649610,
+      "end_ms": 3652360,
+      "en": "Y equals x.",
+      "zh": "Y 等于 x。"
+    },
+    {
+      "start_ms": 3652360,
+      "end_ms": 3653620,
+      "en": "Y is one.",
+      "zh": "Y 是一。"
+    },
+    {
+      "start_ms": 3653620,
+      "end_ms": 3654670,
+      "en": "X is 1.",
+      "zh": "X 为 1。"
+    },
+    {
+      "start_ms": 3654670,
+      "end_ms": 3658060,
+      "en": "And then x equals temp.",
+      "zh": "然后 x 等于温度。"
+    },
+    {
+      "start_ms": 3658060,
+      "end_ms": 3660940,
+      "en": "Y is one, x is 2.",
+      "zh": "Y 为 1，x 为 2。"
+    },
+    {
+      "start_ms": 3660940,
+      "end_ms": 3664480,
+      "en": "So it's OK if things go wrong.",
+      "zh": "所以如果出了问题也没关系。"
+    },
+    {
+      "start_ms": 3664480,
+      "end_ms": 3665870,
+      "en": "They will go wrong.",
+      "zh": "他们会出错。"
+    },
+    {
+      "start_ms": 3665870,
+      "end_ms": 3670300,
+      "en": "We can just start all over in this particular case by redefining our variables and just",
+      "zh": "在这种特殊情况下，我们可以通过重新定义变量来重新开始，然后"
+    },
+    {
+      "start_ms": 3670300,
+      "end_ms": 3671960,
+      "en": "trying it out all over again.",
+      "zh": "重新尝试一遍。"
+    },
+    {
+      "start_ms": 3671960,
+      "end_ms": 3673730,
+      "en": "So that's kind of what the shell is for.",
+      "zh": "这就是外壳的用途。"
+    },
+    {
+      "start_ms": 3673730,
+      "end_ms": 3674660,
+      "en": "That's what I use it for.",
+      "zh": "这就是我用它的目的。"
+    },
+    {
+      "start_ms": 3674660,
+      "end_ms": 3676827,
+      "en": "That's what we're going to use it for in the future,",
+      "zh": "这就是我们将来要用它的目的"
+    },
+    {
+      "start_ms": 3676827,
+      "end_ms": 3680950,
+      "en": "just to do quick things like this and also things",
+      "zh": "只是为了快速做这样的事情"
+    },
+    {
+      "start_ms": 3680950,
+      "end_ms": 3687700,
+      "en": "like checking the types and other commands we've done earlier.",
+      "zh": "就像检查我们之前完成的类型和其他命令一样。"
+    },
+    {
+      "start_ms": 3687700,
+      "end_ms": 3690910,
+      "en": "OK, so any questions before we do the summary?",
+      "zh": "好的，在我们进行总结之前还有什么问题吗？"
+    },
+    {
+      "start_ms": 3690910,
+      "end_ms": 3693640,
+      "en": "Was this all right pace or was it too fast?",
+      "zh": "这个节奏合适还是太快了？"
+    },
+    {
+      "start_ms": 3693640,
+      "end_ms": 3695510,
+      "en": "Or it was OK?",
+      "zh": "或者说还可以吗？"
+    },
+    {
+      "start_ms": 3695510,
+      "end_ms": 3696700,
+      "en": "OK, good.",
+      "zh": "好的，很好。"
+    },
+    {
+      "start_ms": 3696700,
+      "end_ms": 3697700,
+      "en": "Thumbs up is good.",
+      "zh": "竖起大拇指就好。"
+    },
+    {
+      "start_ms": 3697700,
+      "end_ms": 3700280,
+      "en": "So let's do a quick summary.",
+      "zh": "让我们快速总结一下。"
+    },
+    {
+      "start_ms": 3700280,
+      "end_ms": 3705160,
+      "en": "We saw that we can create programs by manipulating objects.",
+      "zh": "我们看到我们可以通过操作对象来创建程序。"
+    },
+    {
+      "start_ms": 3705160,
+      "end_ms": 3707500,
+      "en": "We created objects in Python.",
+      "zh": "我们用 Python 创建了对象。"
+    },
+    {
+      "start_ms": 3707500,
+      "end_ms": 3710080,
+      "en": "And we saw that objects have a particular type.",
+      "zh": "我们看到对象有一个特定的类型。"
+    },
+    {
+      "start_ms": 3710080,
+      "end_ms": 3717260,
+      "en": "The type that the object has tells Python the things that you can do with that object.",
+      "zh": "对象的类型告诉 Python 您可以使用该对象执行哪些操作。"
+    },
+    {
+      "start_ms": 3717260,
+      "end_ms": 3720770,
+      "en": "We can combine objects in expressions.",
+      "zh": "我们可以在表达式中组合对象。"
+    },
+    {
+      "start_ms": 3720770,
+      "end_ms": 3726310,
+      "en": "And these expressions evaluate or boil down to one particular value.",
+      "zh": "这些表达式求值或归结为一个特定值。"
+    },
+    {
+      "start_ms": 3726310,
+      "end_ms": 3729850,
+      "en": "Objects or values can be stored in variables.",
+      "zh": "对象或值可以存储在变量中。"
+    },
+    {
+      "start_ms": 3729850,
+      "end_ms": 3735820,
+      "en": "And these variables allow us to access these values with nicer names later on in our program.",
+      "zh": "这些变量允许我们稍后在程序中使用更好的名称访问这些值。"
+    },
+    {
+      "start_ms": 3735820,
+      "end_ms": 3741790,
+      "en": "And then we're able to write neater, more legible programs as well.",
+      "zh": "然后我们也能够编写更简洁、更易读的程序。"
+    },
+    {
+      "start_ms": 3741790,
+      "end_ms": 3746290,
+      "en": "So the equal sign-- I showed you a couple of differences between math and computer science.",
+      "zh": "所以等号——我向你展示了数学和计算机科学之间的一些差异。"
+    },
+    {
+      "start_ms": 3746290,
+      "end_ms": 3749840,
+      "en": "The equal sign was one notable difference.",
+      "zh": "等号是一个显着的区别。"
+    },
+    {
+      "start_ms": 3749840,
+      "end_ms": 3754910,
+      "en": "The equal sign in math is declarative, and the equal sign in computer science is an assignment.",
+      "zh": "数学中的等号是声明性的，而计算机科学中的等号是赋值式的。"
+    },
+    {
+      "start_ms": 3754910,
+      "end_ms": 3758600,
+      "en": "You're basically saying this is associated with this.",
+      "zh": "你基本上是说这与此相关。"
+    },
+    {
+      "start_ms": 3758600,
+      "end_ms": 3764230,
+      "en": "And we're not doing any sort of equality in computer science.",
+      "zh": "我们并没有在计算机科学领域实现任何形式的平等。"
+    },
+    {
+      "start_ms": 3764230,
+      "end_ms": 3768640,
+      "en": "And yes, computers do what you tell them to do.",
+      "zh": "是的，计算机会按照你的指令去做。"
+    },
+    {
+      "start_ms": 3768640,
+      "end_ms": 3771340,
+      "en": "That's kind of the big thing here.",
+      "zh": "这是一件大事。"
+    },
+    {
+      "start_ms": 3771340,
+      "end_ms": 3775880,
+      "en": "Line by line, it executes starting from the top, goes line by line.",
+      "zh": "一行一行地，从顶部开始，一行一行地执行。"
+    },
+    {
+      "start_ms": 3775880,
+      "end_ms": 3780610,
+      "en": "So far, we haven't seen any places where the computer makes a decision.",
+      "zh": "到目前为止，我们还没有看到任何由计算机做出决定的地方。"
+    },
+    {
+      "start_ms": 3780610,
+      "end_ms": 3786130,
+      "en": "But next lecture, we will see how we can insert decision points in our programs",
+      "zh": "但下一讲，我们将看到如何在程序中插入决策点"
+    },
+    {
+      "start_ms": 3786130,
+      "end_ms": 3792380,
+      "en": "for the computer to either execute one set of code or another set of code.",
+      "zh": "让计算机执行一组代码或另一组代码。"
+    },
+    {
+      "start_ms": 3792380,
+      "end_ms": 3794870,
+      "en": "All right, so that's the end of today's lecture.",
+      "zh": "好了，今天的讲座就到此结束。"
+    },
+    {
+      "start_ms": 3794870,
+      "end_ms": 3796070,
+      "en": "Thank you all for joining.",
+      "zh": "感谢大家的加入。"
+    },
+    {
+      "start_ms": 3796070,
+      "end_ms": 3798330,
+      "en": "I will see you on Monday.",
+      "zh": "周一见。"
+    }
+  ]
+}
